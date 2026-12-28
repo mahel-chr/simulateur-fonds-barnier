@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 51DDT20090009
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/51DDT20090009/document/23466e0f-3ae5-4af3-a4c6-24a2f4a02ba7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:48+00:00'

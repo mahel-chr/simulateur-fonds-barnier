@@ -1,0 +1,88 @@
+fiche:
+  id_gaspar: 54DDT20020014
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l'approbation
+        du PPR + Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l'étiquetage appartient aux familles suivantes
+        R14, R29, R50 à 56, et R58 devront être stockés dans des récipients étanches
+        résistants aux effets de la crue ou au-dessus de la cote de crue de référence.
+        + Afin de limiter la pénétration
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l'approbation
+        du PPR + Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l'étiquetage appartient aux familles suivantes
+        R14, R29, R50 à 56, et R58 devront être stockés dans des récipients étanches
+        résistants aux effets de la crue ou au-dessus de la cote de crue de référence.
+        + Afin de limiter la pénétration
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 14
+      phrase: 'Dispositions constructives : mesures qu''il appartient au constructeur
+        de concevoir et de mettre en oeuvre afin d''assurer l''intégrité de son ouvrage
+        ; elles relèvent du code de la construction et de l’habitation et non du code
+        de l''urbanisme. eEnjeux : personnes, biens, activités, moyens, patrimoine..susceptibles
+        d’être affectés par un phénomène naturel (appréciation des situations présentes
+        et futures) Extension:'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 14
+      phrase: 'Dispositions constructives : mesures qu''il appartient au constructeur
+        de concevoir et de mettre en oeuvre afin d''assurer l''intégrité de son ouvrage
+        ; elles relèvent du code de la construction et de l’habitation et non du code
+        de l''urbanisme. eEnjeux : personnes, biens, activités, moyens, patrimoine..susceptibles
+        d’être affectés par un phénomène naturel (appréciation des situations présentes
+        et futures) Extension:'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20020014/document/66e84bb3-455d-4837-8de1-4b5b3b7a1705
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.4 Mesures spécifiques aux constructions existantes :......à (p. 2)
+  - Article 1.5 Mesures de prévention, de protection et de sauvegarde :................
+    (p. 0)
+  - Article 2.4 Mesures spécifiques aux constructions existantes :............[D (p.
+    2)
+  - Article 2.5 Mesures de prévention, de protection et de sauvegarde 13 (p. 2)
+  - 'Article 1.5 Mesures de prévention, de protection et de sauvegarde : (p. 9)'
+  - 'Article 2.4 Mesures spécifiques aux constructions existantes : (p. 12)'
+  - 'Article 2.5 Mesures de prévention, de protection et de sauvegarde : (p. 13)'
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:51:24+00:00'

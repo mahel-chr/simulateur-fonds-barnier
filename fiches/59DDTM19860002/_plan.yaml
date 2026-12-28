@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 59DDTM19860002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59DDTM19860002/document/01b23627-63da-4480-9df8-300ae8d71cde
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Biens et activités existants (p. 2)
+  - 2.1 Biens et activités existants (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:52:44+00:00'

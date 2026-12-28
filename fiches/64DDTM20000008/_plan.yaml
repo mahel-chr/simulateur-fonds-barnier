@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 64DDTM20000008
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 15/10/2024 Plan de zonages réglementaires 64DDTM20000008 - PLAN_ZONAGES_REGL
+    - Zonage règlementaire Orthez Nord (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM20000008/document/6fb7ce27-5421-4eef-96c1-ff97dffc2ccc
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:44:46+00:00'

@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 39DDT20110027
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 39DDT20110027 - REGLEMENT_PPR - Reglement Mantry
+    1993 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/39DDT20110027/document/cfa785e6-7252-4b7d-822d-5f70016662a6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:57+00:00'

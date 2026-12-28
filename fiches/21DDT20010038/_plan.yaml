@@ -1,0 +1,153 @@
+fiche:
+  id_gaspar: 21DDT20010038
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: batardeaux
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: mise_hors_eau_electricite
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: objets_flottants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  - mesure: ouvrants_occultation
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+      page: 25
+      phrase: '| obligatoire contrairement aux mesures énoncées ci-dessous qui devront
+        être mises en oeuvre dans un délai de 5 ans. | Dans le cas de projets nouveaux,
+        la totalité des dispositions listées ci-dessous doit être mise en œuvre. |
+        ASSURER LA SÉCURITÉ DES PERSONNES | Faciliter la mise hors de portée de l’eau
+        des personnes et l’attente des secours. o Le premier plancher habitable sera
+        rehaussé, ou créé, au-dessus de la'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement Saône 4 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/21DDT20010038/document/116a9f52-2769-4979-8aab-ecca6535fee9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I IV.2.2 - Biens existants... 22 (p. 2)
+  - I La liste des mesures de limitation ou de réduction de la vulnérabilité est présentée
+    au chapitre | IV.2.3 - ENONCE DES MESURES (p. 25)
+  - I Dans le cas de biens existants en zone bleue, le diagnostic de vulnérabilité
+    n’est pas rendu (p. 25)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:45:43+00:00'

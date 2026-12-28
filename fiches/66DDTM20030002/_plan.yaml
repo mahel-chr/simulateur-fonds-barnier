@@ -1,0 +1,72 @@
+fiche:
+  id_gaspar: 66DDTM20030002
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        66DDTM20030002 - REGLEMENT_PPR - Canet_en_Roussillon (s.d.)'
+      page: 17
+      phrase: Les extensions spatiales des campings ne doivent pas conduire à une
+        surface totale supérieure à 130 m°? X (nombre d'emplacements autorisés à la
+        date d'approbation du PPR) + 1,05 X (superficie de la partie affectée aux
+        dessertes intérieures, services communs, espaces libres, jeux, … autorisée
+        à la date d'approbation du PPR) ; elles devront obligatoirement être accompagnées
+        d’un espace refuge situé au moins à +2,20 m
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        66DDTM20030002 - REGLEMENT_PPR - Canet_en_Roussillon (s.d.)'
+      page: 19
+      phrase: N5 En ce qui concerne_les garages, les annexes non habitables. les lieux
+        de chargement et de déchargement, les planchers peuvent être placés en dessous
+        de la cote de référence mais ils doivent être situés dans tous les cas au
+        minimum à 0,20 m au-dessus du terrain naturel. 2. Réseaux Les branchements
+        électriques devront se situer au-dessus de la côte de référence. Dans les
+        parties situées en dessous de la côte de
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        66DDTM20030002 - REGLEMENT_PPR - Canet_en_Roussillon (s.d.)'
+      page: 19
+      phrase: N5 En ce qui concerne_les garages, les annexes non habitables. les lieux
+        de chargement et de déchargement, les planchers peuvent être placés en dessous
+        de la cote de référence mais ils doivent être situés dans tous les cas au
+        minimum à 0,20 m au-dessus du terrain naturel. 2. Réseaux Les branchements
+        électriques devront se situer au-dessus de la côte de référence. Dans les
+        parties situées en dessous de la côte de
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20030002
+    - REGLEMENT_PPR - Canet_en_Roussillon (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20030002/document/1f8dafcd-584d-45d5-93b2-54fc12745242
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 4 Mesures sur les biens et activités existants Page 27 (p. 3)
+  - 2.1 Entretien et reconstructions des bâtiments existants après sinistres (p. 16)
+  - 2.1 Entretien des bâtiments existants et reconstructions sans changement de destination
+    (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:46:02+00:00'

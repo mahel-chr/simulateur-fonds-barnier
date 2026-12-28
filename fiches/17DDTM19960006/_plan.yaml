@@ -1,0 +1,33 @@
+fiche:
+  id_gaspar: 17DDTM19960006
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 17DDTM19960006
+    - REGLEMENT_PPR - Torxe (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/17DDTM19960006/document/22b01e0a-f659-455d-a1da-79d46a534dab
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE 1-4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 8 (p. 2)
+  - ARTICLE 1-2 CONSTRUCTIONS EXISTANTES À LA DATE D’APPROBATION DU PRÉSENT PPRII1
+    (p. 3)
+  - ARTICLE I NI-2 - CONSTRUCTIONS EXISTANTES À LA DATE D’APPROBATION DU PRÉSENT PPRI13
+    RSR ERA ARR ER (p. 3)
+  - ARTICLE 1-4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 11)
+  - ARTICLE 1-2 CONSTRUCTIONS EXISTANTES À LA DATE D’APPROBATION DU PRÉSENT PPR (p.
+    14)
+  - ARTICLE I l!-2 - CONSTRUCTIONS EXISTANTES À LA DATE D’APPROBATION DU PRÉSENT PPR
+    (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:38:30+00:00'

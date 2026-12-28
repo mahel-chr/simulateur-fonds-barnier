@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 04DDT20000005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ment Nom du document 14/10/2024 Règlement du PPR 04DDT20000005 - REGLEMENT_PPR
+    - PPRN Multi 2004 Mallemoisson Révision 1 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20000005/document/cb73fd2b-943d-4735-b791-b63af8fe1ab9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE II MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 37)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:39:35+00:00'

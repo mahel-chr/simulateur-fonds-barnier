@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: PPRN-Multi_2024_0004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: vailable 14/10/2024 Règlement du PPR PPRN-Multi_2024_0004 - REGLEMENT_PPR
+    - 38471_PPRN_REV1_REGLEMENT_20041025_Signe.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Multi_2024_0004/document/a72b6162-cba3-4a82-b0f8-4bd062fd720f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:50:27+00:00'

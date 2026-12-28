@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 70DDT20080025
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 70DDT20080025
+        - REGLEMENT_PPR - PPRi Val de Semouse reglement (s.d.)
+      page: 21
+      phrase: 'IV-3 : Mesures pour limiter les risques de pollution Les citernes et
+        cuves existantes devront être suffisamment lestées, arrimées ou surélevées
+        pour résister à la crue de référence. L''orifice de remplissage devra être
+        situé au-dessus de la cote de la crue de référence ou rendu étanche. Les évents
+        devront être situés au moins un mètre au-dessus de la cote de la crue de référence.'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 70DDT20080025
+    - REGLEMENT_PPR - PPRi Val de Semouse reglement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/70DDT20080025/document/95387e15-8e57-4ba7-9187-149af771aa63
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS DANS (p. 3)
+  - IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS DANS LA ZONE INONDABLE À METTRE
+    EN OEUVRE DANS LES 5 ANS (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:32:41+00:00'

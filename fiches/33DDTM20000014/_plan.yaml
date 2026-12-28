@@ -1,0 +1,54 @@
+fiche:
+  id_gaspar: 33DDTM20000014
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: L'exécution des mesures de prévention et de protection prévues pour
+        les biens et les activités existants n'est obligatoire que dans la limite
+        de 10 % de la valeur vénale ou estimée des biens, appréciée à la date d'approbation
+        de ce plan, sauf pour celles concernant le stockage de produits dangereux.
+        e Le propriétaire ou l'exploitant dispose d'un délai de 2 ans pour se mettre
+        en conformité avec les mesures suivantes
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: 'PPRI du Médo: Centre 2.3.Les prescriptions en zones jaune et orange
+        2.3.1. Les occupations et les utilisations du sol interdites Sont interdits
+        : e La construction nouvelle d''établissements accueillant en hébergement
+        des personnes dont l''évacuation en cas de crue soulèverait des difficultés
+        particulières en raison de l''absence d''autonomie de déplacement des personnes
+        concernées. Il s''agit notamment des hôpitaux et'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/33DDTM20000014/document/365b672c-404e-41b7-8af6-dc31a85dd8e2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3.3 Les mesures liées aux biens et activités existants... 12 (p. 0)
+  - 2.2.3 Les mesures liées aux biens et activités existants (p. 11)
+  - 2.3.3 Les mesures liées aux biens et activités existants (p. 13)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:41:48+00:00'

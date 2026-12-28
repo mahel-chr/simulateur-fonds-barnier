@@ -1,0 +1,154 @@
+fiche:
+  id_gaspar: 66RTM20000024
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 23
+      phrase: Un diagnostic de vulnérabilité des bâtiments publics, équipements collectifs
+        et installations d’intérêt général doit être réalisé par chaque maître d'ouvrage
+        dans un délai de 1 an, devant déboucher sur des consignes et mesures ayant
+        pour objectif le maintien de leur fonctionnement efficace en période de crise
+        (délocalisation, réaménagement, adaptation, surveillance.…).
+  - mesure: ouvrants_occultation
+    modalite: interdit
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 24
+      phrase: 'Ce plan devra être opérationnel après : | | e réalisation préalable
+        d’une étude de risque définissant les conditions de | mise en sécurité des
+        occupants et usagers tant dans les bâtiments qu''à | leurs abords ou annexes
+        ; | + réalisation des dispositions ainsi définies (refuges, accès de sécurité...)
+        | e _installation et exploitation des dispositifs ainsi définis. | Il est
+        rappelé que, lorsqu''il s''agit de règles de'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 45
+      phrase: 'Pour les réseaux sensibles (électricité, téléphone...) situés en zone
+        inondable, ils pourront simplement être protégés (étanchéité) et munis d’un
+        dispositif de mise hors service automatique, ®- stockage : dans un délai de
+        2 ans le stockage des produits polluants et flottants sera ancré ou surélevé
+        afin d''éviter tout risque d''entraînement en cas de crue. @- réseaux et espaces
+        publics :'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 46
+      phrase: utiliser des matériaux hydrofuges pour l'isolation
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 50
+      phrase: La mise en place de part et d'autre du radier de panneaux de signalisation
+        danger de submersion en période de forts écoulements est à réaliser. qqn PPR
+        d'Arles-sur-Tech — REGLEMENT 48 o Le ravin de La Courancène En contre-bas
+        du hameau de Bailla d'Availl, le cours d'eau emprunte un lit sommairement
+        aménagé à l'époque de l'utilisation agricole des terrains riverains. Le changement
+        de destination en cours, avec
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 56
+      phrase: en zone B3 à H = + 0,60 m fois la pression hydrostatique, Cette cote
+        est fixée par rapport au niveau - en B3, à des surpressions égales à la du
+        terrain naturel si celui-ci est plus élevé pression hydrostatique, que celui
+        de la voie de desserte ou de communication la plus proche du projet, @- accès
+        reportés sur les façades les sinon celui de la voie de desserte (la cote moins
+        ou non exposées. de MH.E. s'applique
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 62
+      phrase: Prescriptions Constructives (Bien déterminer les exutoires afin d'éviter
+        toute modification des écoulements > BÂTI FUTUR naturels, les risques de rupture
+        des canalisations dont les fuites pourraient ®@- réalisation d'une étude géotechnique
+        provoquer l'activation d'un mouvement de préalable (voir précisions $ ll.2.3.5.
+        terrain...) page 29 et suivantes). Elle déterminera les h à conséquences du
+        projet sur le milieu et
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 71
+      phrase: 'OO- étanchéification des éventuels bassins et piscines et de leur exutoire
+        de vidange, oo PPR d''’Arles-sur-Tech - REGLEMENT 69 @O@- concernant les extensions
+        du bâti existant: les recommandations n°© à OO restent valables, @@- entretien
+        et vérification périodique du bon fonctionnement du système de collecte et
+        de drainage des eaux de surface, avec curage si nécessaire, afin d''éviter
+        tout risque de divagation par'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+        - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+      page: 76
+      phrase: 'conception et réalisation des réseaux extérieurs, notamment d''assainissement
+        (par exemple : clapets anti-retour, verrouillage des regards),'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000024
+    - REGLEMENT_PPR - Arles_sur_Tech (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66RTM20000024/document/ba732e54-c54d-4b13-a013-dcd94d77f33d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 11.3.4 DELAI DE MISE EN ŒUVRE DES MESURES OBLIGATOIRES ….............................….….
+    12 (p. 0)
+  - 1.3.4 Délai de mise en œuvre des mesures obligatoires (p. 14)
+  controles:
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 50'
+  - 'balisage_piscines/recommande : citation introuvable mot pour mot à la page 71'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''ouvrants_occultation'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:51:32+00:00'

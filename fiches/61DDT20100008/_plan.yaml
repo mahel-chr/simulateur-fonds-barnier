@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 61DDT20100008
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/61DDT20100008/document/d5d1bb91-864c-4a10-84b3-445782adaf54
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE I H — Mesures de prévention, de protection et de sauvegarde 11 (p. 3)
+  - CHAPITRE 1 MESURES OBLIGATOIRES (p. 13)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:44:51+00:00'

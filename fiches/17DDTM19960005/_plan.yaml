@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 17DDTM19960005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    17DDTM19960005 - REGLEMENT_PPR - Tonnay_Boutonne (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/17DDTM19960005/document/de2cd5a4-57bf-4d40-96f2-c05ba773dcfd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:42:10+00:00'

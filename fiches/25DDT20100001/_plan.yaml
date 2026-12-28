@@ -1,0 +1,45 @@
+fiche:
+  id_gaspar: 25DDT20100001
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: 'Type d''aléa Mesures deprévention, de protection et de sauvegarde A
+        — Lorsque les réseaux collectifs existent, toute construction nouvelle devra
+        y être glissements de raccordée, h , ie térrain, Chutes de | Les parties de
+        réseaux nouvelles ou rénovées, en particulier les raccordements : réalisés
+        lors de travaux d''entretien, de réparation ou de construction, devront être
+        pierres, souples, phénomènes — Une vérification'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/25DDT20100001/document/75e35610-edc1-4e0b-b69b-e854664695e1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2 Dispositions relatives aux biens et activités existants (p. 6)
+  - Article 2 Dispositions relatives aux biens et activités existants (p. 8)
+  - Article 2 — Dispositions relatives aux biens et activités existants (p. 9)
+  - CHAPITRE 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE APPLICABLES ENBONESIROUGENREENRE
+    (p. 10)
+  - Article 2 — Dispositions relatives aux biens et activités existants (p. 11)
+  - Article 2 Dispositions relatives aux biens et activités existants (p. 12)
+  - Article 2 — Dispositions relatives aux biens et activités existants (p. 14)
+  - CHAPITRE 9 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 14)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:39:50+00:00'

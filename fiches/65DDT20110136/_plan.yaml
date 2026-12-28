@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 65DDT20110136
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/65DDT20110136/document/0cbe6d17-ff4e-4ee5-9b2c-d22c6c8cd421
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 7 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:50:47+00:00'

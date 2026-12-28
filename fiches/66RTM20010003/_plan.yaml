@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 66RTM20010003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20010003
+    - REGLEMENT_PPR - Souanyas (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66RTM20010003/document/5bbfe265-3c37-4a59-8b8b-e2a75b709362
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 113.4 Délai de mise en œuvre des mesures obligatoires... Ô (p. 1)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:51:34+00:00'

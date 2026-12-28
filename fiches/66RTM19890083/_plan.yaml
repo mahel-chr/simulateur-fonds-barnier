@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 66RTM19890083
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM19890083
+    - REGLEMENT_PPR - Corsavy (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66RTM19890083/document/8a09c62b-296d-4ecd-8ba4-050821496416
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE  1 REGLES PARASISMIQUES DE CONSTRUCTION APPLICABLES AUX BATIMENTS EXISTANTS
+    EN COURS DE REFECTION (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:55:50+00:00'

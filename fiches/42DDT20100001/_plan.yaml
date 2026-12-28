@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 42DDT20100001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 42DDT20100001
+    - REGLEMENT_PPR - Réglement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/42DDT20100001/document/fb7b9ed1-ee2e-451f-820f-2bfba27a58f0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'Article V 4: mesures de prévention, de protection et de sauvegarde (p. 23)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:15+00:00'

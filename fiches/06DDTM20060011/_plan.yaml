@@ -1,0 +1,42 @@
+fiche:
+  id_gaspar: 06DDTM20060011
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: Ces travaux complémentaires, qui sont à la charge des propriétaires
+        des constructions, Chantiers, travaux et installations, doivent être réalisés
+        à compter de l’approbation du présent PPR. 42 Mesures obligatoires dans un
+        délai de 5 ans. e dans les zones rouges et bleues ‘ Les propriétaires, exploitants
+        ou utilisateurs de citernes ou réserves aériennes d’hydrocarbures . liquides
+        ou liquéfiés procéderont à
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20060011/document/8034d23b-d33f-485e-9320-c7a14583b6c6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre                  4 Mesures sur les biens et activités existants. (p. 0)
+  - 4.1 mesures obligatoires (p. 0)
+  - 4.2 mesures obligatoires dans un délai de 5 ans (p. 2)
+  - 3.3 Mesures obligatoires dans un délai de 5 ans à la charge de la commune . (p.
+    7)
+  - TITRE IV MESURES SUR LES BATIMENTS EXISTANTS (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:37+00:00'

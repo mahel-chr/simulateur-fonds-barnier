@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38RTM19910006
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: nt Nom du document 14/10/2024 Règlement du PPR 38RTM19910006 - REGLEMENT_PPR
+    - 38342_R111_3_PRESENTATION_19911227_A4.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19910006/document/f7b824e5-9fdd-4e5e-84ce-9fa330432efd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:41:56+00:00'

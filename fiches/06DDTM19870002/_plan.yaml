@@ -1,0 +1,31 @@
+fiche:
+  id_gaspar: 06DDTM19870002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM19870002/document/354464f4-8d08-49f5-b5cf-e41517f1ede4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE I N.1 - Recommandation de mesures de prévention, de protection et de sauvegarde
+    (p. 2)
+  - ARTICLE II.2 Recommandation de mesures de prévention, de protection et de sauvegarde
+    | TITRE IV- EXEMPLES DE MOYENS TECHNIQUES DE PROTECTION PAR TYPE DE | PHENOMENE
+    (p. 2)
+  - Article II L.1 - Recommandations de mesures de prévention, de protection et de
+    sauvegarde (p. 7)
+  - Article II L2 - Recommandations de mesures de prévention, de protection et de
+    sauvegarde (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:43:35+00:00'

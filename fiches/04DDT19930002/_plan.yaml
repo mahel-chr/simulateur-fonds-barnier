@@ -1,0 +1,52 @@
+fiche:
+  id_gaspar: 04DDT19930002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune:
+    fichier: ' Date Type de document Nom du document 14/10/2024 Règlement du PPR 04DDT19930002
+      - REGLEMENT_PPR - modifié le 18/12/2019 (s.d.)'
+    page: 15
+    phrase: 'DDT 04 / Service Environnement Risques Document initial 2005: Sol concept
+      PPR CASTELLANE Règlement - Page -14 * C. DISPOSITIONS APPLICABLES EN SECTEUR
+      R11 Phénomène : crue torrentielle de La Recluse Aléa : moyen, champs d’expansion
+      OCCUPATIONS ET UTILISATIONS DU SOL Les projets de construction, d’ouvrage, d’aménagement
+      ou d’exploitation agricole, forestière, artisanale, commerciale ou industrielle,
+      sont interdits à'
+  statut: a_relire
+  zones_exclues:
+  - '*'
+source:
+  fichier: ' Date Type de document Nom du document 14/10/2024 Règlement du PPR 04DDT19930002
+    - REGLEMENT_PPR - modifié le 18/12/2019 (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT19930002/document/2fb40839-57c6-4054-a041-3f9c8c877677
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 15)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - '3 Pour les constructions existantes : (p. 39)'
+  - 7.2 au niveau de la cote du plancher existant, dans le cas d'une extension limitée
+    par (p. 40)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.3 les travaux permettant de diminuer la vulnérabilité de l’existant. (p. 41)
+  - 3 Pour les constructions existantes, les changements de destination ou les constructions
+    (p. 41)
+  - 7.2 au niveau de la cote du plancher existant, dans le cas d'une extension limitée
+    par (p. 42)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.3 les travaux permettant de diminuer la vulnérabilité de l’existant. (p. 43)
+  - 3 Pour les constructions existantes, les changements de destination ou les constructions
+    (p. 43)
+  - 7.2 au niveau de la cote du plancher existant, dans le cas d'une extension limitée
+    (p. 44)
+  - '2.2 Effets sur les biens existants avant la publication du P.P.R. : (p. 45)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:37:30+00:00'

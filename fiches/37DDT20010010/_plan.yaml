@@ -1,0 +1,28 @@
+fiche:
+  id_gaspar: 37DDT20010010
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Réglement PPR mvt - 8 janv 2002 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/37DDT20010010/document/a3331abd-a486-4de0-89d4-9801ad0fbb63
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.1 BIENS ET ACTIVITES EXISTANTS (p. 7)
+  - 1.1.2 Mesures de prévention (p. 7)
+  - 2.1 BIENS ET ACTIVITES EXISTANTS (p. 8)
+  - 2.1.2 Mesures de prévention (p. 8)
+  - 3.1 BIENS ET ACTIVITES EXISTANTS (p. 9)
+  - 3.1.2 Mesures de prévention (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:44:51+00:00'

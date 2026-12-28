@@ -1,0 +1,99 @@
+fiche:
+  id_gaspar: 64DDTM19970009
+  code_zone: '*'
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+        - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+      page: 16
+      phrase: Assainissement Les réseaux d’eaux pluviales et d'assainissement devront
+        être, dans toute la zone inondable, équipés de clapets anti-retour. Dans les
+        parties inférieures des réseaux pouvant être mis en charge, les tampons seront
+        verrouillés.
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+        - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+      page: 17
+      phrase: L’étanchéité des constructions L'étanchéité des murs et ouvertures situés
+        en dessous de la cote de référence doit être assurée par l'installation de
+        dispositifs (relèvement des seuils, obturation des ouvertures... ) tenant
+        compte des pressions hydrostatiques qui leur seront appliquées.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+        - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+      page: 17
+      phrase: les matériels électriques, électroniques, micromécaniques, les compteurs
+        électriques, les chaudières individuelles et collectives, doivent être positionnés
+        au-dessus de la cote de référence. -17- Les réseaux
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+        - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+      page: 18
+      phrase: Les citernes
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+        - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+      page: 18
+      phrase: Les citernes enterrées doivent être lestées ou fixées. Pendant la période
+        où les crues peuvent se produire, il est recommandé d’en assurer le remplissage
+        maximum;
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+        - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+      page: 18
+      phrase: Les piscines privées ou les cavités de terrain doivent être balisées
+        en hauteur. -18- ® RECOMMANDATIONS DESTINEES À REDUIRE LA VULNERABILITE DES
+        BIENS ET DES PERSONNES EN ZONES EXPOSEES 3-1 - PROTECTION DES PERSONNES .
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19970009
+    - REGLEMENT_PPR - PPRi de Labastide Cezeracq (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM19970009/document/793d9873-2f28-46c1-9c2f-3555ff593d61
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE I ll - MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 15)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 17'
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 18'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:56:12+00:00'

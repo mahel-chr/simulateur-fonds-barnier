@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38RTM19780013
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: document Nom du document 14/10/2024 Règlement du PPR 38RTM19780013 - REGLEMENT_PPR
+    - 38207_R111_3_REGLEMENT_19780427.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19780013/document/a5c4ebb1-835a-4586-954b-cba951f3ef2f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:42:16+00:00'

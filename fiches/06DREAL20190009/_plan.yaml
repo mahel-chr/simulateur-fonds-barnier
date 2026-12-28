@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 06DREAL20190009
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DREAL20190009/document/1e2f2128-8c1f-47c3-871a-79c40debeea3
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'TITRE        I ll : MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p.
+    82)'
+  - Article 21.1 Recommandations pour les biens et activités existants (p. 83)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:46:35+00:00'

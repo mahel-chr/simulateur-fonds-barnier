@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 95PREF20010179
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/95PREF20010179/document/00885944-c71b-4eb3-9c03-20cf6e1cf952
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE 9 (p. 3)
+  - TITRE V MESURES COMPLÉMENTAIRES SUR LES BIENS ET ACTIVITÉS EXISTANTS 10 (p. 3)
+  - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE V MESURES COMPLÉMENTAIRES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 12)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:14+00:00'

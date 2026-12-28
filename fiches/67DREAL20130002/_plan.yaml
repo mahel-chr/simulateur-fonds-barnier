@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 67DREAL20130002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 67DREAL20130002
+    - REGLEMENT_PPR - Sarre (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/67DREAL20130002/document/5a8764a8-cb9d-4ae7-a231-5e987b17ff1e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE | (p. 2)
+  - CHAPITRE 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 21)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:32:53+00:00'

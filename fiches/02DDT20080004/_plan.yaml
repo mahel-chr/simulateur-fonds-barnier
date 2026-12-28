@@ -1,0 +1,55 @@
+fiche:
+  id_gaspar: 02DDT20080004
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 23
+      phrase: 'Les prescriptions suivantes s’appliquent ésalement aux biens futurs
+        mais aussi pour les biens existants dans un délai de 5 ans (conformément à
+        Particle R 562-5 du code de l’environnement) : 1-Dans les zones de débordement
+        de rus, munir les réseaux eaux usées et/ou pluviaux d’un dispositifanti- retour
+        ou d’une vanne permettant d''isoler de l’extérieur. 2-Pour les organismes
+        gestionnaires des réseaux (électricité,'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 23
+      phrase: 'Les prescriptions suivantes s’appliquent ésalement aux biens futurs
+        mais aussi pour les biens existants dans un délai de 5 ans (conformément à
+        Particle R 562-5 du code de l’environnement) : 1-Dans les zones de débordement
+        de rus, munir les réseaux eaux usées et/ou pluviaux d’un dispositifanti- retour
+        ou d’une vanne permettant d''isoler de l’extérieur. 2-Pour les organismes
+        gestionnaires des réseaux (électricité,'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20080004/document/30314d84-1bf9-4062-968a-0b48d2930be8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 6 Prescriptions et mesures obligatoires pour le bâti existant... (p. 2)
+  - 1- Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 13)
+  - ARTICLE 6 — PRÉSCRIPTIONS ETMESURES OBLIGATOIRES POUR LE BÂTI EXISTANT (p. 23)
+  - ARTICLE 7 RECOMMANDATIONS APPLICABLES AUX BIENS EXISTANTS | (p. 23)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:37:31+00:00'

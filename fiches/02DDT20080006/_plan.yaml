@@ -1,0 +1,85 @@
+fiche:
+  id_gaspar: 02DDT20080006
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 23
+      phrase: À 5- Les constructions et extensions de bâtiments directement liées
+        aux mises aux normes des activités | existantes et sous réserve que leur implantation
+        ne puisse se faire techniquement dans une zone moins { dangereuse et que leur
+        vulnérabilité soit minimisée, ! -23- 6- Les équipements d'intérêt général
+        de sports de plein air, les installations ludiques liées à la présence de
+        | l'eau (sports nautiques, pêche,
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: 'Î 1- Les matériaux utilisés en dessous du TN + 0,30 m pour les zones
+        bleu clair ou TN + 0,50 m pour les î zones bleu clair hachurées, seront choisis
+        pour résister à une immersion prolongée : © traitement anti-corrosion des
+        parties métalliques ; © pas de liants à base de plâtre ; © pas de revêtement
+        de sols ou de murs sensibles à l’humidité : i o matériaux hydrofuges pour
+        l’isolation ; o résistance à des'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: Ê 2- Installer au-dessus du TN + 0,30 m pour les zones bleu clair ou
+        TN + 0,50 m pour les zones bleu clair ‘ théalcéhpuhroéneisq uleess ; éiqnusitaplelmaetinotnss
+        dsencshiabulefsf a:g er,éseaux, équipements et appareils électriques, électroniques,
+        ou ‘ 3- Les terrains de camping et parcs résidentiels de loisirs existants
+        doivent se conformer aux prescriptions relatives à la sécurité (notamment
+        vis à vis des
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 29
+      phrase: 'En complément et chaque fois que cela s''avère nécessaire, des pompes
+        d''épuisement de caractéristiques et de débit suffisants pourront être mises
+        en place, afin de permettre l''évacuation des eaux d''infiltration et retarder
+        la montée à l’intérieur des bâtiments (4fention : dans certains cas, le pompage
+        à outrance peut provoquer l''entraînement des particulesfines du sol et déstabiliser
+        les structures bâties). 5|'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20080006/document/e3015497-99d8-4836-9abf-5540fdafa58a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2- L'aménagement et les changements d'affectation des constructions existantes,
+    les constructions (p. 23)
+  - 4.3 Prescriptions et mesures obligatoires (p. 27)
+  - 1- Le réaménagement de constructions existantes sera conçu de manière à garantir
+    la sécurité des (p. 29)
+  controles:
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    23'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:19+00:00'

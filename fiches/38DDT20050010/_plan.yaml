@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 38DDT20050010
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ument Nom du document 14/10/2024 Règlement du PPR 38DDT20050010 - REGLEMENT_PPR
+    - 38511_PPRN_REGLEMENT_20070802_REV1.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20050010/document/803ce557-be13-4a12-b654-f8020c5c5a77
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 2)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 27)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:46:23+00:00'

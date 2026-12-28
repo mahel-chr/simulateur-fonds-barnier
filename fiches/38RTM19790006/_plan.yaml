@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38RTM19790006
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: document Nom du document 14/10/2024 Règlement du PPR 38RTM19790006 - REGLEMENT_PPR
+    - 38362_R111_3_REGLEMENT_19880524.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19790006/document/b9033a34-0c71-48a0-bd10-ae15727ed9da
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:52:50+00:00'

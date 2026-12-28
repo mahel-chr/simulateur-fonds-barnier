@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 66DDTM20040002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: u document 14/10/2024 Règlement du PPR 66DDTM20040002 - REGLEMENT_PPR -
+    Saint_Féliu_d_Amont_Saint_Féliu_d_Avall_Le_Soler (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20040002/document/013e7284-3922-4224-8fd6-66692c78d42b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:36:43+00:00'

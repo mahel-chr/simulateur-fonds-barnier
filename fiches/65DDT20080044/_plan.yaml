@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 65DDT20080044
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/65DDT20080044/document/d1fa4895-ef37-4e6e-9e31-3fc8e2d5f182
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre I lI- Mesures applicables aux biens et activités existants (p. 4)
+  - Titre IV Mesures de prévention, de protection et de sauvegarde (p. 5)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:42:57+00:00'

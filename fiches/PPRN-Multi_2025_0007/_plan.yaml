@@ -1,0 +1,304 @@
+fiche:
+  id_gaspar: PPRN-Multi_2025_0007
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: 'Règlement PPR débordement du Cousin 17 Sont admis au niveau du terrain
+        naturel : e Les cultures annuelles et les pacages. e Les activités et occupations
+        temporaires pouvant être annulées ou interrompues avec une évacuation normale
+        et complète des personnes et des biens dans un délai inférieur à 24 heures.
+        e Les parcs de stationnement non souterrains, à l''air libre ou au rez-de-
+        chaussée des bâtiments à condition :'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: e Garantir la sécurité des personnes (notamment des employés, sous-
+        traitants ou clients susceptibles d'être présents sur le site) en cas d'inondation
+        par la création d'un espace refuge. e Aïficher des consignes de sécurité et
+        la conduite à tenir en cas d'inondation par débordement du Cousin dans les
+        locaux sous deux ans à compter de l'approbation du présent plan. e Empêcher
+        la flottaison d'objets et limiter les
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: e Garantir la sécurité des personnes (notamment des employés, sous-
+        traitants ou clients susceptibles d'être présents sur le site) en cas d'inondation
+        par la création d'un espace refuge. e Aïficher des consignes de sécurité et
+        la conduite à tenir en cas d'inondation par débordement du Cousin dans les
+        locaux sous deux ans à compter de l'approbation du présent plan. e Empêcher
+        la flottaison d'objets et limiter les
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: Les cuves et bouteilles d'hydrocarbure, les réserves de bois ou de chauffage,
+        les constructions légères et, d'une manière générale, tous les objets ou produits
+        polluants ou (et) flottants susceptibles d'être mobilisés par la crue doivent
+        être mis à hors d'eau ou à défaut solidement arrimés. e Matérialiser les emprises
+        des piscines, bassins enterrés et regards existants. u 4.2.1.2 Recommandations
+        e Réaliser un plan
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: Les cuves et bouteilles d'hydrocarbure, les réserves de bois ou de chauffage,
+        les constructions légères et, d'une manière générale, tous les objets ou produits
+        polluants ou (et) flottants susceptibles d'être mobilisés par la crue doivent
+        être mis à hors d'eau ou à défaut solidement arrimés. e Matérialiser les emprises
+        des piscines, bassins enterrés et regards existants. u 4.2.1.2 Recommandations
+        e Réaliser un plan
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: Les cuves et bouteilles d'hydrocarbure, les réserves de bois ou de chauffage,
+        les constructions légères et, d'une manière générale, tous les objets ou produits
+        polluants ou (et) flottants susceptibles d'être mobilisés par la crue doivent
+        être mis à hors d'eau ou à défaut solidement arrimés. e Matérialiser les emprises
+        des piscines, bassins enterrés et regards existants. u 4.2.1.2 Recommandations
+        e Réaliser un plan
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: 'Les mesures sont par exemples: “ Traiter les éventuelles fissures pénétrantes
+        et la façade : =“ Installer un clapet anti-retour sur les conduites d''évacuation
+        des eaux'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: 'usées et autres susceptibles de générer des remontées d''eau par refoulement
+        ; # Occulter par des dispositifs temporaires les bouches d''aération et de
+        ventilation ainsi que les trappes d''accès au vide sanitaire (quand il existe)
+        situées en tout ou partie au dessous du niveau de l''orage de référence ;
+        “ Colmater les gaines des réseaux (réseaux électriques, téléphoniques, etc.)
+        également susceptibles de générer des'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: 'Les mesures sont par exemples: 1. traiter les éventuelles fissures
+        pénétrantes et la façade ; 2, installer, dans la mesure du possible, des systèmes
+        d''obturation amovible d''une hauteur maximale de 1 m (par exemple, des batardeaux)
+        au niveau des ouvertures afin de limiter ou retarder les entrées d''eau ;
+        3. installer un clapet anti-retour sur les conduites d''évacuation des eaux
+        usées et autres susceptibles de générer'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: 'Les mesures sont par exemples: 1. traiter les éventuelles fissures
+        pénétrantes et la façade ; 2, installer, dans la mesure du possible, des systèmes
+        d''obturation amovible d''une hauteur maximale de 1 m (par exemple, des batardeaux)
+        au niveau des ouvertures afin de limiter ou retarder les entrées d''eau ;
+        3. installer un clapet anti-retour sur les conduites d''évacuation des eaux
+        usées et autres susceptibles de générer'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Règlement PPR débordement du Cousin 28 4. occulter par des dispositifs
+        temporaires les bouches d'aération et de ventilation ainsi que les trappes
+        d'accès au vide sanitaire (quand il existe) situées en tout ou partie au dessous
+        du niveau de la crue de référence {crue 1910) ; 5. colmater les gaines des
+        réseaux (réseaux électriques, téléphoniques, etc...) également susceptibles
+        de générer des remontées d'eau par
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Règlement PPR débordement du Cousin 29 Énoncé des mesures : e Les ouvertures
+        telles que bouches d''aération, d''évacuations, drains et vide sanitaire,
+        situés sous la cote de référence, devront être équipés de dispositifs bloquant
+        les détritus et objets (en pratique des grilles fines). e Les dépôts extérieurs
+        de matériaux flottants (bois de chauffage ou autres), situés en dessous de
+        la cote de référence, doivent être'
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Règlement PPR débordement du Cousin 29 Énoncé des mesures : e Les ouvertures
+        telles que bouches d''aération, d''évacuations, drains et vide sanitaire,
+        situés sous la cote de référence, devront être équipés de dispositifs bloquant
+        les détritus et objets (en pratique des grilles fines). e Les dépôts extérieurs
+        de matériaux flottants (bois de chauffage ou autres), situés en dessous de
+        la cote de référence, doivent être'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Règlement PPR débordement du Cousin 29 Énoncé des mesures : e Les ouvertures
+        telles que bouches d''aération, d''évacuations, drains et vide sanitaire,
+        situés sous la cote de référence, devront être équipés de dispositifs bloquant
+        les détritus et objets (en pratique des grilles fines). e Les dépôts extérieurs
+        de matériaux flottants (bois de chauffage ou autres), situés en dessous de
+        la cote de référence, doivent être'
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Règlement PPR débordement du Cousin 29 Énoncé des mesures : e Les ouvertures
+        telles que bouches d''aération, d''évacuations, drains et vide sanitaire,
+        situés sous la cote de référence, devront être équipés de dispositifs bloquant
+        les détritus et objets (en pratique des grilles fines). e Les dépôts extérieurs
+        de matériaux flottants (bois de chauffage ou autres), situés en dessous de
+        la cote de référence, doivent être'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Règlement PPR débordement du Cousin 29 Énoncé des mesures : e Les ouvertures
+        telles que bouches d''aération, d''évacuations, drains et vide sanitaire,
+        situés sous la cote de référence, devront être équipés de dispositifs bloquant
+        les détritus et objets (en pratique des grilles fines). e Les dépôts extérieurs
+        de matériaux flottants (bois de chauffage ou autres), situés en dessous de
+        la cote de référence, doivent être'
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: e Lorsque cela est possible, rehausser les planchers existants ou installer
+        les planchers nouveaux au-dessus de la cote de référence. e Pour les constructions
+        à usage d'habitation situés en zone rouge (hauteur d'eau supérieure à 1 m),
+        il est très fortement recommandé de créer un espace refuge accessible de l'intérieur
+        et de l'extérieur et à même de recevoir les personnes et les biens déplaçables
+        dans l'attente des
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: e Lorsque cela est possible, rehausser les planchers existants ou installer
+        les planchers nouveaux au-dessus de la cote de référence. e Pour les constructions
+        à usage d'habitation situés en zone rouge (hauteur d'eau supérieure à 1 m),
+        il est très fortement recommandé de créer un espace refuge accessible de l'intérieur
+        et de l'extérieur et à même de recevoir les personnes et les biens déplaçables
+        dans l'attente des
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: e Lorsque cela est possible, rehausser les planchers existants ou installer
+        les planchers nouveaux au-dessus de la cote de référence. e Pour les constructions
+        à usage d'habitation situés en zone rouge (hauteur d'eau supérieure à 1 m),
+        il est très fortement recommandé de créer un espace refuge accessible de l'intérieur
+        et de l'extérieur et à même de recevoir les personnes et les biens déplaçables
+        dans l'attente des
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Multi_2025_0007/document/bb9dfaff-049c-4fa6-9867-b6c45132fad5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3 Biens existants (p. 12)
+  - 3.3 Biens existants (p. 19)
+  - 4 Mesures de prévention, de protection et de sauvegarde (p. 23)
+  - 4.2.1.1 Mesures obligatoires (p. 26)
+  - 4.2.2.1 Mesures obligatoires (p. 28)
+  - 4.3 Mesures de réduction et limitation de la vulnérabilité pour l'habitat (p.
+    0)
+  - 4.3.1 Mesures obligatoires (p. 29)
+  - 4.3.2.2 Mesures sur la construction en elle-même (p. 31)
+  controles:
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 17'
+  - 'mise_hors_eau_electricite/obligatoire : citation introuvable mot pour mot à la
+    page 28'
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 29'
+  - 'clapets_anti_retour/recommande : citation introuvable mot pour mot à la page
+    29'
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 29'
+  - 'balisage_piscines/recommande : citation introuvable mot pour mot à la page 29'
+  - 'ouvrants_occultation/recommande : citation introuvable mot pour mot à la page
+    29'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:51+00:00'

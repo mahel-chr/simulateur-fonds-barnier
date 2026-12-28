@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 69SNRS20030029
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' document Nom du document 14/10/2024 Règlement du PPR 69SNRS20030029 -
+    REGLEMENT_PPR - 38448_PPRI_REGLEMENT_19970930.pdf (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/69SNRS20030029/document/39c89490-73ea-4cb9-a151-054d9b22da0f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:45:42+00:00'

@@ -1,0 +1,39 @@
+fiche:
+  id_gaspar: 06DDTM20050005
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: 'N (angie obtus). NS Le schéma ci-contre illustre la définition de l’angle
+        « : me | ( I IL peut arriver qu''un site soit concerné par S plusieurs directions
+        de propagation ; il convient alors de >\ n È retenir les dispositions les
+        plus contraignantes pour DE; chacune d’elle. œ Hauteur des renforcements {
+        Les renforcements de façades permettant de résister aux dépressions et surpressions
+        font '' référence à la notion de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20050005/document/fb425863-5257-4468-b128-d8b6ddaa5e64
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article II L2 - Recommandations pour les biens et activités existants 10 (p. 0)
+  - Article II L1 - Obligations pour les biens et activités existants (p. 11)
+  - Article II E2 -— Recommandations pour les biens et activités existants (p. 11)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:36:44+00:00'

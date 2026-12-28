@@ -1,0 +1,87 @@
+fiche:
+  id_gaspar: 02DDT20070016
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: La totalité des prescriptions suivantes s’appliquent aux travaux ou
+        occupations du sol visés à l’article 4.2, mais également à tout travaux de
+        rénovation. ee Les prescriptions numérotées de 3 à 7 sont également des mesures
+        obligatoires qui s’appliquent sur biens existants avant la date d’approbation
+        du PPR. Elles devront être exécutées dans un délai de 5 ans après la date
+        d’approbation du plan. - SARA 1- Les
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: La totalité des prescriptions suivantes s’appliquent aux travaux ou
+        occupations du sol visés à l’article 4.2, mais également à tout travaux de
+        rénovation. ee Les prescriptions numérotées de 3 à 7 sont également des mesures
+        obligatoires qui s’appliquent sur biens existants avant la date d’approbation
+        du PPR. Elles devront être exécutées dans un délai de 5 ans après la date
+        d’approbation du plan. - SARA 1- Les
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: La totalité des prescriptions suivantes s’appliquent aux travaux ou
+        occupations du sol visés à l’article 4.2, mais également à tout travaux de
+        rénovation. ee Les prescriptions numérotées de 3 à 7 sont également des mesures
+        obligatoires qui s’appliquent sur biens existants avant la date d’approbation
+        du PPR. Elles devront être exécutées dans un délai de 5 ans après la date
+        d’approbation du plan. - SARA 1- Les
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: La totalité des prescriptions suivantes s’appliquent aux travaux ou
+        occupations du sol visés à l’article 4.2, mais également à tout travaux de
+        rénovation. ee Les prescriptions numérotées de 3 à 7 sont également des mesures
+        obligatoires qui s’appliquent sur biens existants avant la date d’approbation
+        du PPR. Elles devront être exécutées dans un délai de 5 ans après la date
+        d’approbation du plan. - SARA 1- Les
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070016/document/0306f333-6e01-4279-a5ee-7123918cb39f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.3 Prescriptions et mesures obligatoires Prescriptions s’appliquant aux travaux
+    ou (p. 20)
+  - 1- Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 23)
+  - 2- L'aménagement et les changements d'affectation des constructions existantes,
+    les constructions (p. 23)
+  - 1- Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 25)
+  - 43- Prescriptions et mesures obligatoires (p. 27)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:56+00:00'

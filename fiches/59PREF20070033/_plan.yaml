@@ -1,0 +1,36 @@
+fiche:
+  id_gaspar: 59PREF20070033
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 59PREF20070033
+    - REGLEMENT_PPR - Règlement de la Lys aval (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59PREF20070033/document/66533aba-dc54-49cc-b483-a673cd897f25
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 de définir les mesures de prévention, de protection et de sauvegarde qui doivent
+    être prises, dans (p. 3)
+  - 4.3 Dispositions complémentaires à appliquer aux biens existants (p. 12)
+  - 4.3.2 Prescriptions obligatoires concernant le stockage (p. 12)
+  - 4.3.3 Mesures obligatoires relatives aux campings (p. 12)
+  - 4.3 Dispositions complémentaires à appliquer aux biens existants (p. 19)
+  - 4.3 Dispositions complémentaires à appliquer aux biens existants (p. 25)
+  - 4.3.2 Prescriptions obligatoires concernant le stockage (p. 26)
+  - 4.3.3 Mesures obligatoires relatives aux campings (p. 26)
+  - 4.3 Dispositions complémentaires à appliquer aux biens existants (p. 31)
+  - 4.3.2 Prescriptions obligatoires concernant le stockage (p. 32)
+  - 4.3 Dispositions complémentaires à appliquer aux biens existants (p. 37)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''ouvrants_occultation'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:46+00:00'

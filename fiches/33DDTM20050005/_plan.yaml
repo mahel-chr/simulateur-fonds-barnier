@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 33DDTM20050005
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: MESURES OBLIGATOIRES DANS UN DÉLAI DE 5 ANS , POUVANT BÉNÉFICIER DU
+        FPRNM POUR LES PARTICULIERS ‘ 41. MESURES INCOMBANT AUX PROPRIÉTAIRES EXPLOITANTS
+        OÙ UTILISATEURS DE CITERNES OÙ RÉSERVES AËRIENNES D'HYDROCARBURES LIQUIDES
+        OU LIQUÉFIÉS, DANS LA LIMITE DE 10 % DE LA VALEUR VÉNALE DU BIEN EXISTANT
+        Les propriétaires, exploitants ou utilisateurs de citernes ou réserves aériennes
+        d'hydrocarbures liquides ou liquéfiés
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/33DDTM20050005/document/18a8f73e-85fa-4eb5-b187-d8cc89e7f8cd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 18)
+  - 4.2 MESURES INCOMBANT À LA COMMUNE (p. 0)
+  - '4.241 POINTS D''EAU NORMALISÉS : (p. 18)'
+  - 4.2.2 MESURES CONCERNANT LA VOIRIE (p. 18)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:42:57+00:00'

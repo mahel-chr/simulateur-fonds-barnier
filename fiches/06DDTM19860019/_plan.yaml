@@ -1,0 +1,31 @@
+fiche:
+  id_gaspar: 06DDTM19860019
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM19860019/document/36846a8a-b054-4fa7-a1a9-998cc778504a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 2)
+  - ARTICLE II1.1 Recommandation de mesures de prévention, de protection et de sauvegarde
+    | (p. 2)
+  - ARTICLE II L2 - Recommandation de mesures de prévention, de protection et de sauvegarde
+    (p. 0)
+  - Article II L.1 - Recommandations de mesures de prévention, de protection et de
+    sauvegarde (p. 7)
+  - Article III.2 Recommandations de mesures de prévention, de protection et de sauvegarde
+    (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:45+00:00'

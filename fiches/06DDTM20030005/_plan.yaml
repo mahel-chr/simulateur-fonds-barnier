@@ -1,0 +1,39 @@
+fiche:
+  id_gaspar: 06DDTM20030005
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Les façades indirectement exposées, si 90 < & < 180° , (angle obtus).
+        re œ Le schéma ci-contre illustre la définition de l’angle @ : \( D Il peut
+        arriver qu''un site soit concerné par N plusieurs directions de propagation
+        ; il convient alors de A a retenir les dispositions les plus contraignantes
+        pour à chacune d’elle. œ Hauteur des renforcements Les renforcements de façades
+        permettant de résister aux dépressions et'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20030005/document/4ba876ce-142d-4085-abba-19135a7b6a08
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE I T MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE … 14 (p. 0)
+  - Article III.1 Obligations pour les biens et activités existants 14 (p. 2)
+  - Article III.2 Recommandations pour les biens et activités existants (p. 15)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:36:13+00:00'

@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 21DDT20010017
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement Saône 3 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/21DDT20010017/document/cb5096fc-e25b-4e84-87c5-3b238cf41512
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE... 21 (p. 2)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:38:03+00:00'

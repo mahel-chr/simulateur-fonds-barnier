@@ -1,0 +1,51 @@
+fiche:
+  id_gaspar: 25DREAL20110017
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: 'SILENE _: ° 6 P.P.R. Inondation - Vallée de la Bienne > Les surfaces
+        habitables des constructions devront être établies sur vide sanitaire, au
+        dessus de la cote atteinte par la crue centennale (Cf. plan de zonage - Annexe
+        3). > Les équipements fixes dont le fonctionnement est indispensable et qui
+        sont sensibles à l’eau (chaufferies, tableaux électriques, pompes, chaudières,
+        etc.) devront être mis hors d’eau. > Les'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/25DREAL20110017/document/1a732670-9661-45e9-9caf-01c84b4681f5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.2 MISE EN SECURITE DES PERSONNES ET REDUCTION DE LA VULNERABILITE DES BIENS
+    ET (p. 2)
+  - 2.2 MISE EN SECURITE DES PERSONNES ET REDUCTION DE LA VULNERABILITE DES BIENS
+    ET (p. 2)
+  - 3.2 MISE EN SECURITE DES PERSONNES ET REDUCTION DE LA VULNERABILITE DES BIENS
+    ET (p. 2)
+  - 4.2 MISE EN SECURITE DES PERSONNES ET REDUCTION DE LA VULNERABILITE DES BIENS
+    ET (p. 2)
+  - '2.2 __ MISE EN SECURITE DES PERSONNES ET REDUCTION DE LA 2:24: MUSE EN SECURITE
+    DES PERSONNES ET REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES (p.
+    8)'
+  - 4.2 _MISE EN SECURITE DES PERSONNES ET REDUCTION DE LA 22 "SE EI SECURITE DES
+    PERSONNES ET REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES (p. 14)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 8'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:37+00:00'

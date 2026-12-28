@@ -1,0 +1,79 @@
+fiche:
+  id_gaspar: 25DDT19970003
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: '2-4-1 : Prescriptions à réaliser dans les 5 ans pour les constructions
+        existantes Pour les constructions existant antérieurement à l''approbation
+        du présent PPRi, les travaux exigés au titre du présent article doivent être
+        réalisés dans un délai de 5 ans à compter de l''approbation du PPRi. Le coût
+        des travaux ne peut excéder 10 % de la valeur vénale ou estimée du bien à
+        cette même date. + Pour les établissements'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: '2-4-1 : Prescriptions à réaliser dans les 5 ans pour les constructions
+        existantes Pour les constructions existant antérieurement à l''approbation
+        du présent PPRi, les travaux exigés au titre du présent article doivent être
+        réalisés dans un délai de 5 ans à compter de l''approbation du PPRi. Le coût
+        des travaux ne peut excéder 10 % de la valeur vénale ou estimée du bien à
+        cette même date. + Pour les établissements'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: 'Ces prescriptions sont à réaliser à l’occasion du renouvellement des
+        équipements précités, ou, à défaut, dans un délai de 10 ans à compter de l''approbation
+        du présent PPRi. 2-4-3 : Recommandations ILest par ailleurs recommandé (non
+        exigé) : + de réaliser des dispositifs de vidange dans toutes les clôtures
+        susceptibles d''empêcher le ressuyage de la crue, °__d''implanter une clôture
+        autour des piscines qui ne sont pas'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: 'Ces prescriptions sont à réaliser à l’occasion du renouvellement des
+        équipements précités, ou, à défaut, dans un délai de 10 ans à compter de l''approbation
+        du présent PPRi. 2-4-3 : Recommandations ILest par ailleurs recommandé (non
+        exigé) : + de réaliser des dispositifs de vidange dans toutes les clôtures
+        susceptibles d''empêcher le ressuyage de la crue, °__d''implanter une clôture
+        autour des piscines qui ne sont pas'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/25DDT19970003/document/9182f631-5590-4f3b-b5bb-5ebc89313857
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2-4 Prescriptions pour les constructions existantes et futures (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:26+00:00'

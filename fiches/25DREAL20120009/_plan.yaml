@@ -1,0 +1,124 @@
+fiche:
+  id_gaspar: 25DREAL20120009
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Remarque : en application de l’article L.561-3 du code de l’environnement,
+        les études et travaux de prévention définis et rendus obligatoires par un
+        plan de prévention des risques naturels peuvent être subventionnés au titre
+        du fond de prévention des risques naturels majeurs. L''arrêté du 12 janvier
+        2005 fixe les modalités d’attribution des subventions (40 % pour les biens
+        à usage d’habitation, 20 % pour les biens à'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: Ainsi qu’il est écrit à l’article L562-1 paragraphe V du code de l’environnement
+        et à l’article 5, alinéa 3 du décret n°95-1089 du 5 octobre 1995 relatif aux
+        plans de prévention des risques naturels prévisibles, les travaux imposés,
+        dans cette partie, à des biens construits ou aménagés conformément aux dispositions
+        du code de l’urbanisme avant l’approbation du PPRi sont limités à 10 % de
+        la valeur vénale estimée du
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: Ainsi qu’il est écrit à l’article L562-1 paragraphe V du code de l’environnement
+        et à l’article 5, alinéa 3 du décret n°95-1089 du 5 octobre 1995 relatif aux
+        plans de prévention des risques naturels prévisibles, les travaux imposés,
+        dans cette partie, à des biens construits ou aménagés conformément aux dispositions
+        du code de l’urbanisme avant l’approbation du PPRi sont limités à 10 % de
+        la valeur vénale estimée du
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: Ainsi qu’il est écrit à l’article L562-1 paragraphe V du code de l’environnement
+        et à l’article 5, alinéa 3 du décret n°95-1089 du 5 octobre 1995 relatif aux
+        plans de prévention des risques naturels prévisibles, les travaux imposés,
+        dans cette partie, à des biens construits ou aménagés conformément aux dispositions
+        du code de l’urbanisme avant l’approbation du PPRi sont limités à 10 % de
+        la valeur vénale estimée du
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: Ainsi qu’il est écrit à l’article L562-1 paragraphe V du code de l’environnement
+        et à l’article 5, alinéa 3 du décret n°95-1089 du 5 octobre 1995 relatif aux
+        plans de prévention des risques naturels prévisibles, les travaux imposés,
+        dans cette partie, à des biens construits ou aménagés conformément aux dispositions
+        du code de l’urbanisme avant l’approbation du PPRi sont limités à 10 % de
+        la valeur vénale estimée du
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: Ainsi qu’il est écrit à l’article L562-1 paragraphe V du code de l’environnement
+        et à l’article 5, alinéa 3 du décret n°95-1089 du 5 octobre 1995 relatif aux
+        plans de prévention des risques naturels prévisibles, les travaux imposés,
+        dans cette partie, à des biens construits ou aménagés conformément aux dispositions
+        du code de l’urbanisme avant l’approbation du PPRi sont limités à 10 % de
+        la valeur vénale estimée du
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: IV.2.2. Mesures recommandées 1V:2.2.1. Mesures concernant l'électricité
+        et les équipements sensibles à l’eau + Installer des dispositifs de coupure
+        des réseaux techniques (électricité, eau, gaz), les prises de courant et les
+        équipements de chauffage électrique, de ventilation et climatisation au-dessus
+        de la cote de référence. + Installer des réseaux électriques de type descendant,
+        ne comportant pas de gaines
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/25DREAL20120009/document/3f925581-5629-4e12-92e3-a7632a98d984
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '11.2.2.1 Travaux sur et dans les bâtiments existants SONTADMIS : (p. 9)'
+  - IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 14)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''mise_hors_eau_equipements'',
+    ''produits_polluants'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:09+00:00'

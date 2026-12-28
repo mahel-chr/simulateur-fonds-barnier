@@ -1,0 +1,41 @@
+fiche:
+  id_gaspar: 62DDTM20000041
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 62DDTM20000041
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 11
+      phrase: '2.4.1 - Mesures d''information Dès l''approbation du P.P.R.I. et en
+        complément de l''information assurée par les services de l''Etat dans le département,
+        la commune devra assurer par tous les moyens l''information des populations
+        soumises au risque. Cette information portera sur : + la nature et l''impact
+        du risque, + les mesures préconisées par leP.P.R.I Une notice informative
+        accompagnera tous les arrêtés de permis de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 62DDTM20000041
+    - REGLEMENT_PPR - Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/62DDTM20000041/document/fde8b64a-92a9-45d6-87c9-789299770879
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 — Mesures de prévention, de protection et de sauvegarde (p. 11)
+  controles:
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    11'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:50:15+00:00'

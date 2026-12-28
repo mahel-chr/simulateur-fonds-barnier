@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 47DDT19970012
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 47DDT19970012 - REGLEMENT_PPR - COLAYRAC
+        SAINT CIRQ (s.d.)
+      page: 6
+      phrase: 'une avis géotechnique dont le cadre-type est joint en annexe du règlement
+        justifiera, par rapport à la nature hydrogéologique du terrain, des mesures
+        prise pour satisfaire aux exigences suivantes: ° l''implantation de la construction
+        et les terrassements qui en résultent (construction, accès, terrain) n’aggravent
+        pas le risque de glissement, e _les caractéristiques des fondations sont étudiées
+        avec soin en fonction'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 47DDT19970012 - REGLEMENT_PPR - COLAYRAC SAINT
+    CIRQ (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/47DDT19970012/document/bd28a989-002c-4567-8be9-e445d1dadd3d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 11.3 Mesures de prévention, de protection et de sauvegarde (p. 2)
+  - 11.3 Mesures de prévention, de protection et de sauvegarde (p. 4)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:41:53+00:00'

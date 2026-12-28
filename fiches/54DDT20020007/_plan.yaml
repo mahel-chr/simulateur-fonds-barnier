@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 54DDT20020007
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20020007/document/6be65476-eb4b-4e24-97dc-b401ec506eca
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.4 Mesures spécifiques aux constructions existantes :8 (p. 2)
+  - Article 2.4 Mesures spécifiques aux constructions existantes 12 (p. 2)
+  - Article 2.5 Mesures de prévention, de protection et de sauvegarde :12 (p. 2)
+  - 'Article 1.5 Mesures de prévention, de protection et de sauvegarde : (p. 9)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:46:50+00:00'

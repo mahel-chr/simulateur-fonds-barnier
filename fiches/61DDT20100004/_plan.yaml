@@ -1,0 +1,89 @@
+fiche:
+  id_gaspar: 61DDT20100004
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: 'sur les sites internet dédiés : www. vigicrues.gouv.fr et www. vigilance.meteofrance.com
+        Que doit faire la population ? Avant : prévoir les gestes essentiels +__ fermer
+        portes et fenêtres, + __ couper le gaz et l''électricité, + mettre les produits
+        au sec (surtout les produits toxiques : pesticides, produits d''entretien,
+        ..), *__amarrer les cuves et couper l''alimentation des chaudières à fuel,
+        -__ faire une réserve'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: 'sur les sites internet dédiés : www. vigicrues.gouv.fr et www. vigilance.meteofrance.com
+        Que doit faire la population ? Avant : prévoir les gestes essentiels +__ fermer
+        portes et fenêtres, + __ couper le gaz et l''électricité, + mettre les produits
+        au sec (surtout les produits toxiques : pesticides, produits d''entretien,
+        ..), *__amarrer les cuves et couper l''alimentation des chaudières à fuel,
+        -__ faire une réserve'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: '_ Dans le domaine de la construction, en local inondable, certains
+        choix techniques sont fortement recommandés : *__chauffage des locaux : éviter
+        le chauffage électrique (risque de court-circuit, risque d’électrocution par
+        la conductibilité de l’eau), mettre les chaudières hors d’eau, + __ mettre
+        tout appareil électromécanique hors d''eau, *__huisseries : choisir des matériaux
+        hydrophobes (PVC, aluminium).'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Pour toute extension, réhabilitation ou construction sur vide sanitaire
+        où remblais, il devra être appliqué les prescriptions suivantes : * sur gros
+        œuvre : mettre en place des dispositifs de coupure de remontées capillaires
+        entre les niveaux inondables et les niveaux hors d’eau, + sur réseaux électriques
+        : + __le tableau de commande sera scellé à une cote de 0,50m au-dessus de
+        la cote des plus hautes eaux de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/61DDT20100004/document/3c6d43ad-00ba-452b-b60a-397a413b97a6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 les travaux de changement de destination de constructions existantes qui produisent
+    une (p. 9)
+  - 8 tous travaux de réhabilitation et de changement de destination de constructions
+    existantes (p. 11)
+  - 9 tous travaux de réhabilitation et de changement de destination de constructions
+    existantes (p. 12)
+  - 2 Mesures obligatoires pour l'entretien des ouvrages et des cours d’eau à Ba-
+    (p. 14)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 20)
+  - 4.1 MESURES RECOMMANDEES (p. 20)
+  - 4.2 MESURES OBLIGATOIRES (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:38:21+00:00'

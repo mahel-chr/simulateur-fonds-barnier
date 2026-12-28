@@ -1,0 +1,107 @@
+fiche:
+  id_gaspar: 54DDT20080018
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l'approbation
+        du PPR eAfin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l’étiquetage appartient aux familles suivantes
+        R14, R29, R50 à 56, et R58 devront ? Au sens de l’annexe III de l’arrêté du
+        20 avril 1994 relatifà la déclaration, à la classification, l'emballage et
+        étiquetage des substances. être stockés
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l'approbation
+        du PPR eAfin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l’étiquetage appartient aux familles suivantes
+        R14, R29, R50 à 56, et R58 devront ? Au sens de l’annexe III de l’arrêté du
+        20 avril 1994 relatifà la déclaration, à la classification, l'emballage et
+        étiquetage des substances. être stockés
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: La preuve, apportée par un levé topographique avant toute intervention,
+        qu’un terrain naturel (hors remblais en situation irrégulière au titre de
+        la loi sur l'eau), tel qu’il existe à la date d’approbation du présent PPR
+        et sur lequel un projet est envisagé, se trouve au-dessus de la cote de crue
+        de référence applicable au secteur, dispense des obligations prévues dans
+        ce chapitre. Cependant, la réalisation de
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Dispositions constructives : mesures qu''il appartient au constructeur
+        de concevoir et de mettre en œuvre afin d’assurer l''intégrité de son ouvrage
+        ; elles relèvent du code de la construction et de l’habitation et non du code
+        de l’urbanisme. eEnjeux : personnes, biens, activités, moyens, patrimoine...susceptibles
+        d’être affectés par un phénomène naturel (appréciation des situations présentes
+        et futures) eExtension:'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Dispositions constructives : mesures qu''il appartient au constructeur
+        de concevoir et de mettre en œuvre afin d’assurer l''intégrité de son ouvrage
+        ; elles relèvent du code de la construction et de l’habitation et non du code
+        de l’urbanisme. eEnjeux : personnes, biens, activités, moyens, patrimoine...susceptibles
+        d’être affectés par un phénomène naturel (appréciation des situations présentes
+        et futures) eExtension:'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20080018/document/d2383f2a-abcc-4603-91c5-e19b229379ff
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.4 Mesures spécifiques aux constructions existantes 10 (p. 2)
+  - Article 2.4 Mesures spécifiques aux constructions existantes :......................1.4
+    (p. 2)
+  - Article 2.5 Mesures de prévention, de protection et de sauvegarde :..........................1S
+    (p. 0)
+  - Article 3.4 Mesures spécifiques aux constructions EXIStANTES see | 8 (p. 3)
+  - 'Article 1.4 Mesures spécifiques aux constructions existantes : (p. 10)'
+  - 'Article 1.5 Mesures de prévention, de protection et de sauvegarde : (p. 11)'
+  - 'Article 2.4 Mesures spécifiques aux constructions existantes : (p. 14)'
+  - 'Article 2.5 Mesures de prévention, de protection et de sauvegarde : (p. 15)'
+  - Article 3.4 Mesures spécifiques aux constructions existantes (p. 18)
+  - 'Article 3.5 Mesures de prévention, de protection et de sauvegarde : (p. 19)'
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 10'
+  - 'produits_polluants/recommande : citation introuvable mot pour mot à la page 10'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:29+00:00'

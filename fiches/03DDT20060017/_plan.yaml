@@ -1,0 +1,69 @@
+fiche:
+  id_gaspar: 03DDT20060017
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20060017
+        - REGLEMENT_PPR - PPRi_Val_Allier (s.d.)
+      page: 7
+      phrase: les remblais éventuels serant imiés à l'emaries du hâtmen et à son arcés.
+        Le “alutape see au maximun de À venicalement pour 3 horizoniaioment. _- es
+        ouvertures situées en dessous de la cote de référence [sauf celles destinées
+        au drainege des vides sanitaires) coivent ètre équipées d'ur système d'obiraion
+        en péricde GE CUS lors des travaux, les paities d'ouvrage siluées sous la
+        cote de référents + 30m, dewronl ètre
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20060017
+        - REGLEMENT_PPR - PPRi_Val_Allier (s.d.)
+      page: 7
+      phrase: les remblais éventuels serant imiés à l'emaries du hâtmen et à son arcés.
+        Le “alutape see au maximun de À venicalement pour 3 horizoniaioment. _- es
+        ouvertures situées en dessous de la cote de référence [sauf celles destinées
+        au drainege des vides sanitaires) coivent ètre équipées d'ur système d'obiraion
+        en péricde GE CUS lors des travaux, les paities d'ouvrage siluées sous la
+        cote de référents + 30m, dewronl ètre
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20060017
+        - REGLEMENT_PPR - PPRi_Val_Allier (s.d.)
+      page: 8
+      phrase: de créer des offices de déchetge au pied des murs de clôture cal font
+        obstace Ë l'écoulement — d'éliminer tout abetece à l'écoulement, inuiile où
+        asandonné de marérialser les emprises de piscines, bassins axistants (rarquagss
+        vsitlés au-dessus dela cote de référence], — d'installer des tarpéns d'assanssement
+        véreuilébles pour 85 paies 26 ‘éseaux pouvant être rises en carge lors des
+        néndatisis — d'utiliser des
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20060017
+    - REGLEMENT_PPR - PPRi_Val_Allier (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/03DDT20060017/document/986109ae-191e-4b3e-967e-274c39aa210b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 21 Biens existants (p. 6)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:34+00:00'

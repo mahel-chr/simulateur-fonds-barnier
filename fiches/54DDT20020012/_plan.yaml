@@ -1,0 +1,66 @@
+fiche:
+  id_gaspar: 54DDT20020012
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l'approbation
+        du PPR + Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*} dont l'étiquetage appartient aux families suivantes
+        R14, R29, R50 à 56, et R58 devront être stockés dans des récipients étanches
+        résistants aux effets de la crue ou au-dessus de la cote de crue de référence.
+        + Afin de limiter la pénétration
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l'approbation
+        du PPR + Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*} dont l'étiquetage appartient aux families suivantes
+        R14, R29, R50 à 56, et R58 devront être stockés dans des récipients étanches
+        résistants aux effets de la crue ou au-dessus de la cote de crue de référence.
+        + Afin de limiter la pénétration
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20020012/document/6ff95094-5973-4726-801d-1f8c7d85ef8a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.4 Mesures spécifiques aux constructions existantes 0 (p. 2)
+  - 1.4.2 Mesures obligatoires... sense) (p. 2)
+  - Article 2.4 Mesures spécifiques aux constructions existantes 12 (p. 2)
+  - 2.4.2 Mesures obligatoires... st (p. 2)
+  - Article 2.5 Mesures de prévention, de protection et de sauvegarde 13 (p. 2)
+  - 3.4.2 Mesures obligatoires à mettre en œuvre dans un délai de 5 ans à compter
+    de (p. 3)
+  - Article 1.4 Mesures spécifiques aux constructions existantes | (p. 9)
+  - Article 1.5 Mesures de prévention, de protection et de sauvegarde (p. 10)
+  - Article 2.4 Mesures spécifiques aux constructions existantes (p. 12)
+  - 2.4.2 Mesures obligatoires (p. 13)
+  - Article 2.5 Mesures de prévention, de protection et de sauvegarde | (p. 13)
+  - Article 3.4 Mesures spécifiques aux constructions existantes (p. 16)
+  - Article 3.5 Mesures de prévention, de protection et de sauvegarde (p. 16)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''materiaux_hydrofuges'',
+    ''produits_polluants'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:44:13+00:00'
