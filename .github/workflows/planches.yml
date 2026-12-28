@@ -1,0 +1,66 @@
+name: Calage des plans de zonage PDF
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["planches/taches.jsonl", "barnier/sig/planches.py", "scripts/caler_planches.py"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: planches
+  cancel-in-progress: true
+
+jobs:
+  caler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml pymupdf opencv-python-headless geopandas pyogrio rasterio affine pyproj shapely
+      - name: Calage
+        env:
+          PYTHONPATH: .
+        run: python scripts/caler_planches.py planches/taches.jsonl ${{ matrix.part }} 20 sortie
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: planches-${{ matrix.part }}
+          path: sortie
+
+  publier:
+    needs: caler
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Images et index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/publier_planches.py parts
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add planches/journal.jsonl site/donnees/planches
+          git diff --cached --quiet || git commit -qm "Planches de zonage calées"
+          git pull -q --rebase origin main && git push -q origin main
+      - run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -475,10 +475,28 @@ export async function eligibilite(adresse, saisie = {}, { base = "donnees", etap
   }
   rep.reglement_plan = reglementPlan;
   const morts = new Set((await charger(base, "liens_morts.json")) || []);
-  for (const z of rep.zones) z.reglement_mort = !!(z.reglement && morts.has(z.reglement));
+  // Pièces Géorisques vérifiées de chaque plan ; copie du règlement quand le lien publié par la DDT ne répond plus
+  const [indexPieces, indexPlanches] = await Promise.all([charger(base, "pieces/index.json"), charger(base, "planches/index.json")]);
+  for (const plan of plans) {
+    plan.pieces = indexPieces?.includes(plan.id_gaspar) ? (await charger(base, `pieces/${plan.id_gaspar}.json`)) || [] : [];
+  }
+  for (const z of rep.zones) {
+    z.reglement_mort = !!(z.reglement && morts.has(z.reglement));
+    const copie = (plans.find(p => p.id_gaspar === z.id_gaspar)?.pieces || []).find(p => p.type === "REGLEMENT_PPR");
+    if (copie && (z.reglement_mort || !z.reglement)) z.reglement_copie = copie.url;
+  }
+  // Planches du plan de zonage PDF calées sur le cadastre, qui couvrent le bâtiment : lecture de la zone par l'utilisateur
+  const plansPdf = [];
+  for (const plan of plans) {
+    if (!indexPlanches?.includes(plan.id_gaspar)) continue;
+    for (const pl of (await charger(base, `planches/${plan.id_gaspar}.json`)) || []) {
+      const [[s, o], [n, e]] = pl.bornes;
+      if (lat >= s && lat <= n && lon >= o && lon <= e) plansPdf.push({ ...pl, plan: plan.libelle, id_gaspar: plan.id_gaspar });
+    }
+  }
   return { ...rep, adresse: geo, saisie,
     batiment: { source: bien.source_emprise, rnb: bien.id_rnb, cleabs: bat?.cleabs || null, usage_bdtopo: bat?.usage || null,
       date_creation: bat?.date_creation || null, geom: emprise },
     plans_commune: plans, servitudes: supListe, papis,
-    carte: { centre: [lon, lat], zones: carte } };
+    carte: { centre: [lon, lat], zones: carte, plans_pdf: plansPdf } };
 }
