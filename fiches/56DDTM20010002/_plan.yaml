@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 56DDTM20010002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR 56DDTM20010002
+    - REGLEMENT_PPR - réglement PPRI_OUST (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/56DDTM20010002/document/2c8f68f7-736e-49b6-a563-c5d91a5d25d0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.85
+validation: null
+date_lecture: '2026-12-28T16:44:00+00:00'

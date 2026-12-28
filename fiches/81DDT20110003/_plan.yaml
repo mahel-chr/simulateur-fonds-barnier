@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 81DDT20110003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    révision PPRI AGOUT AMONT (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/81DDT20110003/document/69a896c2-1eb8-44d1-8cd9-6ce98f5e8f71
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE V MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 21)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.909
+validation: null
+date_lecture: '2026-12-28T16:43:56+00:00'

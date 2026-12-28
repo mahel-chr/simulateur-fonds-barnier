@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 18DDT20050004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/18DDT20050004/document/dc0a60b4-ec8c-4044-9a1a-2c5f228e4e90
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.819
+validation: null
+date_lecture: '2026-12-28T16:43:58+00:00'

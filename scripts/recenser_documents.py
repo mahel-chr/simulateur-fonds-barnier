@@ -12,7 +12,7 @@ def un(i):
         return {"id_gaspar": i, "documents": documents(i)}
     except Exception as e:
         return {"id_gaspar": i, "erreur": str(e)[:150]}
-with open(journal, "a") as out, ThreadPoolExecutor(6) as ex:
+with open(journal, "a") as out, ThreadPoolExecutor(8) as ex:
     for k, r in enumerate(ex.map(un, [p for p in plans if p not in deja])):
         if "erreur" in r:
             continue

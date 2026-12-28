@@ -138,7 +138,11 @@ function afficher(r, duree) {
     <div class="etapes">${r.conditions.map(c => `<div class="etape s-${esc(c.statut)}"><h3>${esc(NOM_COND[c.nom] || c.nom)} · ${c.statut === "ok" ? "remplie" : c.statut === "ko" ? "non remplie" : "à confirmer"}</h3><p>${esc(c.detail)}</p><p class="src">${esc(c.source)}</p></div>`).join("")}</div>
   </div></section>
   <section class="band" style="padding-top:0"><div class="wrap deux">
-    <div><h2>Ce que dit le règlement</h2>${extraits}</div>
+    <div><h2>Ce que dit le règlement</h2>${extraits}${(r.reglement_plan || []).map(rp => `
+      <h3 style="margin-top:14px">${esc(rp.plan)} : zone du bâtiment non publiée</h3>
+      ${rp.extraits.length ? `<p class="meta">Le règlement impose, dans au moins une zone du plan, les mesures suivantes pour ce type de bien. Elles ne s'appliquent que si le bâtiment est dans la zone concernée : la DDT(M) le confirme.</p>
+        ${rp.extraits.map(c => `<blockquote>${esc(c.phrase)}<cite>${rp.url ? lien(rp.url, rp.fichier || "règlement") : esc(rp.fichier || "")}, page ${esc(c.page)}</cite></blockquote>`).join("")}`
+      : `<p class="meta">Aucune mesure obligatoire pour ce type de bien n'a été repérée par la lecture automatisée du ${rp.url ? lien(rp.url, "règlement") : "règlement"} ; à confirmer.</p>`}`).join("")}</div>
     <div><h2>Pièces et PAPI</h2>
       ${pieces ? `<ul>${pieces}</ul>` : `<p class="meta">Aucune servitude PM1/PM3 publiée au point.</p>`}
       ${r.papis.length ? `<ul>${r.papis.map(p => `<li>${esc(p.libelle)} (${esc(p.risques.join(", "))})</li>`).join("")}</ul>` : `<p class="meta">Aucun PAPI sur la commune.</p>`}

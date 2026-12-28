@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: PPRN-I_2023_0154
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR PPRN-I_2023_0154 - REGLEMENT_PPR - PPRi Ognon
+    basse vallee reglement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2023_0154/document/4a65a994-6770-4efe-9f4b-1542b3914b76
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T16:41:03+00:00'

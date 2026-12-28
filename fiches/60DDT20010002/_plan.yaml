@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 60DDT20010002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e de document Nom du document 14/10/2024 Règlement du PPR 60DDT20010002
+    - REGLEMENT_PPR - Reglement du PPRi Thérain aval (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/60DDT20010002/document/4ce02569-b571-4d73-a82c-2c19e46d9dd7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T16:43:58+00:00'

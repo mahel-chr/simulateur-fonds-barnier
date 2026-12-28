@@ -72,7 +72,8 @@ https://mahel-chr.github.io/simulateur-fonds-barnier/ : le navigateur interroge 
 
 `barnier/sig/auto.py`, `scripts/numeriser_pilote.py`. Plan de zonage PDF du PPRI de Laval (4 planches) :
 - calage automatique sur les bâtiments BD TOPO : 0,845 m/pixel, erreur 1,2 m mesurée sur 2 576 bâtiments de contrôle ;
-- lecture des couleurs : zone rouge recouvrée à 75 % (IoU), jaune 62 %, bleue 43 % ; 46 % des bâtiments en zone officielle sont classés dans la bonne zone. Insuffisant pour répondre : les zonages numérisés ne sont pas encore utilisés par le site.
+- lecture des couleurs : zone rouge recouvrée à 75 % (IoU), jaune 62 %, bleue 43 % ; 46 % des bâtiments en zone officielle sont classés dans la bonne zone. Seconde méthode (`zone_par_batiment`, couleur dominante dans un anneau autour de chaque bâtiment BD TOPO) : la bonne couleur de zone pour 68 % des bâtiments en zone officielle, la bonne zone exacte pour 60 %, précision de 72 % quand une zone est lue, 15 faux positifs sur 27 000 bâtiments hors zone.
+Insuffisant pour répondre : les zonages numérisés ne sont pas utilisés par le site. Pour les plans sans zonage publié, la voie fiable reste la demande des données vectorielles à la DDT (géostandard CNIG).
 
 ## Échelle nationale (28 décembre 2026)
 

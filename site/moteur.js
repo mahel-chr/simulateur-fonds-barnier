@@ -459,6 +459,18 @@ export async function eligibilite(adresse, saisie = {}, { base = "donnees", etap
   // zones moissonnées proches non rattachées à un plan de la commune : affichées, pas utilisées
   etape("regles");
   const rep = evaluer(bareme, bien, zones, papis, desaccord, `DDT(M) du département ${departement(insee)}`);
+  // Zone du bâtiment inconnue : ce que le règlement du plan impose dans au moins une de ses zones (information seule)
+  const reglementPlan = [];
+  for (const z of zones.filter(z => ["perimetre", "commune"].includes(z.origine_geometrie))) {
+    if (!indexFiches?.[z.plan.id_gaspar]?.zones?.includes("*")) continue;
+    const fp = await charger(base, `fiches/${z.plan.id_gaspar}.json`);
+    const f = ficheUtilisable(fp?.["*"]);
+    if (!f) continue;
+    const cibles = CIBLES[bien.usage];
+    reglementPlan.push({ plan: z.plan.libelle, id_gaspar: z.plan.id_gaspar, url: f.source?.url || null, fichier: f.source?.fichier || null,
+      statut: f.statut, extraits: obligatoires(f).filter(p => p.citation && cibles.includes(p.cible)).map(p => ({ ...p.citation, mesure: p.mesure })) });
+  }
+  rep.reglement_plan = reglementPlan;
   const morts = new Set((await charger(base, "liens_morts.json")) || []);
   for (const z of rep.zones) z.reglement_mort = !!(z.reglement && morts.has(z.reglement));
   return { ...rep, adresse: geo, saisie,
