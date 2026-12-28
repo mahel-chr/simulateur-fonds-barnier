@@ -123,3 +123,10 @@ def test_lecture_automatique_sans_obligation_ne_conclut_pas():
     assert r.verdict == "a_verifier"
     # validée, la même fiche conclut
     assert evaluer(bien(), [zone(fiche(statut="validee", aucune=True))]).verdict == "non_eligible"
+
+
+def test_lecture_automatique_avec_obligation_reste_a_verifier():
+    # une obligation repérée par la lecture automatisée ne suffit pas pour « éligible probable »
+    r = evaluer(bien(), [zone(fiche(statut="a_relire"))])
+    assert r.verdict == "a_verifier" and r.extraits
+    assert evaluer(bien(), [zone(fiche(statut="validee"))]).verdict == "probable"

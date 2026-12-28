@@ -291,6 +291,7 @@ export function conditionsEtpprn(bareme, z, bien) {
   else if (((f.zones_exclues || []).includes(z.code_zone) || f.aucune_obligation) && !FICHES_SURES.includes(f.statut))
     cs.push(C("zone", "inconnu", `Zone ${z.code_zone} : aucune mesure obligatoire repérée par la lecture automatique, à confirmer`, "zonage, fiche"));
   else if ((f.zones_exclues || []).includes(z.code_zone) || f.aucune_obligation) cs.push(C("zone", "ko", `Zone ${z.code_zone} : aucune mesure imposée sur l'existant`, "zonage, fiche"));
+  else if (!FICHES_SURES.includes(f.statut)) cs.push(C("zone", "inconnu", `Zone ${z.code_zone} (${z.type_zone}) : la lecture automatisée du règlement repère des mesures imposées sur l'existant, à confirmer`, "zonage, fiche"));
   else cs.push(C("zone", "ok", `Zone ${z.code_zone} (${z.type_zone}) : le règlement impose des mesures sur l'existant`, "zonage, fiche"));
 
   if (!f) cs.push(C("mesure", "inconnu", "Fiche absente", "fiche"));
@@ -305,7 +306,9 @@ export function conditionsEtpprn(bareme, z, bien) {
       const noms = [...new Set(obl.map(m => m.mesure.replaceAll("_", " ")))].sort().join(", ");
       const delais = obl.map(m => m.delai_ans).filter(Boolean);
       const delai = delais.length ? Math.min(...delais) : null;
-      cs.push(C("mesure", "ok", `Obligatoire : ${noms}` + (delai ? ` ; délai ${delai} ans` : ""), "fiche"));
+      const txt = `Obligatoire : ${noms}` + (delai ? ` ; délai ${delai} ans` : "");
+      if (FICHES_SURES.includes(f.statut)) cs.push(C("mesure", "ok", txt, "fiche"));
+      else cs.push(C("mesure", "inconnu", txt + " (lecture automatisée, à confirmer)", "fiche"));
     }
   }
 
