@@ -23,6 +23,10 @@ for dossier in sorted((R / "fiches").iterdir()):
 (D / "fiches" / "index.json").write_text(json.dumps(index, ensure_ascii=False))
 print(len(index), "plans avec fiches")
 
+import sys
+if "--sans-reseau" in sys.argv:
+    sys.exit(0)
+
 # Correspondance identifiant GASPAR -> couche CNIG de la Géoplateforme
 from barnier.sources import api
 cnig = {}

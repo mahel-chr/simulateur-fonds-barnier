@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relecture des fiches</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10131a);--ink:light-dark(#14171f,#e9ecf2);--mute:light-dark(#5a6170,#9aa3b5);--rule:light-dark(#dde1e8,#2a3040);--panel:light-dark(#f4f6f9,#171b25);--bleu:light-dark(#2457c5,#6d9bff);--ok:light-dark(#1d7a46,#4cc483);--ko:light-dark(#b42318,#ff7a6e);--inc:light-dark(#9a6700,#e8b34b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif}
+a{color:var(--bleu)}
+.band{padding:18px max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0 0 6px;font-weight:800}
+h2{font-size:20px;margin:0 0 8px}
+.sous{color:var(--mute);margin:0 0 12px;max-width:80ch}
+.barre{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:10px 0}
+label{display:block;font-size:14px;font-weight:600}
+input,select,textarea{font:16px "Public Sans",sans-serif;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+textarea{width:100%;min-height:70px}
+button{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+button.ko{background:var(--ko);color:#fff;border-color:var(--ko)}
+button.prim{background:var(--bleu);color:#fff;border-color:var(--bleu)}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+.grille{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
+#liste{list-style:none;margin:0;padding:0;max-height:75vh;overflow:auto;border:1px solid var(--rule);border-radius:6px}
+#liste li{padding:10px 12px;border-bottom:1px solid var(--rule);cursor:pointer}
+#liste li[aria-selected=true]{background:var(--panel);box-shadow:inset 4px 0 var(--bleu)}
+#liste small{color:var(--mute);display:block}
+.pastille{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;color:#fff;margin-left:6px}
+.p-validee{background:var(--ok)}.p-a_relire{background:var(--inc)}.p-rejetee{background:var(--ko)}.p-a_corriger{background:var(--ko)}
+blockquote{margin:6px 0 4px;padding:8px 12px;border-left:3px solid var(--bleu);background:var(--panel)}
+.presc{border-top:1px solid var(--rule);padding:10px 0}
+.meta{color:var(--mute);font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:800px){.grille{grid-template-columns:minmax(0,1fr)}#liste{max-height:40vh}}
+</style>
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <p class="note"><a href="index.html">← Simulateur</a></p>
+  <h1>Relecture des fiches de règlement</h1>
+  <p class="sous">Chaque fiche résume ce que le règlement d'une zone impose aux biens existants. Ouvrez le PDF à la page citée, vérifiez chaque mesure, puis validez ou signalez l'erreur. Une fiche n'est sûre, et la confiance « élevée » possible, qu'après validation. Vos décisions restent dans ce navigateur jusqu'à l'export.</p>
+  <div class="barre">
+    <div><label for="qui">Relecteur</label><input id="qui" placeholder="Nom de l'instructeur"></div>
+    <div><label for="filtre">Afficher</label><select id="filtre"><option value="prio">À relire en priorité</option><option value="a_relire">Toutes les fiches à relire</option><option value="faites">Mes décisions</option><option value="tout">Tout</option></select></div>
+    <div><label for="cherche">Plan ou zone</label><input id="cherche" placeholder="ex. 53DREAL20200001"></div>
+    <button class="prim" id="exporter">Exporter mes décisions</button>
+  </div>
+  <p class="note" id="compte"></p>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap grille">
+  <ul id="liste" role="listbox" aria-label="Fiches"></ul>
+  <div id="fiche"><p class="meta">Choisissez une fiche dans la liste.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+  <h2>Comment les décisions sont prises en compte</h2>
+  <p class="note">« Exporter » télécharge un fichier <code>validations-AAAA-MM-JJ.json</code>. Déposez-le dans le dossier <code>validations/</code> du dépôt (bouton « Add file → Upload files » sur GitHub) : les fiches sont mises à jour et le site republié automatiquement.</p>
+</div></div>
+
+<script type="module">
+{
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const CLE = "relecture-fiches-v1";
+let decisions = {};
+try { decisions = JSON.parse(localStorage.getItem(CLE) || "{}"); } catch { decisions = {}; }
+try { $("qui").value = localStorage.getItem(CLE + "-qui") || ""; } catch {}
+$("qui").addEventListener("input", () => { try { localStorage.setItem(CLE + "-qui", $("qui").value); } catch {} });
+const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(decisions)); } catch {} };
+
+const index = await (await fetch("donnees/fiches/index.json")).json();
+const plans = {};
+const items = [];
+for (const gid of Object.keys(index)) {
+  for (const zone of index[gid].zones) items.push({ gid, zone, cle: `${gid}/${zone}` });
+}
+async function plan(gid) { return plans[gid] ||= await (await fetch(`donnees/fiches/${gid}.json`)).json(); }
+// priorité : fiches avec au moins une mesure obligatoire citée, puis le pilote
+const avecObl = new Set();
+await Promise.all(Object.keys(index).map(async gid => {
+  const p = await plan(gid);
+  for (const [z, f] of Object.entries(p)) if ((f.prescriptions || []).some(x => x.modalite === "obligatoire")) avecObl.add(`${gid}/${z}`);
+}));
+
+let courant = null, debut = 0;
+function statut(it) { return decisions[it.cle]?.decision || plans[it.gid]?.[it.zone]?.statut || "a_relire"; }
+function liste() {
+  const f = $("filtre").value, q = $("cherche").value.trim().toLowerCase();
+  let l = items.filter(it => !q || it.cle.toLowerCase().includes(q));
+  if (f === "prio") l = l.filter(it => avecObl.has(it.cle) && !decisions[it.cle] && statut(it) !== "validee");
+  if (f === "a_relire") l = l.filter(it => statut(it) === "a_relire" && !decisions[it.cle]);
+  if (f === "faites") l = l.filter(it => decisions[it.cle]);
+  l.sort((a, b) => (b.gid === "53DREAL20200001") - (a.gid === "53DREAL20200001") || a.cle.localeCompare(b.cle));
+  $("liste").innerHTML = l.slice(0, 400).map(it => `<li role="option" data-cle="${esc(it.cle)}" aria-selected="${it.cle === courant}">${esc(it.zone)}<span class="pastille p-${esc(statut(it))}">${esc(statut(it).replace("_", " "))}</span><small>${esc(it.gid)}</small></li>`).join("") || `<li>Aucune fiche.</li>`;
+  const nb = Object.keys(decisions).length;
+  $("compte").textContent = `${items.length} fiches, ${avecObl.size} avec au moins une mesure obligatoire citée. ${nb} décision${nb > 1 ? "s" : ""} en attente d'export.`;
+}
+$("filtre").addEventListener("change", liste);
+$("cherche").addEventListener("input", liste);
+$("liste").addEventListener("click", e => { const li = e.target.closest("li[data-cle]"); if (li) ouvrir(li.dataset.cle); });
+
+async function ouvrir(cle) {
+  courant = cle; debut = Date.now();
+  const [gid, ...z] = cle.split("/"); const zone = z.join("/");
+  const f = (await plan(gid))[zone];
+  const url = f.source?.url;
+  const lienPage = p => url ? `<a href="${esc(url)}#page=${esc(p)}" target="_blank" rel="noopener">ouvrir le PDF page ${esc(p)}</a>` : `page ${esc(p)} de ${esc(f.source?.fichier || "")}`;
+  const d = decisions[cle];
+  $("fiche").innerHTML = `
+    <h2>Zone ${esc(zone)} <span class="pastille p-${esc(statut({ gid, zone, cle }))}">${esc(statut({ gid, zone, cle }).replace("_", " "))}</span></h2>
+    <p class="meta">${esc(gid)} · ${esc(f.source?.fichier || "")} ${url ? `· <a href="${esc(url)}" target="_blank" rel="noopener">règlement complet</a>` : ""} · ${esc(f.source?.lecture || "")}</p>
+    ${f.aucune_obligation ? `<p><b>La lecture n'a trouvé aucune mesure obligatoire sur l'existant.</b> ${f.citation_aucune ? `<blockquote>${esc(f.citation_aucune.phrase)}</blockquote>${lienPage(f.citation_aucune.page)}` : "Vérifiez le chapitre sur les biens existants."}</p>` : ""}
+    ${(f.prescriptions || []).map(p => `<div class="presc"><b>${esc(p.mesure.replaceAll("_", " "))}</b> · ${esc(p.modalite)} · ${esc(p.cible)}${p.delai_ans ? ` · délai ${esc(p.delai_ans)} ans` : ""}${p.plafond_part_vv ? ` · plafond ${Math.round(p.plafond_part_vv * 100)} % VV` : ""}
+      ${p.citation ? `<blockquote>${esc(p.citation.phrase)}</blockquote><span class="note">${lienPage(p.citation.page)}</span>` : ""}</div>`).join("")}
+    ${(f.rapport_lecture?.ecarts || []).length || (f.rapport_lecture?.controles || []).length ? `<p class="note">Points signalés par les contrôles : ${[...(f.rapport_lecture.ecarts || []), ...(f.rapport_lecture.controles || [])].map(esc).join(" ; ")}</p>` : ""}
+    <label for="commentaire" style="margin-top:12px">Correction ou remarque</label>
+    <textarea id="commentaire" placeholder="ex. le délai est de 2 ans ; mesure recommandée, pas obligatoire ; zone non concernée">${esc(d?.commentaire || "")}</textarea>
+    <div class="actions">
+      <button class="ok" data-d="validee">Fiche exacte : valider</button>
+      <button data-d="a_corriger">À corriger (préciser ci-dessus)</button>
+      <button class="ko" data-d="rejetee">Fiche fausse</button>
+      ${d ? `<button data-d="">Annuler ma décision</button>` : ""}
+    </div>
+    <p class="note">${d ? `Décision « ${esc(d.decision)} » le ${esc(new Date(d.date).toLocaleString("fr-FR"))} par ${esc(d.par)}.` : ""}</p>`;
+  $("fiche").querySelectorAll("button[data-d]").forEach(b => b.addEventListener("click", () => decider(cle, b.dataset.d)));
+  liste();
+}
+
+function decider(cle, decision) {
+  if (decision && !$("qui").value.trim()) { $("qui").focus(); $("qui").setAttribute("aria-invalid", "true"); return; }
+  if (!decision) delete decisions[cle];
+  else decisions[cle] = { decision, par: $("qui").value.trim(), date: new Date().toISOString(),
+    duree_min: Math.round((Date.now() - debut) / 6000) / 10, commentaire: $("commentaire").value.trim() };
+  sauver(); ouvrir(cle);
+}
+
+$("exporter").addEventListener("click", () => {
+  const lignes = Object.entries(decisions).map(([cle, d]) => { const [gid, ...z] = cle.split("/"); return { id_gaspar: gid, code_zone: z.join("/"), ...d }; });
+  if (!lignes.length) return;
+  const b = new Blob([JSON.stringify(lignes, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  const j = new Date(); const pad = n => String(n).padStart(2, "0");
+  a.href = URL.createObjectURL(b); a.download = `validations-${j.getFullYear()}-${pad(j.getMonth() + 1)}-${pad(j.getDate())}.json`;
+  document.body.append(a); a.click(); a.remove();
+});
+liste();
+}
+</script>
+</body>
+</html>
