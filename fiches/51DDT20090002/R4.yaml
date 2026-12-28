@@ -1,0 +1,28 @@
+fiche:
+  id_gaspar: 51DDT20090002
+  code_zone: R4
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 51DDT20090002 - REGLEMENT_PPR - T1&2 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/51DDT20090002/document/3fb58146-62bf-489a-a816-d9fce034681f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 1 MESURES OBLIGATOIRES SUR LES BIENS ET ACTIVITÉS EXISTANTS, TOUTES LES
+    ZONES. (p. 36)
+  - CHAPITRE 2 MESURES OBLIGATOIRES SUR LES BIENS ET ACTIVITÉS EXISTANTS, DANS LES
+    ZONES R1, R5F ET R5M (p. 36)
+  - CHAPITRE 3 RECOMMANDATIONS SUR LES BIENS ET ACTIVITÉS EXISTANTS, DANS LES ZONES
+    R2, R4, B1 ET B2 (p. 36)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.95
+validation: null
+date_lecture: '2026-12-28T16:43:41+00:00'

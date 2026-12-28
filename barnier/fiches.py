@@ -15,13 +15,18 @@ RACINE = Path(os.environ.get("BARNIER_FICHES", Path(__file__).resolve().parent.p
 
 
 def _nom(code_zone: str) -> str:
+    if code_zone == "*":            # fiche du plan entier (zones inconnues)
+        return "_plan.yaml"
     return code_zone.replace(" ", "_").replace("/", "-") + ".yaml"
 
 
-def enregistrer(fiches: list[Fiche], rapport: dict, source: dict) -> Path:
+def enregistrer(fiches: list[Fiche], rapport: dict, source: dict, ecraser: bool = True) -> Path:
+    """ecraser=False : une fiche déjà présente (autre règlement du même plan, relecture faite) est conservée."""
     d = RACINE / fiches[0].id_gaspar
     d.mkdir(parents=True, exist_ok=True)
     for f in fiches:
+        if not ecraser and (d / _nom(f.code_zone)).exists():
+            continue
         contenu = {"fiche": asdict(f), "source": source, "rapport_lecture": rapport,
                    "validation": None, "date_lecture": _now()}
         (d / _nom(f.code_zone)).write_text(yaml.safe_dump(contenu, allow_unicode=True, sort_keys=False), encoding="utf-8")

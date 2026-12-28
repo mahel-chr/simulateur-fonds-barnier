@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 68DDT20060002
+  code_zone: G2
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' 15/10/2024 Plan de zonages réglementaires 68DDT20060002 - PLAN_ZONAGES_REGL
+    - Zonage règlementaire PPR Largues Traubach (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/68DDT20060002/document/327d3f23-87ec-4308-8fca-5a5c9d5f75be
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T16:43:49+00:00'

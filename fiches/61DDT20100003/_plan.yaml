@@ -1,0 +1,49 @@
+fiche:
+  id_gaspar: 61DDT20100003
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: 'IV.1 - MESURES RECOMMANDEES Dans le domaine de la construction, en
+        local inondable, certains choix techniques sont fortement recommandés : −
+        chauffage des locaux : éviter le chauffage électrique (risque de court-circuit,
+        risque d''électrocution par la conductibilité de l''eau), mettre les chaudières
+        hors d''eau, − mettre tout appareil électromécanique hors d''eau, − huisseries
+        : choisir des matériaux hydrophobes (PVC,'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Les colles devront posséder des caractéristiques de résistance à l''eau
+        − chauffage : les chaudières seront installées hors d''eau.'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/61DDT20100003/document/1699261c-5cd8-4121-8dc6-281961cb4a27
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 1)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 19)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T16:44:01+00:00'

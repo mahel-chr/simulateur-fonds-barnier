@@ -1,0 +1,42 @@
+fiche:
+  id_gaspar: 10DDT20110001
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+        PPRi Aube amont (s.d.)
+      page: 23
+      phrase: Les citernes enterrées seront ancrées. L’ancrage devra être calculé
+        de façon à résister à la pression hydrostatique correspondant à la crue de
+        référence ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    PPRi Aube amont (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/10DDT20110001/document/3b5d7f33-2159-4ad3-bc7f-253125cd457e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '1.2.2 POUR LA MISE EN SÉCURITÉ DES PERSONNES ET LA RÉDUCTION DE LA VULNÉRABILITÉ
+    DES BIENS ET DES ACTIVITÉS / SONT AUTORISÉS : (p. 14)'
+  - '2.2.2 POUR LA MISE EN SÉCURITÉ DES PERSONNES ET LA RÉDUCTION DE LA VULNÉRABILITÉ
+    DES BIENS ET DES ACTIVITÉS / SONT AUTORISÉS : (p. 21)'
+  - 2.3 LES MESURES DE PRÉVENTION ET DE PROTECTION LIÉES AUX BIENS ET ACTIVITÉS EXISTANTS
+    (p. 23)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 0.974
+validation: null
+date_lecture: '2026-12-28T16:43:49+00:00'

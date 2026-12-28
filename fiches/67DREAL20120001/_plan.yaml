@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 67DREAL20120001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 67DREAL20120001
+    - REGLEMENT_PPR - Moder (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/67DREAL20120001/document/974c5f0e-58af-4516-8850-62237c589ab5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.96
+validation: null
+date_lecture: '2026-12-28T16:41:06+00:00'

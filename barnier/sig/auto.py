@@ -211,3 +211,54 @@ def vectoriser(et: np.ndarray, pastilles: list[Pastille], transform: Affine, tol
         p = pastilles[v - 1]
         lignes.append({"codezone": p.code_zone, "libelle": p.libelle, "geometry": g})
     return gpd.GeoDataFrame(lignes, geometry="geometry", crs=2154)
+
+
+def zone_par_batiment(img: np.ndarray, pastilles: list[Pastille], A: Affine, batiments: gpd.GeoDataFrame,
+                      anneau_m=(1.5, 7.0), seuil_de: float = 20.0) -> list[dict]:
+    """Zone de chaque bâtiment lue directement sur la carte : couleur dominante dans un anneau autour de
+    l'emprise (le bâtiment lui-même est dessiné en gris par-dessus la zone). Pleine si l'anneau est
+    majoritairement coloré, hachurée si la couleur est présente mais clairsemée."""
+    from shapely.affinity import affine_transform
+    inv = ~A
+    H, W = img.shape[:2]
+    lab = None
+    refs = np.stack([_lab(p.rgb) for p in pastilles])
+    fam = [p.code_zone.replace(" hac", "") for p in pastilles]
+    out = []
+    for idx, g in zip(batiments.index, batiments.geometry):
+        anneau = g.buffer(anneau_m[1]).difference(g.buffer(anneau_m[0]))
+        ap = affine_transform(anneau, [inv.a, inv.b, inv.d, inv.e, inv.xoff, inv.yoff])
+        c0, l0, c1, l1 = [int(v) for v in ap.bounds]
+        if c0 < 0 or l0 < 0 or c1 >= W or l1 >= H:
+            continue
+        m = rf.rasterize([(affine_transform(ap, [1, 0, 0, 1, -c0, -l0]), 1)], out_shape=(l1 - l0 + 1, c1 - c0 + 1), dtype="uint8").astype(bool)
+        px = img[l0:l1 + 1, c0:c1 + 1][m]
+        if len(px) < 20:
+            continue
+        g16 = px.astype(np.int16)
+        clair = ~((g16.mean(1) < 110) & (g16.max(1) - g16.min(1) < 40))      # hors bâtiments et traits noirs
+        px = px[clair]
+        if len(px) < 20:
+            continue
+        lp = cv2.cvtColor(px.reshape(-1, 1, 3), cv2.COLOR_RGB2LAB).reshape(-1, 3).astype(np.float32)
+        de = np.linalg.norm(lp[:, None, :] - refs[None], axis=2)
+        k = de.argmin(1)
+        ok = de.min(1) < seuil_de
+        if ok.mean() < 0.12:
+            out.append({"index": idx, "zone": None, "part_coloree": float(ok.mean())})
+            continue
+        familles = np.array(fam)[k[ok]]
+        vals, n = np.unique(familles, return_counts=True)
+        f = vals[n.argmax()]
+        part = float((familles == f).sum() / len(px))
+        membres = [i for i, p in enumerate(pastilles) if fam[i] == f]
+        pleine = [i for i in membres if not pastilles[i].hachuree]
+        hach = [i for i in membres if pastilles[i].hachuree]
+        if part >= 0.15 and pleine:
+            z = pastilles[pleine[0]].code_zone
+        elif hach:
+            z = pastilles[hach[0]].code_zone
+        else:
+            z = pastilles[membres[0]].code_zone
+        out.append({"index": idx, "zone": z, "part_coloree": part})
+    return out
