@@ -19,7 +19,9 @@ for dossier in sorted((R / "fiches").iterdir()):
         plan[d["fiche"]["code_zone"]] = {**d["fiche"], "source": d.get("source"), "validation": d.get("validation"),
                                          "date_lecture": d.get("date_lecture"), "rapport_lecture": d.get("rapport_lecture")}
     (D / "fiches" / f"{dossier.name}.json").write_text(json.dumps(plan, ensure_ascii=False, default=str))
-    index[dossier.name] = {"zones": sorted(plan), "statuts": sorted({z["statut"] for z in plan.values()})}
+    index[dossier.name] = {"zones": sorted(plan), "statuts": sorted({z["statut"] for z in plan.values()}),
+                           "avec_obligation": sorted(k for k, z in plan.items()
+                                                     if any(p.get("modalite") == "obligatoire" for p in z.get("prescriptions") or []))}
 (D / "fiches" / "index.json").write_text(json.dumps(index, ensure_ascii=False))
 print(len(index), "plans avec fiches")
 
