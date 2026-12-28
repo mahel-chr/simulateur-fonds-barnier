@@ -1,0 +1,38 @@
+fiche:
+  id_gaspar: 74DDT20070008
+  code_zone: 1J
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 74208J.pdf
+      page: 4
+      phrase: 'REGLEMENTS J et M Type de zone : Torrentiel et inondation MESURES SUR
+        LES BIENS ET ACTIVITÉS EXISTANTS 1. Constructions, occupations et utilisations
+        du sol Mesures recommandées Contrôle des objets flottants, dangereux ou polluants
+        : les citernes à l’air libre seront amarrées à un massif de béton servant
+        de lest. Les citernes enterrées seront lestées ou ancrées. Dans le cas des
+        citernes enterrées, les orifices hors'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74208J.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20070008_REG/74208J.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 3)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T15:50:58+00:00'

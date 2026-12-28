@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 74DDT20110041
+  code_zone: 7-Lza
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 74272Lza.pdf
+      page: 5
+      phrase: 'REGLEMENTS I ,J, L, Lcu, Lza et O Type de zone : Torrentiel et inondation
+        MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS 1. Constructions, occupations
+        et utilisations du sol Mesures recommandées Contrôle des objets flottants,
+        dangereux ou polluants , les citernes à l’air libre seront amarrées à un massif
+        de béton servant de lest. Les citernes enterrées seront lestées ou ancrées.
+        Dans le cas des citernes enterrées, les'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74272Lza.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110041_REG/74272Lza.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 4)
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T15:51:02+00:00'

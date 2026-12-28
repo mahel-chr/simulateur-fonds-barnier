@@ -1,0 +1,38 @@
+fiche:
+  id_gaspar: 74DDT20110015
+  code_zone: 147X
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 74089X.pdf
+      page: 4
+      phrase: 'Règlement X Type de zone : Torrentiel risque fort 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires Dans un délai de 5
+        ans à compter de la date d’approbation du présent PPR, installer des batardeaux
+        (barrières anti-inondation) afin de limiter ou de retarder au maximum la pénétration
+        de l’eau dans le bâtiment. En cas d’alerte, occulter les bouches d’aération
+        et de ventilation, les trappes'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74089X.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110015_REG/74089X.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 3)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+
+  tri:
+    nature: mixte
+    part_lisible: 0.833
+validation: null
+date_lecture: '2026-12-28T15:50:59+00:00'

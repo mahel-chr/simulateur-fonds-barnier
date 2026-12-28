@@ -1,0 +1,26 @@
+# Barème FPRNM daté. Chaque réponse cite la version utilisée.
+# Source : Guide FPRNM 2025 (DRIEAT / DGPR), fiches 7 (ETPPRN) et 8 (RVPAPI) ;
+# ecologie.gouv.fr « Financement de la prévention des risques naturels », mis à jour le 01/08/2025.
+version: "2025-08-01"
+source:
+  - "Guide FPRNM 2025, fiche 7 ETPPRN et fiche 8 RVPAPI"
+  - "https://www.ecologie.gouv.fr/politiques-publiques/financement-prevention-risques-naturels-hydrauliques"
+seuil_salaries: 20
+travaux_imposes_max_part_vv: 0.10    # R.562-5 code de l'environnement
+delai_max_ans: 5                      # L.562-1 III
+mesures:
+  ETPPRN:
+    articles: ["L.561-3 III", "L.562-1 II 4°", "D.561-12-7", "D.561-12-10", "R.562-5"]
+    aleas_exclus: ["retrait-gonflement des argiles"]
+    habitation: {taux: 0.80, plafond_eur: 36000, plafond_part_vv: 0.50}
+    mixte:      {taux: 0.80, plafond_eur: 36000, plafond_part_vv: 0.50}
+    professionnel: {taux: 0.40, plafond_eur: null, plafond_part_vv: 0.10}
+  RVPAPI:
+    articles: ["L.561-3 III", "D.561-12-7", "arrêté du 23 septembre 2021"]
+    aleas: ["inondation"]
+    diagnostic_taux: 0.50
+    habitation: {taux: 0.80, plafond_eur: 36000, plafond_part_vv: 0.50}
+    mixte:      {taux: 0.80, plafond_eur: 36000, plafond_part_vv: 0.50}
+    professionnel: {taux: 0.40, plafond_eur: null, plafond_part_vv: 0.10}
+de_minimis_eur: 300000
+rappel: "L'attribution de l'aide relève des services de l'État (DDT/DDTM). Résultat indicatif."

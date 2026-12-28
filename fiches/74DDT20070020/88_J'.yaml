@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 74DDT20070020
+  code_zone: 88 J'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 74239J'.pdf
+      page: 6
+      phrase: 'Règlements I, J et J’ Type de zone : Débordement torrentiel risque
+        faible, risque moyen et risque fort 1. Constructions, occupations et utilisations
+        du sol Mesures obligatoires Contrôle des objets flottants, dangereux ou polluants
+        : dans un délai de 2 ans à compter de la date d’approbation du présent PPR,
+        les citernes à l’air libre seront amarrées à un massif de béton servant de
+        lest. Les citernes enterrées seront'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74239J'.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20070020_REG/74239J'.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 5)
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: mixte
+    part_lisible: 0.857
+validation: null
+date_lecture: '2026-12-28T15:50:58+00:00'

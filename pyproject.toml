@@ -1,0 +1,25 @@
+[project]
+name = "barnier"
+version = "0.1.0"
+description = "Éligibilité au fonds Barnier (ETPPRN) par adresse"
+requires-python = ">=3.11"
+dependencies = [
+  "requests", "pyyaml", "numpy", "scipy", "shapely>=2", "pyproj", "geopandas", "pyogrio",
+  "pymupdf", "rasterio", "scikit-image", "fastapi", "uvicorn",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+barnier = "barnier.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["barnier*"]
+
+[tool.setuptools.package-data]
+barnier = ["data/*.yaml"]

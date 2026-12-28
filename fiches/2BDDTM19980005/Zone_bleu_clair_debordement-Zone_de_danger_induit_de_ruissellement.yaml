@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 2BDDTM19980005
+  code_zone: Zone bleu clair debordement-Zone de danger induit de ruissellement
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 2BDDTM19980005_reglement.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/2BDDTM19980005_reglement.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - '6.1 ARTICLE 21 : LES MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p.
+    22)'
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 0.962
+validation: null
+date_lecture: '2026-12-28T15:50:34+00:00'

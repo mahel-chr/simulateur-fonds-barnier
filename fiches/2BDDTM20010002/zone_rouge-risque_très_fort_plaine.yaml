@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 2BDDTM20010002
+  code_zone: zone rouge-risque très fort plaine
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: REG-PPRI-PIETRACORBARA.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/REG-PPRI-PIETRACORBARA.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: mixte
+    part_lisible: 0.864
+validation: null
+date_lecture: '2026-12-28T15:50:34+00:00'
