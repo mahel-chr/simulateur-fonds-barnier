@@ -82,14 +82,10 @@ for (const gid of Object.keys(index)) {
 }
 async function plan(gid) { return plans[gid] ||= await (await fetch(`donnees/fiches/${gid}.json`)).json(); }
 // priorité : fiches avec au moins une mesure obligatoire citée, puis le pilote
-const avecObl = new Set();
-await Promise.all(Object.keys(index).map(async gid => {
-  const p = await plan(gid);
-  for (const [z, f] of Object.entries(p)) if ((f.prescriptions || []).some(x => x.modalite === "obligatoire")) avecObl.add(`${gid}/${z}`);
-}));
+const avecObl = new Set(Object.entries(index).flatMap(([gid, v]) => (v.avec_obligation || []).map(z => `${gid}/${z}`)));
 
 let courant = null, debut = 0;
-function statut(it) { return decisions[it.cle]?.decision || plans[it.gid]?.[it.zone]?.statut || "a_relire"; }
+function statut(it) { return decisions[it.cle]?.decision || plans[it.gid]?.[it.zone]?.statut || (index[it.gid].statuts.length === 1 ? index[it.gid].statuts[0] : "a_relire"); }
 function liste() {
   const f = $("filtre").value, q = $("cherche").value.trim().toLowerCase();
   let l = items.filter(it => !q || it.cle.toLowerCase().includes(q));

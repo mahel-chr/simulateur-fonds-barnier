@@ -48,4 +48,4 @@ def main(documents, gpkg, journal_lecture, journal_ocr, seulement_zones=True, pr
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], seulement_zones="--tous" not in sys.argv, processus=1)
+    main(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], seulement_zones="--tous" not in sys.argv, processus=4)

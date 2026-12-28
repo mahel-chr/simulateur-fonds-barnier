@@ -125,8 +125,8 @@ function afficher(r, duree) {
       <div><span class="verdict v-${esc(r.verdict)}">${esc(LIB_V[r.verdict] || r.verdict)}</span><span class="conf">${esc(LIB_C[r.confiance] || "")}</span></div>
       <p style="margin:10px 0 0;font-weight:600">${esc(LIB_M[r.mesure])}</p>
       ${r.mesure !== "aucune" ? `
-        <div class="montant">${aide != null ? eur(aide) : `${Math.round(r.taux * 100)} %<small> du coût</small>`}</div>
-        <div class="meta">${aide != null ? `aide estimée sur ${eur(cout)} de travaux${r.plafond_limitant ? `, limitée par le plafond de ${esc(r.plafond_limitant)}` : ""}` : "taux de l'aide ; indiquez le coût des travaux pour un montant"}</div>
+        <div class="montant">${r.verdict === "probable" ? "" : "<small>jusqu'à </small>"}${aide != null ? eur(aide) : `${Math.round(r.taux * 100)} %<small> du coût</small>`}</div>
+        <div class="meta">${aide != null ? `aide ${r.verdict === "probable" ? "estimée" : "possible si les conditions à confirmer le sont"} sur ${eur(cout)} de travaux${r.plafond_limitant ? `, limitée par le plafond de ${esc(r.plafond_limitant)}` : ""}` : "taux de l'aide ; indiquez le coût des travaux pour un montant"}</div>
         ${aide != null ? `<div class="barre" aria-hidden="true"><span style="width:${(aide / cout * 100).toFixed(1)}%;background:var(--ok)"></span></div>` : ""}
         <div class="chiffres"><div><b>${Math.round(r.taux * 100)} %</b><span>taux</span></div><div><b>${eur(r.plafond_eur)}</b><span>plafond applicable</span></div><div><b>${eur(r.reste_a_charge)}</b><span>reste à charge</span></div></div>` : ""}
       <div class="encart"><h3>Pourquoi ce niveau de confiance</h3>${r.raisons_confiance.length ? `<ul>${r.raisons_confiance.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "<p>Zonage officiel et fiche validée.</p>"}</div>
