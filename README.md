@@ -87,7 +87,7 @@ Insuffisant pour répondre : les zonages numérisés ne sont pas utilisés par l
 ## Lecture des règlements
 
 - Pièces : `scripts/recenser_documents.py` relève, pour chacun des 6 594 plans, les pièces publiées sur sa fiche Géorisques. 4 469 plans ont un règlement en ligne, 4 058 un plan de zonage, 589 aucune pièce.
-- Lecture automatisée (`barnier/lecture.py`, règles uniquement) : 856 règlements publiés par les DDT et 2 785 règlements Géorisques lus, soit 2 641 plans avec fiches. 714 règlements citent au moins une mesure obligatoire sur l'existant. 2 425 règlements Géorisques sont des scans : `scripts/ocr_scans.py` les passe en OCR, d'abord ceux des plans dont le zonage est connu.
+- Lecture automatisée (`barnier/lecture.py`, règles uniquement) : 856 règlements publiés par les DDT et 2 785 règlements Géorisques lus, et 2 325 règlements scannés passés en OCR (`scripts/ocr_scans.py`, puis `scripts/ocr_lot.py` lancé en 20 parts par le workflow `ocr.yml`), soit 4 472 plans avec fiches. 100 scans n'ont pas pu être téléchargés (87 liens morts sur Géorisques).
 - Toutes ces fiches sont « à relire ». Tant qu'une fiche n'est pas validée par une personne (`site/relecture.html`), elle ne permet ni de conclure « éligible probable » ni « non éligible » : la réponse reste « à vérifier », avec l'extrait cité et le lien vers la page du règlement.
 
 ## Accès réseau requis
