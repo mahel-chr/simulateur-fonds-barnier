@@ -41,7 +41,7 @@ def code_depuis_libelle(lib: str) -> str:
     t = lib.lower().replace("zone", "").strip(" :.-")
     t = re.sub(r"\s+", " ", t)
     t = t.replace("hachurée", "hachuree").replace("hachuré", "hachuree")
-    return re.sub(r"\s+", "_", t.replace("hachuree", "hac")) or lib
+    return t.replace("hachuree", "hac").strip() or lib
 
 
 def lire_legende(img: np.ndarray, echelle_ocr: float = 0.5) -> list[Pastille]:
@@ -154,7 +154,7 @@ def _lab(rgb):
     return cv2.cvtColor(np.uint8([[rgb]]), cv2.COLOR_RGB2LAB)[0, 0].astype(np.float32)
 
 
-def classer(img: np.ndarray, pastilles: list[Pastille], x_carte: int, seuil_de: float = 14.0,
+def classer(img: np.ndarray, pastilles: list[Pastille], x_carte: int, seuil_de: float = 20.0,
             fenetre_px: int = 25, reprise_px: int = 21) -> np.ndarray:
     """Étiquettes 1..n (ordre des pastilles), 0 hors zone."""
     lab = cv2.cvtColor(img, cv2.COLOR_RGB2LAB).astype(np.float32)
@@ -168,18 +168,22 @@ def classer(img: np.ndarray, pastilles: list[Pastille], x_carte: int, seuil_de: 
         fam.setdefault(p.code_zone.replace("_hac", ""), []).append(i)
     et = np.zeros((H, W), np.uint8)
     for membres in fam.values():
-        m = np.isin(proche, membres) & couvert
-        dens = cv2.blur(m.astype(np.float32), (fenetre_px, fenetre_px))
+        m = (np.isin(proche, membres) & couvert).astype(np.float32)
+        fin = cv2.blur(m, (7, 7))
+        large = cv2.blur(m, (41, 41))
         pleine = [i for i in membres if not pastilles[i].hachuree]
         hach = [i for i in membres if pastilles[i].hachuree]
+        # aplat : couleur continue à petite échelle ; on referme sur les traits et écritures superposés
+        graine_p = (fin > 0.8).astype(np.uint8)
+        zone_p = cv2.morphologyEx(graine_p, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+        loin_p = cv2.blur(zone_p.astype(np.float32), (61, 61)) < 0.02
         if pleine:
-            et[(dens > 0.55) & m] = pleine[0] + 1
+            et[(zone_p > 0) & (et == 0)] = pleine[0] + 1
         if hach:
-            zone_h = (dens > 0.12) & (dens <= 0.55)
-            zone_h = cv2.morphologyEx(zone_h.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((fenetre_px, fenetre_px), np.uint8)) > 0
-            et[zone_h & (et == 0)] = hach[0] + 1
-        elif not pleine:
-            pass
+            # hachures : traits fins (peu de couleur à petite échelle) mais densité régulière à grande échelle
+            graine_h = (m > 0) & (fin < 0.65) & (large > 0.12) & (large < 0.6) & loin_p
+            zone_h = cv2.morphologyEx(graine_h.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((fenetre_px, fenetre_px), np.uint8))
+            et[(zone_h > 0) & (et == 0)] = hach[0] + 1
     et[:, :x_carte] = 0
     # bâtiments, traits et écritures dessinés sur les zones : repris par la zone voisine
     blanc = img.min(2) > 235

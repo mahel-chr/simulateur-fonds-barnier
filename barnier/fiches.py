@@ -10,6 +10,7 @@ import yaml
 
 from .modeles import Citation, Fiche, Prescription
 
+ECARTEES = ("rejetee", "a_corriger")   # fiches écartées à la relecture : la zone redevient « règlement à relire »
 RACINE = Path(os.environ.get("BARNIER_FICHES", Path(__file__).resolve().parent.parent / "fiches"))
 
 
@@ -40,7 +41,8 @@ def charger(id_gaspar: str, code_zone: str) -> Fiche | None:
     p = RACINE / id_gaspar / _nom(code_zone)
     if not p.exists():
         return None
-    return _depuis_dict(yaml.safe_load(p.read_text(encoding="utf-8"))["fiche"])
+    f = _depuis_dict(yaml.safe_load(p.read_text(encoding="utf-8"))["fiche"])
+    return None if f.statut in ECARTEES else f
 
 
 def valider(id_gaspar: str, code_zone: str, validateur: str, duree_min: float | None = None,

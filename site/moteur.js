@@ -391,6 +391,9 @@ async function charger(base, nom) {
   return donnees[nom];
 }
 
+// fiches écartées à la relecture : la zone redevient « règlement à relire »
+const ficheUtilisable = f => f && !["rejetee", "a_corriger"].includes(f.statut) ? f : null;
+
 export function departement(insee) {
   return insee.startsWith("97") ? insee.slice(0, 3) : insee.slice(0, 2);
 }
@@ -443,7 +446,7 @@ export async function eligibilite(adresse, saisie = {}, { base = "donnees", etap
         const code = String(z.code_zone);
         zones.push({ plan, code_zone: code, type_zone: typeZone(ref, z.typereg, code), part_surface: z.part_surface,
           distance_limite_m: z.distance_limite_m, origine_geometrie: z.origine === "numerisee" ? "numerisee" : "officielle",
-          erreur_calage_m: z.erreur_m || 0, source: z.source, urlfic: z.urlfic, rattachement: z.rattachement || "identifiant", fiche: fichesPlan[plan.id_gaspar]?.[code] || null });
+          erreur_calage_m: z.erreur_m || 0, source: z.source, urlfic: z.urlfic, rattachement: z.rattachement || "identifiant", fiche: ficheUtilisable(fichesPlan[plan.id_gaspar]?.[code]) });
       }
       carte.push(...brut.filter(z => z.origine !== "officielle" || true).map(z => ({ geom: z.geom, code_zone: z.code_zone,
         type: typeZone(ref, z.typereg, z.code_zone), plan: plan.libelle, origine: z.origine })));

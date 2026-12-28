@@ -14,6 +14,8 @@ fiche:
   - Q1000
 source:
   fichier: 05_Règlement_IndC.pdf
+  url: https://www.mayenne.gouv.fr/contenu/telechargement/51087/373145/file/05_R%C3%A8glement_IndC.pdf
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
   - 4.3 VIS-A-VIS DES CONSTRUCTIONS EXISTANTES A LA DATE D’APPROBATION DU PPRI (p.
@@ -40,7 +42,6 @@ rapport_lecture:
   - 2.2.1 PLAN COMMUNAL DE SAUVEGARDE (p. 43)
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 1.0

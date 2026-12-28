@@ -35,6 +35,8 @@ num = num.dissolve("codezone").reset_index()[["codezone", "geometry"]]
 num.to_file(P / f"{gid}_numerise.gpkg", layer="zones_reglementaires")
 off = gpd.GeoDataFrame([{"codezone": z["code_zone"], "geometry": z["geom"]} for z in api.zonage_officiel(gid)], crs=4326).to_crs(2154)
 off = off.dissolve("codezone").reset_index()
+# Q100 et Q1000 sont des enveloppes superposées aux zones de couleur (contour pointillé sur la carte, sans aplat)
+off = off[~off.codezone.isin(["Q100", "Q1000"])]
 emprise = num.union_all().convex_hull
 offc = off.clip(emprise)
 # 1) surfaces
@@ -58,6 +60,10 @@ zn, zo = zone_max(num), zone_max(offc)
 tous = pd.DataFrame({"num": zn, "off": zo}).fillna("hors zone")
 pertinents = tous[(tous.num != "hors zone") | (tous.off != "hors zone")]
 famille = lambda c: c.replace("_hac", "")
+o = pertinents[pertinents.off != "hors zone"]
+res["batiments_en_zone_officielle"] = {"nombre": int(len(o)), "meme_zone": round(float((o.num == o.off).mean()), 3),
+    "autre_zone": int(((o.num != o.off) & (o.num != "hors zone")).sum()), "non_vus": int((o.num == "hors zone").sum()),
+    "precision_quand_une_zone_est_lue": round(float((o.num == o.off).sum() / max(1, (o.num != "hors zone").sum())), 3)}
 res["batiments"] = {"en_zone_selon_l_un_ou_l_autre": int(len(pertinents)),
                     "meme_zone": round(float((pertinents.num == pertinents.off).mean()), 3),
                     "meme_couleur": round(float((pertinents.num.map(famille) == pertinents.off.map(famille)).mean()), 3),
