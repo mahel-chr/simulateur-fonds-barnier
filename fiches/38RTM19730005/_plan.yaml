@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 38RTM19730005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: cument Nom du document 14/10/2024 Règlement du PPR 38RTM19730005 - REGLEMENT_PPR
+    - 38177_PPRN_PAC_REGLEMENT_19990820.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19730005/document/97f83a97-7706-45dc-9bc8-24d8b9579ab8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE CHAPITRE | - MESURES
+    GENERALES (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:40:09+00:00'

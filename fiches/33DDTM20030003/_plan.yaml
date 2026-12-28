@@ -1,0 +1,55 @@
+fiche:
+  id_gaspar: 33DDTM20030003
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: L'exécution des mesures de prévention et de protection prévues pour
+        les biens et les activités existants n'est obligatoire que pour des aménagements
+        limités, dont le coût est inférieur à 10 % de la valeur vénale ou estimée
+        des biens, appréciée à la date d'approbation de ce plan, sauf pour les mesures
+        concernant le stockage de produits dangereux.
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: 'REGLEMENT Page 8 2.3. Les prescriptions en zone bleue 2.3.1. Les occupations
+        et les utilisations de sol interdites Sont interdits : e La consiruction nouvelle
+        d''établissements accueillant des personnes dont l''évacuation en cas de crue
+        soulèverait des difficultés particulières en raison de l''absence d''autonomie
+        de déplacement des personnes concernées. Il s''agit notamment des hôpitaux
+        et cliniques, centres de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/33DDTM20030003/document/4f556308-52d5-404b-952e-99a545092a8f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2.3 Les mesures liées aux biens et activités existants 0 (p. 2)
+  - 2.2.3 Les mesures liées aux biens et activités existants (p. 10)
+  - 2.3.3 Les mesures liées aux biens et activités existants (p. 12)
+  controles:
+  - 'produits_polluants/interdit : citation introuvable mot pour mot à la page 10'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'',
+    ''ouvrants_occultation'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:41:41+00:00'

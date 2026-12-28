@@ -1,0 +1,30 @@
+fiche:
+  id_gaspar: 60DDT20060002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: m du document 14/10/2024 Règlement du PPR 60DDT20060002 - REGLEMENT_PPR
+    - Règlement du PPRi Avelon modifié 26 Avril 2017 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/60DDT20060002/document/4eb6ff77-23e3-4790-9f94-5b4c0e7fcfa1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III DISPOSITIONS APPLICABLES AUX BIENS ET ACTIVITES EXISTANTS A LA (p. 2)
+  - 'TITRE I i! : DISPOSITIONS APPLICABLES AUX BIENS ET ACTIVITES EXISTANTS A LA DATE
+    D''ENTREE EN VIGUEUR _ DU REGLEMENT (p. 0)'
+  - Article 87 Dans toutes les zones, est autorisée, pour les bâtiments existants
+    lors de l'entrée en (p. 10)
+  - Article 88 Les mesures imposées en application des articles 83 à 87 doivent faire
+    partie d'un (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:21+00:00'

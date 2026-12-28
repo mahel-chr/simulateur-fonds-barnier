@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 60DDT19940004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 60DDT19940004 - REGLEMENT_PPR - Règlement PPRi
+    Longueil_Sainte_Marie modifié 29 Janvier 2014 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/60DDT19940004/document/c1cebf6e-f48c-4654-b16d-91a079f6c19a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 4.4 — Dispositions applicables aux biens existants. 17 (p. 0)
+  - Article 4.4 — Dispositions applicables aux biens existants. D EL | (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:42:28+00:00'

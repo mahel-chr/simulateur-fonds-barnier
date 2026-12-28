@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 37DDT19850005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Réglement PER mvt - 2 déc 1994 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/37DDT19850005/document/a4b8e223-cc4d-45f7-b6bc-326e4a4c1bdd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.1 -BIENS ET ACTIVITES EXISTANTS (p. 7)
+  - 1.1.2 Mesures de prévention (p. 7)
+  - 1.2.2 Mesures de prévention (p. 8)
+  - 11.1 -BIENS ET ACTIVITES EXISTANTS (p. 9)
+  - 11.1.2 Mesures de prévention (p. 9)
+  - 111.1 BIENS ET ACTIVITES EXISTANTS (p. 10)
+  - 111.1.2 Mesures de prévention (p. 11)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:40:52+00:00'

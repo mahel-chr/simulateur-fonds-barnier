@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 21DDT20080011
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: nt - - Document not available 14/10/2024 Règlement du PPR 21DDT20080011
+    - REGLEMENT_PPR - Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/21DDT20080011/document/d2cb6f29-8ccc-40dd-8912-f038fcbc604f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:43:07+00:00'

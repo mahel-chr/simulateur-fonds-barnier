@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 27DDT19970002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/27DDT19970002/document/2928a33f-55d6-4e8f-8a55-abefb7d28a50
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.3 PROGRAMME DE REDUCTION DE LA VULNERABILITE 24 (p. 0)
+  - 6.1 TRAVAUX OBLIGATOIRES 28 (p. 0)
+  - 4.3 PROGRAMME DE REDUCTION DE LA VULNERABILITE (&) (p. 25)
+  - 6.1 TRAVAUX OBLIGATOIRES (p. 29)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:54+00:00'

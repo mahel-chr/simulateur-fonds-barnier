@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 39DDT20110007
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 024 Plan de zonages réglementaires 39DDT20110007 - PLAN_ZONAGES_REGL -
+    Plan de zonage règlementaire Grusse du 30/10/1992 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/39DDT20110007/document/7c43bbc2-4b2c-411b-984c-a49e7562b1f7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:40+00:00'

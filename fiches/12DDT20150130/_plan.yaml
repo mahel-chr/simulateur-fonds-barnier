@@ -1,0 +1,89 @@
+fiche:
+  id_gaspar: 12DDT20150130
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150130
+        - REGLEMENT_PPR - PPRi_dourdouConquesAmont (s.d.)
+      page: 16
+      phrase: 'D rs . toutes les mesures de limitation du risque économiquement envisageables
+        devront stesns être prises. 50 X Se X:: Les équipements de type station d''épuration
+        sous les conditions suivantes : | Se LE si — l''implantation en dehors de
+        la zone inondable n''est envisageable pour des HE considérations techniques
+        ou économiques, démontrées par une étude spécifique SE comparant plusieurs
+        sites, — l''implantation en zone'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150130
+        - REGLEMENT_PPR - PPRi_dourdouConquesAmont (s.d.)
+      page: 16
+      phrase: 'D rs . toutes les mesures de limitation du risque économiquement envisageables
+        devront stesns être prises. 50 X Se X:: Les équipements de type station d''épuration
+        sous les conditions suivantes : | Se LE si — l''implantation en dehors de
+        la zone inondable n''est envisageable pour des HE considérations techniques
+        ou économiques, démontrées par une étude spécifique SE comparant plusieurs
+        sites, — l''implantation en zone'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150130
+        - REGLEMENT_PPR - PPRi_dourdouConquesAmont (s.d.)
+      page: 17
+      phrase: 'MAINTENANCE ET USAGES 58 X |Le stockage des produits polluants pour
+        les activités industrielles, sous le niveau de la : … |crue de référence et
+        à moins de 35 mètres des cours d’eau, dans un délai de 1 an après approbation
+        du PPRi.'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150130
+        - REGLEMENT_PPR - PPRi_dourdouConquesAmont (s.d.)
+      page: 17
+      phrase: 'RER Sont prescrits dans un délai de 1 an après approbation du PPRi
+        : 59 D 0 X 4 Pour toutes les installations flottantes (cuves, citernes), l’implantation
+        au dessus de la . © [cote de référence augmentée de 20 cm ou, lorsque cela
+        n’est pas envisageable, le 111 |lestage et l’ancrage résistant à la pression
+        hydrostatique. Les débouchés d’évents = | seront prolongés au dessus de la
+        cote de référence. Les citernes'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150130
+    - REGLEMENT_PPR - PPRi_dourdouConquesAmont (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/12DDT20150130/document/73fbaa97-8690-471a-a40a-f61b3e860ab2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'X | X'': - | Les travaux d’adaptation ou de réfection des bâtiments existants,
+    notamment pour la (p. 12)'
+  - 'X : |Les travaux d’adaptation ou de réfection de bâtiments existants avec création
+    de (p. 12)'
+  - X Xe Les travaux d’adaptation ou de réfection de bâtiments existants sans création
+    de (p. 12)
+  - 'X x 1: | Les changements de destination et d''usage des constructions existantes
+    ou partie de (p. 12)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:48:22+00:00'

@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 62DDTM20050003
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 62DDTM20050003 - REGLEMENT_PPR - 200310 reglement (s.d.)
+      page: 48
+      phrase: 'Pour les constructions existantes, il est recommandé : e De limiter
+        l''occupation des locaux aux pièces situées au-dessus du niveau de la cote
+        de référence augmentée de 0.20 m. e De limiter les zones de stockage de produits
+        polluants, dangereux ou sensibles à l''eau aux pièces situées au-dessus du
+        niveau de la cote de référence augmentée de 0.20 m. e D’ancrer ou de rendre
+        captifs les meubles d''extérieur, à l''exclusion'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    62DDTM20050003 - REGLEMENT_PPR - 200310 reglement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/62DDTM20050003/document/a990c5e4-16b0-4fc3-a0dc-1a182fe4a1aa
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 4 OUVRAGES - CONSTRUCTIONS EXISTANTES47 (p. 3)
+  - Article 4 OUVRAGES - CONSTRUCTIONS EXISTANTES (p. 48)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:59+00:00'

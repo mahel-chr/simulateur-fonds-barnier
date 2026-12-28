@@ -1,0 +1,110 @@
+fiche:
+  id_gaspar: 02DDT20070043
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 7
+      phrase: 'La Articles à consulterpour la zone rouge : 21 Interdictions À l’exception
+        des travaux ou occupations du sol visés à Particle 2.2 | Autorisations sous
+        conditions Sous réserve de prescriptions visés à l’article 2.3 | Prescriptions
+        s’appliquant aux travaux ou occupations du É. Prescriptions et mesures sol
+        visés à Particle 2.2 . obligatoires Dispositions obligatoires pour les biens
+        existants, à "| exécuter dans un'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 13
+      phrase: 'F © pas de revêtement de sols.ou de murs sensibles à l''humidité ;
+        o matériaux hydrofuges pour l''isolation ; : o résistance à des affouillements,
+        tassements, ou érosions localisées. || 2- Installer hors d’atteinte de l’eau
+        les équipements sensibles : réseaux, équipements et appareils'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 13
+      phrase: 'F © pas de revêtement de sols.ou de murs sensibles à l''humidité ;
+        o matériaux hydrofuges pour l''isolation ; : o résistance à des affouillements,
+        tassements, ou érosions localisées. || 2- Installer hors d’atteinte de l’eau
+        les équipements sensibles : réseaux, équipements et appareils'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 13
+      phrase: électriques, électroniques, ou téléphoniques ; installations de chauffage,
+        l] 3- Isoler le réseau électrique alimentant le niveau inondable du reste
+        du réseau, voire le supprimer quand “ c’est possible.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 17
+      phrase: L 10- Le stockage de produits polluants ou dangereux (tels qu’hydrocarbures,
+        gaz, engrais liquides ou El solides, pesticides...) est autorisé dans les
+        mêmes conditions que pour le stockage existant définies à | Particle 3.3-6
+        É 11- Les clôtures attenantes aux propriétés bâties à condition qu’elles ne
+        constituent pas un obstacle à …. l’écoulement des eaux. Les clôtures de pâture
+        et d’élevage à condition qu’elles
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: Ces recommandations seront parmi les plus efficaces tant que la hauteur
+        d'eau n'atteint pas des valeurs | importantes au-delà desquelles il devient
+        difficile de résister à la pression et aux entrées généralisées par Î infiltrations
+        (environ un mètre). La continuité de l'alimentation électrique facilite les
+        actions de pompage. 4- IF est recommandé aux gestionnaires d’établissements
+        sensibles (notamment les hôpitaux,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070043/document/d7beef0c-e893-41a7-81a2-32c6fe18862c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3 PRESCRIPTIONS ET MESURES OBLIGATOIRES nerLS (p. 2)
+  - '4 biens et activités existants et à éviter un accroissement des dommages dans
+    le futur, consistent : (p. 3)'
+  - 3.3 Prescriptions et mesures obligatoires (p. 18)
+  - 1- Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 21)
+  - 2- L'aménagement et les changements d'affectation des constructions existantes,
+    les constructions (p. 21)
+  - 4.3 Prescriptions et mesures obligatoires (p. 24)
+  - 1- Le réaménagement de constructions existantes sera conçu de manière à garantir
+    la sécurité des (p. 27)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:35+00:00'

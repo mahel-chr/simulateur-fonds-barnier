@@ -1,0 +1,98 @@
+fiche:
+  id_gaspar: 02DDT20070041
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 19
+      phrase: Les prescriptions numérotées de 3 à 6 sont également des mesures obligatoires
+        qui s’appliquent sur biens existants avant la date d’approbation du PPR. Elles
+        devront être exécutées dans un délai de 5 ans après la date d’approbation
+        du plan. 1- Les matériaux utilisés en dessous du niveau de référence, seront
+        choisis pour résister à une immersion prolongée. Leur aptitude à l’emploi
+        devra également être conservée après
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 19
+      phrase: Les prescriptions numérotées de 3 à 6 sont également des mesures obligatoires
+        qui s’appliquent sur biens existants avant la date d’approbation du PPR. Elles
+        devront être exécutées dans un délai de 5 ans après la date d’approbation
+        du plan. 1- Les matériaux utilisés en dessous du niveau de référence, seront
+        choisis pour résister à une immersion prolongée. Leur aptitude à l’emploi
+        devra également être conservée après
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 19
+      phrase: Les prescriptions numérotées de 3 à 6 sont également des mesures obligatoires
+        qui s’appliquent sur biens existants avant la date d’approbation du PPR. Elles
+        devront être exécutées dans un délai de 5 ans après la date d’approbation
+        du plan. 1- Les matériaux utilisés en dessous du niveau de référence, seront
+        choisis pour résister à une immersion prolongée. Leur aptitude à l’emploi
+        devra également être conservée après
+  - mesure: materiaux_hydrofuges
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 19
+      phrase: Les prescriptions numérotées de 3 à 6 sont également des mesures obligatoires
+        qui s’appliquent sur biens existants avant la date d’approbation du PPR. Elles
+        devront être exécutées dans un délai de 5 ans après la date d’approbation
+        du plan. 1- Les matériaux utilisés en dessous du niveau de référence, seront
+        choisis pour résister à une immersion prolongée. Leur aptitude à l’emploi
+        devra également être conservée après
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 28
+      phrase: Ces recommandations seront parmi les plus efficaces tant que la hauteur
+        d'eau n'atteint pas des valeurs l importantes au-delà desquelles il devient
+        difficile de résister à la pression et aux entrées généralisées par infiltrations
+        (environ un mètre). La continuité de l'alimentation électrique facilite les
+        actions de pompage. 4re-t rIali tees,t creenctroemsmad’nadcéc uaeiulx dgestpieornsnoaninres
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070041/document/91198f24-760c-4eee-b92c-ba2f05c22cf1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3 PRESCRIPTIONS ET MESURES OBLIGATOIRESeen LO (p. 2)
+  - 3.3 PRESCRIPTIONS EF MESURES OBLIGATOIRES iii. (p. 2)
+  - 3.3 Prescriptions et mesures obligatoires (p. 19)
+  - I Le réaménagement de constructions existantes sera conçu de manière à garantir
+    la sécurité des (p. 28)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''materiaux_hydrofuges'',
+    ''mise_hors_eau_electricite'', ''mise_hors_eau_equipements'', ''produits_polluants'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:47+00:00'

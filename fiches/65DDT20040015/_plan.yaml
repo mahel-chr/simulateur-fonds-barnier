@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 65DDT20040015
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/65DDT20040015/document/a6685698-b031-483b-b6cf-195df2aba14b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 7 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 17 (p. 0)
+  - 7.1 MESURES D'INTÉRÊT COLLECTIF 17 (p. 0)
+  - 7.2 MESURES D'INTÉRÊT INDIVIDUEL 18 (p. 0)
+  - 7 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE A_—_—_—_—_—_——— _—_—_—_Z—_—_—"—_—…—…"…"…"”"…"—"—"—"—"—"—"—"—"—"—"—"—"——
+    (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:57:42+00:00'

@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 66DDTM20040004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 4/10/2024 Règlement du PPR 66DDTM20040004 - REGLEMENT_PPR - Banyuls_dels_Aspres_Elne_Saint_Genis_des_Fontaines_Tresserre
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20040004/document/138d766c-4bf7-4cb4-ba6b-dbd9eca55415
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:32:51+00:00'

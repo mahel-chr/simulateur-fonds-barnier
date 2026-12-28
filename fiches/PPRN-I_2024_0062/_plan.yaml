@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: PPRN-I_2024_0062
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: l"> Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2024_0062
+    - REGLEMENT_PPR - decret_tarn_pss (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2024_0062/document/26b2285b-4c88-4749-847a-dcb77fd2c0c6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:41+00:00'

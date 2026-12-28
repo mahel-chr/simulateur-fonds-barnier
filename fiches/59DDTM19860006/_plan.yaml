@@ -1,0 +1,62 @@
+fiche:
+  id_gaspar: 59DDTM19860006
+  code_zone: '*'
+  prescriptions:
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: Les dispositifs d'étanchéification ou d'obturation devront également
+        résister à la poussée externe de l'eau (pression hydrostatique), jusqu'à la
+        cote d'inondation de référence.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: Les citernes non enterrées et les citernes enterrées sous pression,
+        c'est-à-dire tous les récipients contenant des hydrocarbures, cu gaz, des
+        engrais liquides, des pesticides où des produits dangereux devront être lestées
+        ou fixées à l'aide de dispositifs adéquats ou placées au-dessus de la cote
+        de référence, ou encore entourées de murets étanches permettant de les protéger
+        jusqu'à la cote de référence ou par tout
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: Les citernes non enterrées et les citernes enterrées sous pression,
+        c'est-à-dire tous les récipients contenant des hydrocarbures, cu gaz, des
+        engrais liquides, des pesticides où des produits dangereux devront être lestées
+        ou fixées à l'aide de dispositifs adéquats ou placées au-dessus de la cote
+        de référence, ou encore entourées de murets étanches permettant de les protéger
+        jusqu'à la cote de référence ou par tout
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59DDTM19860006/document/1187b8a3-4d33-4324-ada2-2154fc3505c3
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3.3 Mesures de prévention applicables aux biens existants (p. 9)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:50:29+00:00'

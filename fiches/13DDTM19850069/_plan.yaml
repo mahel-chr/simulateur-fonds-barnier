@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 13DDTM19850069
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM19850069/document/045988aa-7b3d-4b8b-ba99-1e4b8c66db26
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE I Biens et activités existants (p. 5)
+  - ARTICLE     1 Biens et activités existants (p. 8)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:39:31+00:00'

@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38RTM19900001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: document Nom du document 14/10/2024 Règlement du PPR 38RTM19900001 - REGLEMENT_PPR
+    - 38004_R111_3_Reglement_19901203.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19900001/document/8e11640c-3c19-48a0-926c-bfc8d37d5d21
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:41+00:00'

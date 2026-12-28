@@ -1,0 +1,43 @@
+fiche:
+  id_gaspar: 33DDTM20070002
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: activites
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: Les propriétaires, exploitants ou utilisateurs de citernes ou réserves
+        aériennes d'hydrocarbures liquides ou liquéfiés procéderont à la suppression
+        ou à l'enfouissement de celles-ci ou devront les ceinturer partiellement par
+        un mur de protection en maçonnerie pleine (ou tout autre élément incombustible
+        présentant une résistance mécanique équivalente) construit entre la forêt
+        et la réserve. Une ouverture
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/33DDTM20070002/document/de536a3d-3a2e-471e-a996-d3a80bd77737
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 16)
+  - 41 MESURES INCOMBANT AUX PROPRIETAIRES EXPLOITANTS OÙ UTILISATEURS DE CITERNES
+    OU RESERVES AERIENNES D'HYDROCARBURES LIQUIDES OU LIQUEFIES, DANS LA LIMITE DE
+    10% DE LA VALEUR VENALE DU BIEN EXISTANT (p. 16)
+  - 4.2 MESURES INCOMBANT A LA COMMUNE (p. 0)
+  - 4.2.1 POINTS D'EAU NORMALISES (p. 17)
+  - 4.2.2 MESURES CONCERNANT LA VOIRIE (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:48:27+00:00'

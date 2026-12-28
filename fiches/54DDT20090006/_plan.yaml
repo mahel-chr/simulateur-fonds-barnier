@@ -1,0 +1,91 @@
+fiche:
+  id_gaspar: 54DDT20090006
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: À mettre en œuvre dans un délai de 5 ans à compter de approbation du
+        PPR Ù e Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l'étiquetage appartient aux familles suivantes
+        R14, R29, RS0 à 56, et R58 devront être stockés dans des récipients étanches
+        résistants aux effets de la crue ou au-dessus de la cote de crue de référence.
+        + Afin de limiter la pénétration
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: À mettre en œuvre dans un délai de 5 ans à compter de approbation du
+        PPR Ù e Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l'étiquetage appartient aux familles suivantes
+        R14, R29, RS0 à 56, et R58 devront être stockés dans des récipients étanches
+        résistants aux effets de la crue ou au-dessus de la cote de crue de référence.
+        + Afin de limiter la pénétration
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Î sAbri léger: on entend par abri léger une construction à structure
+        bois ou métal (acier, l aluminium) éventuellement préfabriquée, fondée sur
+        des massifs de 0.125 m° au maximum ou | sur une dalle de 0.20 m, et n’occasionnant
+        pas de terrassements de plus de 0.50 m. + Aléa : phénomène naturel de probabilité
+        d''occurrence et d''intensité données. Les inondations l se caractérisent
+        suivant plusieurs critères ( hauteur'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Î sAbri léger: on entend par abri léger une construction à structure
+        bois ou métal (acier, l aluminium) éventuellement préfabriquée, fondée sur
+        des massifs de 0.125 m° au maximum ou | sur une dalle de 0.20 m, et n’occasionnant
+        pas de terrassements de plus de 0.50 m. + Aléa : phénomène naturel de probabilité
+        d''occurrence et d''intensité données. Les inondations l se caractérisent
+        suivant plusieurs critères ( hauteur'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20090006/document/60f0cfd9-eef0-4fc1-af36-63e3dd688154
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.4 Mesures spécifiques aux constructions existantes :.........c LO (p.
+    2)
+  - Article 2.4 Mesures spécifiques aux constructions existantes !.usienneL4 (p. 2)
+  - 'Article 1.4 Mesures spécifiques aux constructions existantes : (p. 10)'
+  - 'Article 1.5 Mesures de prévention, de protection et de sauvegarde : (p. 11)'
+  - 'Article 2.5 Mesures de prévention, de protection et de sauvegarde : (p. 16)'
+  - Article 3.4 Mesures spécifiques aux constructions existantes (p. 19)
+  - 'Article 3.5 Mesures de prévention, de protection et de sauvegarde : | (p. 20)'
+  controles:
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    20'
+  - 'materiaux_hydrofuges/obligatoire : citation introuvable mot pour mot à la page
+    20'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:44:18+00:00'

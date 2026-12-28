@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 04DDT20090025
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 04DDT20090025
+    - REGLEMENT_PPR - modifié (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20090025/document/126963fe-6334-4690-b421-5eba7961ee8c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.5 LES BIENS ET ACTIVITÉS EXISTANTSrrerrrnnnnruemmmenemennenenenenneennnnnmmmmmmnnnennnn0
+    (p. 0)
+  - 2.6 LES MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE...10 (p. 2)
+  - 2.6 LÉS MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:48:25+00:00'

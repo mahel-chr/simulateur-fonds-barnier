@@ -1,0 +1,53 @@
+fiche:
+  id_gaspar: 02DDT20070027
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 22
+      phrase: 'personnes et à limiter la vulnérabilité des biens au risque d’inondation.
+        2- L''extension mesurée, une seule fois et sans possibilité de dérogation,
+        des constructions existantes, à condition que : © cette extension soit réalisée
+        en prolongement du bâti existant, © cette extension soit limitée à 50 % de
+        la surface bâtie ; © cette extension ne constitue pas un obstacle supplémentaire
+        à l''écoulement des eaux. © la'
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 22
+      phrase: 'personnes et à limiter la vulnérabilité des biens au risque d’inondation.
+        2- L''extension mesurée, une seule fois et sans possibilité de dérogation,
+        des constructions existantes, à condition que : © cette extension soit réalisée
+        en prolongement du bâti existant, © cette extension soit limitée à 50 % de
+        la surface bâtie ; © cette extension ne constitue pas un obstacle supplémentaire
+        à l''écoulement des eaux. © la'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070027/document/743b7276-06ba-462b-b6cb-91fbceda3ebf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 5.4 — Dispositions applicables aux biens existants (p. 22)
+  - 1- Les extensions de constructions existantes seront conçues de manière à garantir
+    la sécurité des (p. 22)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:24+00:00'

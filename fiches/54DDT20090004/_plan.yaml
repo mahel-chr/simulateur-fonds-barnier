@@ -1,0 +1,90 @@
+fiche:
+  id_gaspar: 54DDT20090004
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: Dans le cas où le coût serait supérieur à 10 %, le propriétaire pourra
+        ne mettre en œuvre que certaines de ces mesures de façon à rester dans la
+        limite de 10 % définie ci-avant. Elles seront choisies sous sa responsabilité,
+        selon un ordre de priorité visant en premier lieu à assurer la sécurité des
+        personnes, et en second lieu à minimiser le montant des dommages potentiellement
+        entraînés par les inondations. 1-4-2 -
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: Dans le cas où le coût serait supérieur à 10 %, le propriétaire pourra
+        ne mettre en œuvre que certaines de ces mesures de façon à rester dans la
+        limite de 10 % définie ci-avant. Elles seront choisies sous sa responsabilité,
+        selon un ordre de priorité visant en premier lieu à assurer la sécurité des
+        personnes, et en second lieu à minimiser le montant des dommages potentiellement
+        entraînés par les inondations. 1-4-2 -
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: 'L''entretien régulier de tout ouvrage contribuant au bon écoulement
+        des eaux ou à ieur rétention, et notamment la gestion des barrages, vannes
+        et autres ouvrages hydrauliques. *Abri léger: on entend par abri léger une
+        construction à structure bois ou métal (acier, | aluminium) éventuellement
+        préfabriquée, fondée sur des massifs de 0.125 m° au maximum ou sur une dalle
+        de 0.20 m, et n’occasionnant pas de terrassements'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: 'L''entretien régulier de tout ouvrage contribuant au bon écoulement
+        des eaux ou à ieur rétention, et notamment la gestion des barrages, vannes
+        et autres ouvrages hydrauliques. *Abri léger: on entend par abri léger une
+        construction à structure bois ou métal (acier, | aluminium) éventuellement
+        préfabriquée, fondée sur des massifs de 0.125 m° au maximum ou sur une dalle
+        de 0.20 m, et n’occasionnant pas de terrassements'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20090004/document/ccef8187-33e7-4687-b3a2-2323e962e8fa
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.4 Mesures spécifiques aux constructions existantes :........,............T
+    (p. 2)
+  - Article 2.4 Mesures spécifiques aux constructions existantes 12 (p. 2)
+  - 'Article 1.4 Mesures spécifiques aux constructions existantes : (p. 8)'
+  - 'Article 1.5 Mesures de prévention, de protection et de sauvegarde : (p. 9)'
+  - Article 2.4 Mesures spécifiques aux constructions existantes (p. 12)
+  - 'Article 2.5 Mesures de prévention, de protection et de sauvegarde : (p. 12)'
+  controles:
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    12'
+  - 'materiaux_hydrofuges/obligatoire : citation introuvable mot pour mot à la page
+    12'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:45+00:00'

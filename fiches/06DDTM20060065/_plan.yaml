@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 06DDTM20060065
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20060065/document/fff26db9-abc7-4a4f-8578-069389a18012
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE. (p. 0)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - Article IV-2 — Recommandations pour les biens et activités existants (p. 0)
+  - Article IV-2 Recommandations pour les biens et activités existants (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:36:16+00:00'

@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 07DDT19970009
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: Le logement du gardien est limité à 40 m? de surface hors œuvre nette.
+        Il devra être situé hors zone inondable. En cas d’impossibilité (camping en
+        totalité dans la zone inondable), il devra être soit à l’étage, soit posséder
+        un niveau refuge.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/07DDT19970009/document/c96c178b-389c-4b76-ba69-57baad0f2400
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2 La surélévation mesurée des constructions existantes dans un souci de mise
+    (p. 5)
+  - 2.4 La surélévation des constructions existantes. (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:38:36+00:00'

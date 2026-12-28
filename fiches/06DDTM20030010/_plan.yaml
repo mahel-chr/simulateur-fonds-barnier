@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 06DDTM20030010
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20030010/document/bf08707e-4359-45b8-ac65-88128fb112bd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'Article I EL.3.2 : Sont obligatoires : 8 TIFRE IV - MESURES DE PREVENTION, DE
+    PROTECTION ET DE SAUVEGARDE ...9 (p. 0)'
+  - Article IV.1 Obligations de mesures de prévention, de protection et de sauvegarde
+    (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:47+00:00'

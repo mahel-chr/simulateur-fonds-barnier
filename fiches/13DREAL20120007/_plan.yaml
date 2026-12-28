@@ -1,0 +1,41 @@
+fiche:
+  id_gaspar: 13DREAL20120007
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: 'Axe préférentiel Deux catégories de façades sont définies en de propagation
+        fonction de leur orientation par rapport à la direction préférentielle de
+        propagation : a/ A , a EN - Les façades directement exposées, si 0°< œ < 90°
+        LAN (angle aigu) ; » - Les façades indirectement exposées, si 90 < à < 180°
+        / (angle obtus). 1 ( Le schéma ci-contre illustre la définition de l’angle
+        «& nl ‘ dIli rpeectuito nasr rdieve rp'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DREAL20120007/document/487a4e22-c764-4621-ab2a-254f1f4df858
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE II MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE... page 19 (p.
+    0)
+  - Article III.2 — Obligations aux propriétaires et ayant-droit des biens et activités
+    existants (p. 19)
+  - Article II L.4 — Recommandations pour les biens et activités existants (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:39:26+00:00'

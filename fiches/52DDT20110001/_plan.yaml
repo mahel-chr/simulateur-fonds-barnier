@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 52DDT20110001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: cument Nom du document 15/10/2024 Plan de zonages réglementaires 52DDT20110001
+    - PLAN_ZONAGES_REGL - ZonageRèglementaire (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/52DDT20110001/document/04225e49-7de8-4378-8176-9cc36c4f66cd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:18+00:00'

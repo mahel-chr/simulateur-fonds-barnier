@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38INCONNU19870001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ment Nom du document 14/10/2024 Règlement du PPR 38INCONNU19870001 - REGLEMENT_PPR
+    - 38155_R111_3_REGLEMENT_19871229.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38INCONNU19870001/document/8f91935b-48ce-476f-adab-304ef0ed76ce
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:46:18+00:00'

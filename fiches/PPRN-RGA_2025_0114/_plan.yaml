@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: PPRN-RGA_2025_0114
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR PPRN-RGA_2025_0114 - REGLEMENT_PPR - Reglement_PPR_RGA_2014_Total_Partiel_62
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-RGA_2025_0114/document/9ce5e098-7b71-42ab-a9b3-0c3c1ad06c3c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre IV Mesures de prévention, de protection et de sauvegarde (p. 6)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:57:05+00:00'

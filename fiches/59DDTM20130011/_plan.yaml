@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 59DDTM20130011
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 4
+      phrase: Les aires de stationnement. . Les réseaux d'eau potable et d'eaux usées.
+        . Les drainäges de toutes natures. . Les plantations. . Les dépôts de matériaux.
+        . Les exhaussements et affouillements du sol. . Les carrières. . Les démolitions
+        de toutes natures. . Les occupations temporaires du sol. . Les autres installations
+        et travaux, y compris ceux soumis au régime de la simple déciaration préalable.
+        1.3. Le règlement
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59DDTM20130011/document/d1b0d29f-716e-4f3a-bfb6-337166c4dcdf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Biens et activités existants (p. 2)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:48:42+00:00'

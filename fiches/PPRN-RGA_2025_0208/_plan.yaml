@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: PPRN-RGA_2025_0208
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: u document 15/10/2024 Plan de zonages réglementaires PPRN-RGA_2025_0208
+    - PLAN_ZONAGES_REGL - Carto_ZONAGE_REGLEMENTAIRE (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-RGA_2025_0208/document/d331b0dd-21dd-43bf-8aae-82664ffce4e9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:57:22+00:00'

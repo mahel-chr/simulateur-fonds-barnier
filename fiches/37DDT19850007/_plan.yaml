@@ -1,0 +1,68 @@
+fiche:
+  id_gaspar: 37DDT19850007
+  code_zone: '*'
+  prescriptions:
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Réglement PER - 12 août 1991 (s.d.)
+      page: 11
+      phrase: Ke . = Les dispositifs d'étanchéité ou d'obturation amovibles seront
+        à disposés en permanence à proximité de leur lieu de mise en oeuvre et devront
+        être arrimés ou stockés en un lieu évitant leur perte en cas de crue imprévue.
+        l'eau ju- sqLues' àdilsa pocsoittei fdse dr'éféétraennccheé.ité devront résister
+        à la poussée externe de
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Réglement PER - 12 août 1991 (s.d.)
+      page: 11
+      phrase: Tout stockage de produits dangereux ou polluants (1) devra être réalisé
+        soit dans un récipient étanche suffisamment lesté ou arrimé par des fixations
+        résistant à la crue centennale, soit dans un récipient étanche situé au-dessus
+        de la cote de référence. du - Les citernes non enterrées, destinées à recevoir
+        des hydrocarbures, gaz, des engrais liquides, des pesticides ou des produits
+        dangereux, devront être soit
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Réglement PER - 12 août 1991 (s.d.)
+      page: 11
+      phrase: Tout stockage de produits dangereux ou polluants (1) devra être réalisé
+        soit dans un récipient étanche suffisamment lesté ou arrimé par des fixations
+        résistant à la crue centennale, soit dans un récipient étanche situé au-dessus
+        de la cote de référence. du - Les citernes non enterrées, destinées à recevoir
+        des hydrocarbures, gaz, des engrais liquides, des pesticides ou des produits
+        dangereux, devront être soit
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Réglement PER - 12 août 1991 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/37DDT19850007/document/20d955fb-be4b-4302-9f34-155eeac00a37
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.1 BIENS ET ACTIVITES EXISTANTS (p. 4)
+  - 1.1 BIENS ET ACTIVITES EXISTANTS (p. 5)
+  - 1.1.2 Mesures de prévention (p. 5)
+  - I BIENS ET ACTIVITES EXISTANTS (p. 10)
+  - 1.2 Mesures de prévention (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:45:44+00:00'

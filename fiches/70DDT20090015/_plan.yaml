@@ -1,0 +1,68 @@
+fiche:
+  id_gaspar: 70DDT20090015
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 13
+      phrase: 'Avant même l''expiration du délai de cinq ans, dès la première indemnisation
+        , ainsi que pour tout nouvel aménagement : + Les réseaux électriques situés
+        au dessous de la cote de référence (sauf alimentation étanche de pompes Submersibles)
+        devront être dotés de dispositifs de mise hors circuits automatique ou rétablis
+        au dessus de Ja cote de référence. Un dispositif manuel est admis en cas d''occupation
+        permanente des'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 13
+      phrase: 'Avant même l''expiration du délai de cinq ans, dès la première indemnisation
+        , ainsi que pour tout nouvel aménagement : + Les réseaux électriques situés
+        au dessous de la cote de référence (sauf alimentation étanche de pompes Submersibles)
+        devront être dotés de dispositifs de mise hors circuits automatique ou rétablis
+        au dessus de Ja cote de référence. Un dispositif manuel est admis en cas d''occupation
+        permanente des'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 13
+      phrase: Les citernes, cuves et fosses devront être suffisamment enterrées, lestées
+        ou Surélevées pour résister à la crue de référence. L'orifice de remplissage
+        des cuves devra être situé au dessus de la cote de référence et les évents
+        situés au moins un mètre au dessus de cette cote. + L'accès aux constructions
+        devra être réalisé au moins au niveau des accès publics de desserte. ° Les
+        menuiseries des portes fenêtres ainsi
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/70DDT20090015/document/4d1c734c-370d-4046-ad9b-f75ab6d217ac
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3- de définir les mesures de Prévention, de protection et de Sauvegarde (p. 5)
+  - 'ARTICLE 8 TECHNIQUES PARTICULIERES S’APPLIQUANT AUX BIENS ET ACTIVITES EXISTANTS
+    : (p. 13)'
+  - 'ARTICLE 12 1 : Biens et activités existants (p. 18)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:40:30+00:00'

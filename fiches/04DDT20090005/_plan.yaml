@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 04DDT20090005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 15/10/2024 Plan de zonages réglementaires 04DDT20090005 - PLAN_ZONAGES_REGL
+    - ZONAGE REGLEMENTAIRE (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20090005/document/4bee77c4-98af-43d8-8ad3-c07c8f5a3ab5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:38:19+00:00'

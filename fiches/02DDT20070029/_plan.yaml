@@ -1,0 +1,139 @@
+fiche:
+  id_gaspar: 02DDT20070029
+  code_zone: '*'
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 26
+      phrase: Î 2. La mise en place en cas de débordement ou de mise en charge du
+        réseau d'un ; clapet anti-retour pour tout réseau pluvial ou unitaire. 7 3.
+        L'ancrage des citernes, enterrées où non, celui-ci étant calculé pour résister
+        à la pression hydrostatique de la crue centennale. 1 4. Le stockage de produits
+        polluants ou dangereux (tels qu'hydrocarbures, gaz, ; engrais, liquides, pesticides)
+        réalisé dans un récipient
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 26
+      phrase: Î 2. La mise en place en cas de débordement ou de mise en charge du
+        réseau d'un ; clapet anti-retour pour tout réseau pluvial ou unitaire. 7 3.
+        L'ancrage des citernes, enterrées où non, celui-ci étant calculé pour résister
+        à la pression hydrostatique de la crue centennale. 1 4. Le stockage de produits
+        polluants ou dangereux (tels qu'hydrocarbures, gaz, ; engrais, liquides, pesticides)
+        réalisé dans un récipient
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 26
+      phrase: Î 2. La mise en place en cas de débordement ou de mise en charge du
+        réseau d'un ; clapet anti-retour pour tout réseau pluvial ou unitaire. 7 3.
+        L'ancrage des citernes, enterrées où non, celui-ci étant calculé pour résister
+        à la pression hydrostatique de la crue centennale. 1 4. Le stockage de produits
+        polluants ou dangereux (tels qu'hydrocarbures, gaz, ; engrais, liquides, pesticides)
+        réalisé dans un récipient
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 26
+      phrase: 'chauffage (chaudière). i 2. L''utilisation en cas de rénovation de
+        revêtements de sols insensibles à l''humidité en-dessous du niveau de la crue
+        centennale. | 3. L''utilisation en cas de rénovation de revêtements muraux
+        insensibles à l''humidité en-dessous du niveau de la crue centennale augmentée
+        de 0,30 m, afin : d''éviter toute détérioration par capillarité. : "4. L''obturation
+        en période de crue (ou l''étanchéitication'
+  - mesure: ouvrants_occultation
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 26
+      phrase: 'chauffage (chaudière). i 2. L''utilisation en cas de rénovation de
+        revêtements de sols insensibles à l''humidité en-dessous du niveau de la crue
+        centennale. | 3. L''utilisation en cas de rénovation de revêtements muraux
+        insensibles à l''humidité en-dessous du niveau de la crue centennale augmentée
+        de 0,30 m, afin : d''éviter toute détérioration par capillarité. : "4. L''obturation
+        en période de crue (ou l''étanchéitication'
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 27
+      phrase: 'Elle implique néanmoins des mesures de prévention administratives et
+        : techniques à mettre en œuvre. h, La zone verte est une zone essentiellement
+        bâtie, ayant jouée lors de l''inondation L de décembre 1993, un rôle d''expansion
+        et de stockage des eaux de crue. « C''est une zone pouvant bénéficier de dispositions
+        spécifiques, compte-tenu de + l''existence de mesures de protection collectives.
+        a VA D.D.E. de l''Aisne -'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 30
+      phrase: 'version d''Août 2004 PAGE 30 | rRo E. DE : 2.5.4 - Dispositions applicables
+        aux biens existants en zone verte : Sont recommandés : 4. Le non-aménagement
+        d’un niveau situé au-dessous du niveau de la crue centennale en vue de l’habitat
+        (lieu de vie). 2. La mise en place de dispositifs de coupure des réseaux techniques
+        (électricité, gaz, eau) au-dessus du niveau de la crue centennale augmentée
+        de 0,30m. lis seront'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 30
+      phrase: 'version d''Août 2004 PAGE 30 | rRo E. DE : 2.5.4 - Dispositions applicables
+        aux biens existants en zone verte : Sont recommandés : 4. Le non-aménagement
+        d’un niveau situé au-dessous du niveau de la crue centennale en vue de l’habitat
+        (lieu de vie). 2. La mise en place de dispositifs de coupure des réseaux techniques
+        (électricité, gaz, eau) au-dessus du niveau de la crue centennale augmentée
+        de 0,30m. lis seront'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070029/document/a8f6ab13-1506-4447-bf79-5f49386c6e80
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4.4 Dispositions applicables aux biens existants en zone bleu foncé (p. 26)
+  controles:
+  - 'mise_hors_eau_equipements/recommande : citation introuvable mot pour mot à la
+    page 30'
+  - 'ouvrants_occultation/recommande : citation introuvable mot pour mot à la page
+    30'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:33:14+00:00'

@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 05DDT19860002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 05DDT19860002
+    - REGLEMENT_PPR - Saint Sauveur (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/05DDT19860002/document/c988ae64-0ad2-4b2b-a4d6-dd219cc8c59f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'I 1- Biens et activités existants : (p. 5)'
+  - 'V =1 - Biens et activités existants : (p. 10)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:40+00:00'

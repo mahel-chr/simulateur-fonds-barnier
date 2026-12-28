@@ -1,0 +1,68 @@
+fiche:
+  id_gaspar: 40DDTM20060005
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 15
+      phrase: 'Mesures d’adaptation des biens visant la réduction des dégâts causés
+        par le phénomène : oLes produits polluants ou sensibles à l''humidité, les
+        matières dangereuses ou susceptibles de l’être en présence d’eau, les matériaux
+        flottants doivent être stockés : esoit dans une enceinte dont le niveau est
+        situé au-dessus de la cote de référence; esoit dans une enceinte étanche et
+        fermée, lestée ou arrimée et résistant aux'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 15
+      phrase: 'Mesures d’adaptation des biens visant la réduction des dégâts causés
+        par le phénomène : oLes produits polluants ou sensibles à l''humidité, les
+        matières dangereuses ou susceptibles de l’être en présence d’eau, les matériaux
+        flottants doivent être stockés : esoit dans une enceinte dont le niveau est
+        situé au-dessus de la cote de référence; esoit dans une enceinte étanche et
+        fermée, lestée ou arrimée et résistant aux'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 15
+      phrase: 'Mesures d’adaptation des biens visant la réduction des dégâts causés
+        par le phénomène : oLes produits polluants ou sensibles à l''humidité, les
+        matières dangereuses ou susceptibles de l’être en présence d’eau, les matériaux
+        flottants doivent être stockés : esoit dans une enceinte dont le niveau est
+        situé au-dessus de la cote de référence; esoit dans une enceinte étanche et
+        fermée, lestée ou arrimée et résistant aux'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/40DDTM20060005/document/1c0f111c-dcc1-4bd1-aed0-b0ac29e4526d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 3 PRESCRIPTIONS CONCERNANT LES BIENS ET ACTIVITES EXISTANTS 13 TITRE 4 -
+    MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE.........14 (p. 0)
+  - TITRE 3 PRESCRIPTIONS CONCERNANT LES BIENS ET ACTIVITES EXISTANTS (p. 15)
+  - TITRE 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:44:45+00:00'

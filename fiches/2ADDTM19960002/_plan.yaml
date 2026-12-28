@@ -1,0 +1,41 @@
+fiche:
+  id_gaspar: 2ADDTM19960002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+        (s.d.)
+      page: 20
+      phrase: Le stockage des produits polluants sauf pour les installations existantes
+        (V. Titre III - Mesures de prévention de protection et de sauvegarde).
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2ADDTM19960002/document/1085fbe0-ea21-43e2-a9cd-3f9154f23a92
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE 3 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITES EXISTANTS
+    (p. 7)
+  - ARTICLE 3 PRESCRIPTIONS APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS. (p.
+    10)
+  - 'Article 1 Mesures obligatoires : (p. 11)'
+  - ARTICLE 3 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITES EXISTANTS
+    (p. 18)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:51+00:00'

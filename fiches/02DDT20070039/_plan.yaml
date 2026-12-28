@@ -1,0 +1,70 @@
+fiche:
+  id_gaspar: 02DDT20070039
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: L. o De limiter autant que possible la création d’embâcles en recépant
+        les arbres penchés ou déracinés Le. en bordure de cours d’eau et en retirant
+        les grosses branches et troncs qui seraient tombés à F proximité ou dans le
+        cours d’eau en zone rouge « débordement de ru » ; o Que les chemins et méthodes
+        d’exploitation prennent en compte l’écoulement des eaux, et . permettent de
+        le réduire en zone rouge «
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: L. o De limiter autant que possible la création d’embâcles en recépant
+        les arbres penchés ou déracinés Le. en bordure de cours d’eau et en retirant
+        les grosses branches et troncs qui seraient tombés à F proximité ou dans le
+        cours d’eau en zone rouge « débordement de ru » ; o Que les chemins et méthodes
+        d’exploitation prennent en compte l’écoulement des eaux, et . permettent de
+        le réduire en zone rouge «
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: 'Les prescriptions suivantes s’appliquent également aux biens futurs
+        mais aussi pour les biens existants dans un délai de 5 ans conformément à
+        l’article R562-S du code de l’environnement) : j-Dans les zones de débordement
+        de rus, munir les réseaux eaux usées et/ou pluviaux d’un dispositif anti-
+        retour ou d’une vanne permettant d’isoler de l''extérieur. 2-Pour les organismes
+        gestionnaires des réseaux (électricité,'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070039/document/a3d03fce-75c3-4a35-841b-3a7d01806198
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 8)
+  - 1- Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 15)
+  - Article 6 — Prescriptions ef mesures obligatoires pour le bâti existant (p. 21)
+  - Article 7 — Recommandations applicables aux biens existants | (p. 22)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:36:52+00:00'

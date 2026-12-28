@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 65DDT20050038
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/65DDT20050038/document/00535b19-40ff-4908-ac7e-6ab8990a7030
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.6 CONSIDÉRATIONS SUR LES MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE
+    (CHAPITRE 3 DU RÈGLEMENT).i.r. (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:50+00:00'

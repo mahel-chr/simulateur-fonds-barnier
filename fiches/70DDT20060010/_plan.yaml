@@ -1,0 +1,102 @@
+fiche:
+  id_gaspar: 70DDT20060010
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 70DDT20060010
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 16
+      phrase: Pour les bâtiment à usage d'habitation, cette dérogation pour les extensions
+        contiguës lorsque le respect de la cote de plancher s'avère difficile , est
+        limité à 25 m°. . e Les vides sanitaires réalisés seront accessibles, entièrement
+        visitables et à ventilés. Ils auront une hauteur minimum de 80 cm. Les ouvertures
+        pour les visites situées sous le niveau de la crue de référence, seront protégés
+        par
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 70DDT20060010
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 16
+      phrase: Pour les bâtiment à usage d'habitation, cette dérogation pour les extensions
+        contiguës lorsque le respect de la cote de plancher s'avère difficile , est
+        limité à 25 m°. . e Les vides sanitaires réalisés seront accessibles, entièrement
+        visitables et à ventilés. Ils auront une hauteur minimum de 80 cm. Les ouvertures
+        pour les visites situées sous le niveau de la crue de référence, seront protégés
+        par
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 70DDT20060010
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 16
+      phrase: Pour les bâtiment à usage d'habitation, cette dérogation pour les extensions
+        contiguës lorsque le respect de la cote de plancher s'avère difficile , est
+        limité à 25 m°. . e Les vides sanitaires réalisés seront accessibles, entièrement
+        visitables et à ventilés. Ils auront une hauteur minimum de 80 cm. Les ouvertures
+        pour les visites situées sous le niveau de la crue de référence, seront protégés
+        par
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 70DDT20060010
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 17
+      phrase: 'Sous cette cote, en dehors des cables insensibles à un séjour dans
+        l''eau, les dispostifs éventuellement nécéssaires devront permettrent de maintenir
+        les équipements au sec. l IL:3-$ : Mesures concernant les aménagements de
+        plein air | æ Les emprises des piscines, bassins extérieurs, étangs seront
+        matérialisées par des dispositifs physiques situés au-dessus de la cote de
+        la crue de référence, afin de pouvoir'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 70DDT20060010
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 19
+      phrase: 'INI-2 : Conditions d''utilisation et d''exploitation de certains biens
+        et activités situés dans la zone inondable > Les caves et sous-sols des habitations
+        ne seront utilisés que pour le stockage +, des biens aisément déplaçables.
+        . > Des dispositions seront prises pour empêcher lors des crues, le départ
+        des matériaux et objets stockés qui pourraient constituer des flottants. >
+        Les produits dangereux ou polluants'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 70DDT20060010
+    - REGLEMENT_PPR - Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/70DDT20060010/document/2bc3d99d-4675-4b0c-9ea4-805246d90975
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS DANS LA ZONE INONDABEE À METTRE
+    EN OEUVRE DANS LES 5 ANS 19 (p. 3)
+  - IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS DANS LA ZONE INONDABLE ÀMETTRE
+    EN OEUVRE DANS LES 5 ANS (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:32:39+00:00'

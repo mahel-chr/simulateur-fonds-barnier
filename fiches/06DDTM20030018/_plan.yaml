@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 06DDTM20030018
+  code_zone: '*'
+  prescriptions:
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Maintenir le bon fonctionnement des stations d’épuration pendant les
+        crues et limiter les risques de pollution en protégeant l’installation par
+        endiguement ou surélévation. Les ouvrages, décanteurs, bassins d’aération
+        doivent être conçus pour éviter la flottaison.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20030018/document/afc34f0f-66f5-4c47-8baa-d84a971d9f60
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article IV.1 — Obligations pour les biens et activités existants (p. 19)
+  - Article IV 2 - Recommandation de mesures de prévention, de protection et de sauvegarde
+    (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:16+00:00'

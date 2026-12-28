@@ -1,0 +1,48 @@
+fiche:
+  id_gaspar: 06DDTM20060050
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 13
+      phrase: L’arrimage des serres, des citernes et cuves enterrées ou non et du
+        mobilier urbain.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 13
+      phrase: L'aménagement, pour toute construction existante, d’une zone de refuge
+        de capacité correspondant à l’occupation des locaux et située au minimum au
+        niveau de la cote d’implantation.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20060050/document/fc69606e-e22a-4a53-9e7f-7f864f5cf79c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE. 11 (p. 0)
+  - Article IV.1 Obligations pour les biens et activités existants 11 (p. 0)
+  - Article IV.2 —- Recommandations pour les biens et activités existants 12 (p. 3)
+  - Article IV.1 Obligations pour les biens et activités existants (p. 12)
+  - Article IV.2 Recommandations pour les biens et activités existants (p. 13)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:02+00:00'

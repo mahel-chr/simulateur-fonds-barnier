@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 03DDT20200001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20200001
+    - REGLEMENT_PPR - PPRi_Allier_Bellerive (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/03DDT20200001/document/185fcd15-f7b3-4e7c-a5c2-aed9b7e2d8c3
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:37:16+00:00'

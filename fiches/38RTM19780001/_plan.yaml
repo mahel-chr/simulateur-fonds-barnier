@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38RTM19780001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: l"> Date Type de document Nom du document 14/10/2024 Règlement du PPR 38RTM19780001
+    - REGLEMENT_PPR - Annexe AP 19901203 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19780001/document/f9ffd966-f2a6-4f58-8ad5-c10742456a7d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:43:49+00:00'

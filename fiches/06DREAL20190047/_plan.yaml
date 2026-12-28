@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 06DREAL20190047
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DREAL20190047/document/5eb3a311-4fe5-4a00-be9c-e9f9d0d09635
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE I l. MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE I l. MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE INCOMBANT A LA
+    COMMUNE II,1. POINTS D'EAU (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:38:13+00:00'

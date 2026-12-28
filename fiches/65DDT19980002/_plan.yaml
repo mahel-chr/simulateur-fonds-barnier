@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 65DDT19980002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/65DDT19980002/document/ecd0e782-0455-403c-bec8-1782ca74e4f4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE I ll - MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE20 (p. 0)
+  - Article 2.1 Mesures obligatoires... 2] (p. 0)
+  - TITRE I ll - MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - Article 2.1 Mesures obligatoires (p. 22)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:49:58+00:00'

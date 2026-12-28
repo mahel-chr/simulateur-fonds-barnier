@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 06DDTM20050003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20050003/document/ae2d5bfa-6bb5-42d1-a2c3-3e4a5e4d17c0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV Mesures de prévention, de protection et de sauvegarde 9 (p. 0)
+  - Article IV.1 Obligation de mesures de prévention, de protection et de sauvegarde
+    (p. 0)
+  - Article IV.2 Recommandation de mesures de prévention, de protection et de sauvegarde
+    (p. 0)
+  - Article IV.2 Recommandations de mesures de prévention, de protection et de sauvegarde
+    (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:28+00:00'

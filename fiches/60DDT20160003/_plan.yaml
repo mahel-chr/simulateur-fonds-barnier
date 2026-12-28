@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 60DDT20160003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 60DDT20160003 - REGLEMENT_PPR - Règlement du
+    PPRRGA Conchy les Pots (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/60DDT20160003/document/777c2170-2d24-479d-8a9e-e7b48d0d3b2e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre     III MESURES APPLICABLES AUX BIENS ET ACTIVITÉS EXISTANTS (p. 7)
+  - Titre IV + MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 8)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:48:32+00:00'

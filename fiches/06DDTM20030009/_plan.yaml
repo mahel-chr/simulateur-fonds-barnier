@@ -1,0 +1,39 @@
+fiche:
+  id_gaspar: 06DDTM20030009
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: les coupes à blanc de plus de 50 ares d’un seul tenant et de 50 mètres
+        de longueur calculés dans le sens de la pente, sauf si elles font moins de
+        15 mètres de large. — Afin de ne pas aggraver la stabilité précaire des terrains
+        exposés aux aléas de glissement de terrain et de ravinement, il est recommandé
+        de canaliser la vidange des citernes d’eau potable vers des exutoires d’eaux
+        pluviales adaptés.
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20030009/document/8c80c35e-053a-4967-8d26-c57c657de796
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE I MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE... ..page 19 (p.
+    0)
+  - Article II L.4 — Recommandations pour les biens et activités existants (p. 21)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:54+00:00'

@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 88DDT20030002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 88DDT20030002 - REGLEMENT_PPR - Nmvt_RAON_L'ETAPE
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/88DDT20030002/document/943951c6-6862-4ba2-9254-edc76d987a1b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2 — Les mesures de prévention, de protection et de sauvegarde... 5 (p.
+    0)
+  - TITRE 3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE..1.4 (p. 3)
+  - Article 2 —- Les mesures de prévention, de protection et de sauvegarde (p. 6)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:55:25+00:00'

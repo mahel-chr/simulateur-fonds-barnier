@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 73PREF20190001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR 73PREF20190001 - NOTE_PRESENTAT_PPR
+    - Règlement Modif 2022 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/73PREF20190001/document/31e2c739-312e-4f20-ba60-4f11b44003d5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T20:09:09+00:00'

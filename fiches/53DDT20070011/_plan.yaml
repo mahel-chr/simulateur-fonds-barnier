@@ -1,0 +1,54 @@
+fiche:
+  id_gaspar: 53DDT20070011
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 14
+      phrase: '1. L''utilisation de matériaux hydrofuges sous la cote de référence
+        est prescrite en cas de rénovation. 2. Dans un délai de 5 ans à compter de
+        la date d''approbation du présent plan : — Les citernes et réservoirs seront
+        soit solidement arrimés, soit mis hors d''eau (0.40 m au-dessus de la cote
+        de référence) sur un support stable fixé au sol. Dans tous les cas, les évents
+        et orifices devront être hors d''eau ; — Les'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 14
+      phrase: '1. L''utilisation de matériaux hydrofuges sous la cote de référence
+        est prescrite en cas de rénovation. 2. Dans un délai de 5 ans à compter de
+        la date d''approbation du présent plan : — Les citernes et réservoirs seront
+        soit solidement arrimés, soit mis hors d''eau (0.40 m au-dessus de la cote
+        de référence) sur un support stable fixé au sol. Dans tous les cas, les évents
+        et orifices devront être hors d''eau ; — Les'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/53DDT20070011/document/5911d46d-3003-4dab-960c-03b810a10fcf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article       1 Mesures obligatoires 13 (p. 0)
+  - TITRE V MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE 14 (p. 2)
+  - ARTICLE 1 MESURES OBLIGATOIRES (p. 14)
+  - TITRE V MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:03+00:00'

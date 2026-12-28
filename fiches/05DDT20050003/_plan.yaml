@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 05DDT20050003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: t - - Document not available 14/10/2024 Règlement du PPR 05DDT20050003
+    - REGLEMENT_PPR - Aiguilles modifié (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/05DDT20050003/document/d383ab22-3eb9-4ce1-8573-c7224d28e0e5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:39:45+00:00'

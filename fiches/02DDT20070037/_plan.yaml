@@ -1,0 +1,56 @@
+fiche:
+  id_gaspar: 02DDT20070037
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: '‘ Les prescriptions suivantes s''appliquent également aux biens futurs
+        mais aussi pour les biens Î existants dans un délai de 5 ans conformément
+        à l’article R562-5 du code de l’environnement) : 1-Dans les zones de débordement
+        de rus, munir Les réseaux eaux usées et/ou pluviaux d’un dispositif anti-
+        | retour où d’une vanne permettant d''isoler de l''extérieur. { 2-Pour les
+        organismes gestionnaires des réseaux'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: '‘ Les prescriptions suivantes s''appliquent également aux biens futurs
+        mais aussi pour les biens Î existants dans un délai de 5 ans conformément
+        à l’article R562-5 du code de l’environnement) : 1-Dans les zones de débordement
+        de rus, munir Les réseaux eaux usées et/ou pluviaux d’un dispositif anti-
+        | retour où d’une vanne permettant d''isoler de l''extérieur. { 2-Pour les
+        organismes gestionnaires des réseaux'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070037/document/2c2b7f99-f70b-45ab-89d5-ef1c7ce0d710
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 6 Prescriptions et mesures obligatoires pour le bâti existant... 19 (p.
+    2)
+  - 1- Les travaux d'entretien et de gestion courants des biens et activités existants,
+    notamment les (p. 15)
+  - Article 6 Prescriptions et mesures obligatoires pour le bâti existant (p. 21)
+  - Article 7 —- Recommandations applicables aux biens existants (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:35:39+00:00'

@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 38RTM19910005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: nt Nom du document 14/10/2024 Règlement du PPR 38RTM19910005 - REGLEMENT_PPR
+    - Reglement_notre_dame_de_mesage_6pages.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19910005/document/d35adbf9-b145-4cee-ba7b-cb010b8fe7fd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:47:18+00:00'

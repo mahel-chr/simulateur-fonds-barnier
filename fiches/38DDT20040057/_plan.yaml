@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 38DDT20040057
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ument Nom du document 14/10/2024 Règlement du PPR 38DDT20040057 - REGLEMENT_PPR
+    - 38314_PPRN_REGLEMENT_20070802_REV1.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20040057/document/69bacf07-b2cc-448c-9bc5-40adc4d552bf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:42:05+00:00'

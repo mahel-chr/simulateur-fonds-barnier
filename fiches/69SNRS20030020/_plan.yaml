@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 69SNRS20030020
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 69SNRS20030020 - REGLEMENT_PPR - 38055_PERI_REGLEMENT_19930226.pdf
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/69SNRS20030020/document/b62d5ae9-f1b7-42fd-8a21-a0823aea0bf4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:49:46+00:00'

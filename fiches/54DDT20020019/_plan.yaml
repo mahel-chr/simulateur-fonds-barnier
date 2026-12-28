@@ -1,0 +1,91 @@
+fiche:
+  id_gaspar: 54DDT20020019
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l’approbation
+        du PPR e Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l'étiquetage appartient aux familles suivantes
+        R14, R29, R50 à 56, et R58 devront 3 Au sens de l’annexe III de l'arrêté du
+        20 avril 1994 relatif à la déclaration, à la classification, l'emballage et
+        étiquetage des substances. ‘ être stockés
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: à mettre en œuvre dans un délai de 5 ans à compter de l’approbation
+        du PPR e Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants (*) dont l'étiquetage appartient aux familles suivantes
+        R14, R29, R50 à 56, et R58 devront 3 Au sens de l’annexe III de l'arrêté du
+        20 avril 1994 relatif à la déclaration, à la classification, l'emballage et
+        étiquetage des substances. ‘ être stockés
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: 'L''entretien régulier de tout ouvrage contribuant au bon écoulement
+        des eaux ou à leur rétention, et notamment la gestion des barrages, vannes
+        et autres ouvrages hydrauliques. | eAbri léger : on entend par abri léger
+        une construction à structure bois ou métal (acier, fe aluminium) éventuellement
+        préfabriquée, fondée sur des massifs de 0.125 m° au maximum ou sur une dalle
+        de 0.20 m, et n’occasionnant pas de'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 12
+      phrase: 'L''entretien régulier de tout ouvrage contribuant au bon écoulement
+        des eaux ou à leur rétention, et notamment la gestion des barrages, vannes
+        et autres ouvrages hydrauliques. | eAbri léger : on entend par abri léger
+        une construction à structure bois ou métal (acier, fe aluminium) éventuellement
+        préfabriquée, fondée sur des massifs de 0.125 m° au maximum ou sur une dalle
+        de 0.20 m, et n’occasionnant pas de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20020019/document/ca1dbd87-342d-4822-8cb1-12f06f442e43
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2 ,4- Mesures spécifiques aux constructions existantes 13 (p. 0)
+  - Article 2.5 Mesures de prévention, de protection et de sauvegarde 13 (p. 2)
+  - 'Article 1.4 Mesures spécifiques aux constructions existantes : (p. 8)'
+  - 'Article 1.5 Mesures de prévention, de protection et de sauvegarde : (p. 9)'
+  - Article 2.4 Mesures spécifiques aux constructions existantes | (p. 12)
+  - 'Article 2.5 Mesures de prévention, de protection et de sauvegarde : (p. 12)'
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 8'
+  - 'produits_polluants/recommande : citation introuvable mot pour mot à la page 8'
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    12'
+  - 'materiaux_hydrofuges/obligatoire : citation introuvable mot pour mot à la page
+    12'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''mise_hors_eau_equipements'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:43:23+00:00'

@@ -1,0 +1,79 @@
+fiche:
+  id_gaspar: 02DDT20070024
+  code_zone: '*'
+  prescriptions:
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 18
+      phrase: La totalité des prescriptions suivantes s’appliquent aux travaux ou
+        occupations du sol visés à Particle 3.2, mais également à fous travaux de
+        rénovation. ke Les prescriptions numérotées de 3 à 6 sont également des mesures
+        obligatoires qui s’appliquent sur biens existants avant la date d’approbation
+        du PPR. Elles devront être … exécutées dans un délai de 5 ans après la date
+        d’approbation du plan. 1- Les matériaux
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 18
+      phrase: 'È 2- Installer au-dessus du niveau de référence les équipements sensibles
+        : réseaux, équipements et appareils électriques, électroniques, ou téléphoniques
+        ; installations de chauffage, … 3- Isoler le réseau électrique alimentant
+        le niveau vulnérable aux inondations ou aux coulées de boue du reste du réseau,
+        voire le supprimer quand c’est possible. 4- Munir les réseaux eaux usées d’un
+        dispositif anti-retour, ou d’une'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 18
+      phrase: 'È 2- Installer au-dessus du niveau de référence les équipements sensibles
+        : réseaux, équipements et appareils électriques, électroniques, ou téléphoniques
+        ; installations de chauffage, … 3- Isoler le réseau électrique alimentant
+        le niveau vulnérable aux inondations ou aux coulées de boue du reste du réseau,
+        voire le supprimer quand c’est possible. 4- Munir les réseaux eaux usées d’un
+        dispositif anti-retour, ou d’une'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 18
+      phrase: 'È 2- Installer au-dessus du niveau de référence les équipements sensibles
+        : réseaux, équipements et appareils électriques, électroniques, ou téléphoniques
+        ; installations de chauffage, … 3- Isoler le réseau électrique alimentant
+        le niveau vulnérable aux inondations ou aux coulées de boue du reste du réseau,
+        voire le supprimer quand c’est possible. 4- Munir les réseaux eaux usées d’un
+        dispositif anti-retour, ou d’une'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070024/document/a99a4fa0-f029-46b4-96de-01d5421b96f2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Prescriptions et mesures obligatoires (p. 18)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:34:34+00:00'
