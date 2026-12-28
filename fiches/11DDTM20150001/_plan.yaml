@@ -1,0 +1,154 @@
+fiche:
+  id_gaspar: 11DDTM20150001
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 43
+      phrase: 'Les mesures diffèrent selon l’usage du bien considéré. Les mesures
+        s’appliquant pour chacun des usages suivants sont déclinées dans la suite
+        : 1. Bien à usage d’habitation 2. Bien utilisé dans le cadre d’une activité
+        professionnelle 3. Bâtiment public 4. Spécificité des bâtiments vulnérables
+        et de gestion de crise 5. Camping 6. Réseaux Règlement PPRL de Bages 43/57
+        Juin 2021 II .1 - Biens à usage d’habitation Sont'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 43
+      phrase: 'Les mesures diffèrent selon l’usage du bien considéré. Les mesures
+        s’appliquant pour chacun des usages suivants sont déclinées dans la suite
+        : 1. Bien à usage d’habitation 2. Bien utilisé dans le cadre d’une activité
+        professionnelle 3. Bâtiment public 4. Spécificité des bâtiments vulnérables
+        et de gestion de crise 5. Camping 6. Réseaux Règlement PPRL de Bages 43/57
+        Juin 2021 II .1 - Biens à usage d’habitation Sont'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 45
+      phrase: Le clapet anti-retour évite le refoulement et les remontées d’eau par
+        les sanitaires ou les éviers. Le regard doit être visitable pour effectuer
+        l’entretien de l’équipement. → Déplacement hors de la zone inondable ou mise
+        hors d’eau des ventilations (dont évents).
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 46
+      phrase: La matérialisation se fera sous forme de piquets dont la hauteur hors
+        sol devra se situer au moins 50 cm au-dessus de la cote 2,40m NGF correspondant
+        à l’aléa 2100, soit 2,90m NGF. → Déplacement hors de la zone inondable ou
+        mise hors d’eau (au moins 20 cm au-dessus de laTitre cote 2,40m NGF correspondant
+        à l’aléa 2100, soit 2,60m) des cuves d’hydrocarbures et des cuves de stockage
+        d’eau ou ancrage et
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 46
+      phrase: La matérialisation se fera sous forme de piquets dont la hauteur hors
+        sol devra se situer au moins 50 cm au-dessus de la cote 2,40m NGF correspondant
+        à l’aléa 2100, soit 2,90m NGF. → Déplacement hors de la zone inondable ou
+        mise hors d’eau (au moins 20 cm au-dessus de laTitre cote 2,40m NGF correspondant
+        à l’aléa 2100, soit 2,60m) des cuves d’hydrocarbures et des cuves de stockage
+        d’eau ou ancrage et
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 48
+      phrase: 'Le dimensionnement de l’espace-refuge est adapté aux nombres d’employés
+        de la structure et à la capacité d’accueil du public.Titre En complément,
+        les mesures spécifiques ci-dessous sont rendues obligatoires afin de limiter
+        les III dégâts : → Déplacement pérenne hors de la zone inondable Pour les
+        équipements tels que compresseurs, groupes électrogènes, machines, citernes,
+        cuves de produits polluants ou dangereux,'
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 48
+      phrase: 'Le dimensionnement de l’espace-refuge est adapté aux nombres d’employés
+        de la structure et à la capacité d’accueil du public.Titre En complément,
+        les mesures spécifiques ci-dessous sont rendues obligatoires afin de limiter
+        les III dégâts : → Déplacement pérenne hors de la zone inondable Pour les
+        équipements tels que compresseurs, groupes électrogènes, machines, citernes,
+        cuves de produits polluants ou dangereux,'
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 49
+      phrase: II .5 - Camping et parc résidentiel de loisirs (PRL) Les mesures suivantes
+        sont obligatoires. → Réaliser un diagnostic de vulnérabilité. → Identifier
+        et aménager un espace-refuge pour la capacité maximale d’accueil du camping.
+        → Acquisition et installation de dispositifs d’ancrage, de limitation des
+        déplacements par flottaison ou destinés à empêcher la flottaison, pour les
+        habitations légères de loisirs et les
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 54
+      phrase: 'L''espace refuge doit impérativement être calé au moins 0,20 m au-dessus
+        du niveau marin de référence 2100, soit 2,60 m NGF. La surface de cet espace
+        doit être de 6 m² + 1 m² par personne. Ainsi, pour 4 personnes, sa surface
+        sera de : 6 m² + (4 x 1 m²) = 10 m² Une hauteur minimale de 1,80 m est recommandée,
+        sans pouvoir être inférieure à 1,20 m.'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20150001/document/5a1ecb6f-782e-4f5f-884a-faa28fa3d1d6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article I Mesures de prévention, de protection et de sauvegarde (p. 42)
+  - Article II Mesures sur les activités et biens existants (p. 43)
+  - 2 Travaux obligatoires de réduction de la vulnérabilité (p. 44)
+  - 3 Travaux obligatoires de réduction de la vulnérabilité (p. 48)
+  - 3 Travaux obligatoires de réduction de la vulnérabilité (p. 48)
+  controles:
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 43'
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 43'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'',
+    ''ouvrants_occultation'']'
+  tri:
+    nature: texte
+    part_lisible: 0.965
+validation: null
+date_lecture: '2026-12-28T17:48:07+00:00'

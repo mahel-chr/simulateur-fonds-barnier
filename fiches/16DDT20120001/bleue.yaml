@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 16DDT20120001
+  code_zone: bleue
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e de document Nom du document 14/10/2024 Règlement du PPR 16DDT20120001
+    - REGLEMENT_PPR - Reglement PPRI Agglo Angoulême (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/16DDT20120001/document/69fd140a-3988-4598-b9b4-fb8eb1bc1abf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3 PRESCRIPTIONS LIÉES AUX BIENS ET ACTIVITÉS EXISTANTS APPLICABLES DANS LES
+    DEUX ZONES (p. 25)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.927
+validation: null
+date_lecture: '2026-12-28T17:44:37+00:00'

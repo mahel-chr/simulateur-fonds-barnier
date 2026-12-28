@@ -1,0 +1,97 @@
+fiche:
+  id_gaspar: 48DDT19970003
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR 48DDT19970003 - REGLEMENT_PPR - REGLEMENT
+        PPRI (s.d.)
+      page: 8
+      phrase: Les citernes de toute nature ou cuves à mazout, à gaz, ..., devront
+        être lestées afin de résister à la pression hydrostatique et leurs orifices
+        non étanches devront être situés au- dessus de la cote de référence. Lorsque
+        les citernes sont enterrées, donc submersibles, leurs orifices doivent être
+        étanches.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR 48DDT19970003 - REGLEMENT_PPR - REGLEMENT
+        PPRI (s.d.)
+      page: 8
+      phrase: 'Les coffrets d''alimentation électrique et les chaudières individuelles
+        et collectives devront être positionnés au-dessus de la cote de référence.
+        Il en est de même pour les appareils électroménagers, électroniques et micromécaniques
+        vulnérables à l''eau et difficilement déplaçables (ex : congélateurs...).'
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR 48DDT19970003 - REGLEMENT_PPR - REGLEMENT
+        PPRI (s.d.)
+      page: 9
+      phrase: O - Les piscines non couvertes sans exhaussement du sol peuvent être
+        autorisées. Les bâtiments annexes à ces structures devront répondre aux prescriptions
+        propres à chaque zone règlementaire définie ci-après. Afin de limiter les
+        risques d'accident en période de crise (phénomènes de trous d'eau), les emprises
+        des piscines seront matérialisées. © - Les citernes de toute nature ou cuves
+        à mazout, à gaz, ..., devront
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR 48DDT19970003 - REGLEMENT_PPR - REGLEMENT
+        PPRI (s.d.)
+      page: 9
+      phrase: O - Les piscines non couvertes sans exhaussement du sol peuvent être
+        autorisées. Les bâtiments annexes à ces structures devront répondre aux prescriptions
+        propres à chaque zone règlementaire définie ci-après. Afin de limiter les
+        risques d'accident en période de crise (phénomènes de trous d'eau), les emprises
+        des piscines seront matérialisées. © - Les citernes de toute nature ou cuves
+        à mazout, à gaz, ..., devront
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR 48DDT19970003 - REGLEMENT_PPR - REGLEMENT
+        PPRI (s.d.)
+      page: 9
+      phrase: O - Les piscines non couvertes sans exhaussement du sol peuvent être
+        autorisées. Les bâtiments annexes à ces structures devront répondre aux prescriptions
+        propres à chaque zone règlementaire définie ci-après. Afin de limiter les
+        risques d'accident en période de crise (phénomènes de trous d'eau), les emprises
+        des piscines seront matérialisées. © - Les citernes de toute nature ou cuves
+        à mazout, à gaz, ..., devront
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR 48DDT19970003 - REGLEMENT_PPR - REGLEMENT PPRI
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/48DDT19970003/document/c8017e56-866e-495a-8261-86ce2ea85172
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'II b : Constructions existantes : Lorsque l''aménagement, la reconstruction,
+    l''extension (p. 7)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.926
+validation: null
+date_lecture: '2026-12-28T17:53:47+00:00'

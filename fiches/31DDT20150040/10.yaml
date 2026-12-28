@@ -1,0 +1,33 @@
+fiche:
+  id_gaspar: 31DDT20150040
+  code_zone: '10'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune:
+    fichier: Règlement du PPR (14/10/2024)
+    page: 31
+    phrase: Nous vous rappelons que sur certains aménagements existants susceptibles
+      de perturber l'écoulement ou le stockage des eaux de crue (ouvrages d'art, ouvrages
+      en rivière, remblais), vous pouvez, dans le cadre du P.P.R., imposer des travaux
+      susceptibles de réduire les risques en amont comme en aval-de ces ouvrages.
+      En application de l'article 10 de la loi du 3 janvier 1992 sur l'eau, pour les
+      ouvrages soumis au régime
+  statut: a_relire
+  zones_exclues:
+  - '10'
+  - '3'
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150040/document/29b63a5d-a70f-49c9-a500-0770cafabc7d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2- Dispositions applicables aux constructions existantes (p. 30)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:03:11+00:00'

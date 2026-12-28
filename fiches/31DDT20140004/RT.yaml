@@ -1,0 +1,210 @@
+fiche:
+  id_gaspar: 31DDT20140004
+  code_zone: RT
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: Implanter au même endroit ou dans une zone de moindre risque tout en
+        n’augmentant pas la vulnérabilité d’autres sites ou bâtiments (une étude d’ensemble
+        et des justifications sur l’impossibilité de localiser le bâtiment hors zone
+        à risque devront être fournies pour le démontrer). 3.3.4. L’extension limitée
+        des habitations Limiter l’emprise au sol à 20m². existantes 1er plancher habitable
+        à l’étage (R+1), si
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: Les accès doivent être reportés sur les façades abritées. Les ouvertures
+        seront situées au minimum 1 mètre au-dessus du terrain naturel, mais possibilité
+        sur cette hauteur d'un cuvelage étanche ou vide sanitaire,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: Les locaux dont les planchers destinés à recevoir des matériels coûteux
+        ou à stocker des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières…) seront installés 1 mètre au-dessus du terrain
+        naturel ou dans une enceinte étanche, fermée, lestée ou arrimée résistant
+        aux effets de la crue jusqu'à la
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: Avertir le public par une signalisation efficace. 3.1.4 Les équipements
+        techniques de services Ne pas aggraver les risques par publics (ouvrages de
+        distribution ailleurs. d’énergie, d’alimentation d’eau potable, Placer les
+        équipements sensibles au- d’assainissement, de dessus de la cote de référence
+        ou les télécommunication,…). protéger par tout dispositif assurant l’étanchéité.
+        3.1.5 Les ouvrages destinés à assurer
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: N’autoriser qu’une seule construction de ce type par unité foncière
+        à compter de l’approbation du PPR. 3.2.5 Les équipements de loisirs et les
+        locaux Ne pas occuper en permanence. techniques ou sanitaires, complétant
+        des Situer le plancher au-dessus de la activités existantes (terrain de sport,
+        cote de référence (sauf impossibilité vestiaire, tribune,...) ou de l’habitat
+        fonctionnelle et pour les constructions
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: Implanter dans le sens d’écoulement des eaux. 3.2.6 Les constructions
+        et installations Limiter l’emprise au sol à 10 m² par directement liées à
+        la pratique du parcelle d’usage. jardinage à caractère familial ou ouvrier
+        3.2.7 Les constructions de bâtiments nouveaux Implanter dans le sens d’écoulement
+        d’activité, de stockage ou d’élevage, liés à des eaux. l’exploitation agricole.
+        Situer les produits polluants et les
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: Placer les équipements techniques au-dessus de la cote de référence
+        ou les protéger par tout dispositif assurant l’étanchéité. 3.2.9 Les cuves
+        et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 22
+      phrase: Autoriser l’extension une seule fois. 3.3.5 Les travaux de démolition
+        de construction Ne pas augmenter la vulnérabilité d’autres sites ou bâtiments
+        (une étude d’ensemble devra être fournie pour le démontrer). 3.3.6 L’extension
+        des bâtiments ayant vocation Limiter l’augmentation de la capacité à héberger
+        ou à accueillir, à titre d’accueil ou d’hébergement à 10%. temporaire ou permanent,
+        un nombre Situer le premier
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: torrentielle sont obligatoires dans un délai de réalisation de 5 ans
+        La mise hors d’eau de tout stockage de produits dangereux. La liste de ces
+        produits est fixée par la nomenclature des installations classées et la réglementation
+        sanitaire départementale.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Les piscines existantes devront être dotées dans un délai de deux ans
+        d’un système de balisage visible au-dessus de la cote de référence.
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous la cote de référence (obturation des ouvertures,
+        relèvement des seuils, ...).
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: Il est recommandé de situer au-dessus de la cote de référence ou dans
+        une enceinte étanche, fermée, lestée ou arrimée résistant aux effets de la
+        crue jusqu'à la hauteur de la cote de référence, tous les matériels coûteux
+        et le stockage des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières…).
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: Il est recommandé de lester ou fixer les citernes de toute nature ou
+        cuves à mazout, à gaz..., de manière à résister à la pression hydrostatique
+        et de situer leurs orifices non étanches et branchements sensibles au-dessus
+        de la cote de référence.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20140004/document/d97f43f2-5343-447c-bf7f-8744525aa8f6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Constructions existantes (p. 9)
+  - 3.3.10 L’extension des constructions existantes Situer le premier plancher et
+    les (p. 10)
+  - 3.3 Constructions existantes (p. 15)
+  - 3.3.3 L’extension limitée des habitations existantes Limiter l’emprise au sol
+    à 20m². (p. 15)
+  - 3.3.0.9 L’extension des constructions existantes pour Situer le premier plancher
+    et les (p. 16)
+  - 3.3.11 La surélévation des constructions existantes Ne pas augmenter la population
+    exposée (p. 17)
+  - 3.3 Constructions existantes (p. 22)
+  - 3.3.3 L’extension des habitations existantes Situer le premier plancher habitable
+    (p. 22)
+  - 3.3.9 L’extension des constructions existantes Situer le premier plancher et les
+    (p. 23)
+  - 6 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 37)
+  - 6.2 Pour les établissements sensibles existants en zone inondable et crue (p.
+    37)
+  - 6.3 Pour les biens et pour les activités existantes en zone inondable et crue
+    (p. 38)
+  - 6.4 Recommandations pour les biens et pour les activités existantes en zones (p.
+    38)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''ouvrants_occultation'']'
+  tri:
+    nature: texte
+    part_lisible: 0.944
+validation: null
+date_lecture: '2026-12-28T17:50:32+00:00'

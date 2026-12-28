@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 38DDT20130013
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Nom du document 14/10/2024 Règlement du PPR 38DDT20130013 - REGLEMENT_PPR
+    - 03_PPRI_Romanche_Aval_Modif_Rglt_SigneVF.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20130013/document/adc24812-1d58-49fa-83be-74a0e615c62b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 37)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 47)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.957
+validation: null
+date_lecture: '2026-12-28T17:42:34+00:00'

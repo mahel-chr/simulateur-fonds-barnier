@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 12DDT20150091
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 12DDT20150091 - REGLEMENT_PPR - PPRmvt_millavois
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/12DDT20150091/document/c3faa69a-5ede-48f8-b7c3-0d185aff502c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.905
+validation: null
+date_lecture: '2026-12-28T17:48:17+00:00'

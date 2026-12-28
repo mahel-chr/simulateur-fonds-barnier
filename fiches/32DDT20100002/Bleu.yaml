@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 32DDT20100002
+  code_zone: Bleu
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' Date Type de document Nom du document 14/10/2024 Règlement du PPR 32DDT20100002
+    - REGLEMENT_PPR - règlement_PPRI_Gimont (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/32DDT20100002/document/7ec7946f-c13e-479b-831c-3e628e30bbc4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:14:00+00:00'

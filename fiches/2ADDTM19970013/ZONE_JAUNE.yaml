@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 2ADDTM19970013
+  code_zone: ZONE JAUNE
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 15/10/2024 Plan de zonages réglementaires Zonage règlementaire (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2ADDTM19970013/document/eb6639cf-1ba9-4503-af92-8d82637892a0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:20:36+00:00'

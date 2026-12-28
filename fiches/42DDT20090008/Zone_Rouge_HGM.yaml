@@ -1,0 +1,59 @@
+fiche:
+  id_gaspar: 42DDT20090008
+  code_zone: Zone Rouge HGM
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR règlement
+        du PPR (s.d.)
+      page: 28
+      phrase: 'Lorsqu’ a lieu un réaménagement des niveaux inondables, soumis à déclaration
+        de travaux ou à permis de construire, il est obligatoire de prendre toutes
+        dispositions préventives adéquates telles que : · traiter les parties métalliques
+        des ossatures de construction, · ne pas utiliser de liants à base de plâtre,
+        · ne pas utiliser de revêtements de sol et de mur sensibles à l’eau, · utiliser
+        des matériaux hydrofuges'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR règlement
+        du PPR (s.d.)
+      page: 28
+      phrase: 'Lorsqu’ a lieu un réaménagement des niveaux inondables, soumis à déclaration
+        de travaux ou à permis de construire, il est obligatoire de prendre toutes
+        dispositions préventives adéquates telles que : · traiter les parties métalliques
+        des ossatures de construction, · ne pas utiliser de liants à base de plâtre,
+        · ne pas utiliser de revêtements de sol et de mur sensibles à l’eau, · utiliser
+        des matériaux hydrofuges'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR règlement
+    du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/42DDT20090008/document/8c375af1-7229-46fa-ae28-c43e6b07b65b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 5 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - ARTICLE 1 MESURES APPLICABLES A L’EXISTANT (p. 27)
+  - 1.1 MESURES À METTRE EN ŒUVRE DANS UN DÉLAI DE 5 ANS À PARTIR DE LA DATE DE PUBLICATION
+    DU PPR (p. 27)
+  - 1.2 MESURES APPLIQUÉES DÈS LORS QUE DES TRAVAUX DE RÉAMÉNAGEMENT DES LOCAUX SONT
+    ENGAGÉS (p. 28)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.971
+validation: null
+date_lecture: '2026-12-28T17:42:34+00:00'

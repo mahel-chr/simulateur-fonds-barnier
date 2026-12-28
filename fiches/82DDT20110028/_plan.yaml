@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 82DDT20110028
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/82DDT20110028/document/2c4974a3-3d0b-487f-b28b-4d8eca6b1f61
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.97
+validation: null
+date_lecture: '2026-12-28T17:55:12+00:00'

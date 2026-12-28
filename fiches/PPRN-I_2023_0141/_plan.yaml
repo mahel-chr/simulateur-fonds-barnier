@@ -1,8 +1,78 @@
 fiche:
   id_gaspar: PPRN-I_2023_0141
   code_zone: '*'
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 47
+      phrase: 'Rappel : Pour le cas des constructions existantes antérieurement à
+        la date d’approbation du PPRI, les mesures du présent article doivent être
+        mises en œuvre dans le délai de 5 ans à compter de cette même date : ✔ Les
+        ouvertures telles que bouches d’aération, d’évacuations et drains, situés
+        sous la cote de référence, devront être équipés de dispositifs bloquant les
+        détritus et objets (en pratique des grilles fines)'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 47
+      phrase: 'Rappel : Pour le cas des constructions existantes antérieurement à
+        la date d’approbation du PPRI, les mesures du présent article doivent être
+        mises en œuvre dans le délai de 5 ans à compter de cette même date : ✔ Les
+        ouvertures telles que bouches d’aération, d’évacuations et drains, situés
+        sous la cote de référence, devront être équipés de dispositifs bloquant les
+        détritus et objets (en pratique des grilles fines)'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 47
+      phrase: 'Rappel : Pour le cas des constructions existantes antérieurement à
+        la date d’approbation du PPRI, les mesures du présent article doivent être
+        mises en œuvre dans le délai de 5 ans à compter de cette même date : ✔ Les
+        ouvertures telles que bouches d’aération, d’évacuations et drains, situés
+        sous la cote de référence, devront être équipés de dispositifs bloquant les
+        détritus et objets (en pratique des grilles fines)'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 47
+      phrase: 'Rappel : Pour le cas des constructions existantes antérieurement à
+        la date d’approbation du PPRI, les mesures du présent article doivent être
+        mises en œuvre dans le délai de 5 ans à compter de cette même date : ✔ Les
+        ouvertures telles que bouches d’aération, d’évacuations et drains, situés
+        sous la cote de référence, devront être équipés de dispositifs bloquant les
+        détritus et objets (en pratique des grilles fines)'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 47
+      phrase: 'Rappel : Pour le cas des constructions existantes antérieurement à
+        la date d’approbation du PPRI, les mesures du présent article doivent être
+        mises en œuvre dans le délai de 5 ans à compter de cette même date : ✔ Les
+        ouvertures telles que bouches d’aération, d’évacuations et drains, situés
+        sous la cote de référence, devront être équipés de dispositifs bloquant les
+        détritus et objets (en pratique des grilles fines)'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -12,11 +82,20 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - 2.3 Vis-à-vis des constructions existantes à la date d’approbation du PPRi (p.
+    10)
+  - Chapitre 1-2 BIENS ET ACTIVITÉS EXISTANTS EN ZONE ROUGE (p. 0)
+  - Chapitre 1-2 BIENS ET ACTIVITÉS EXISTANTS EN ZONE BLEUE (p. 0)
+  - Chapitre 2-1 BIENS ET ACTIVITÉS EXISTANTS EN ZONE ORANGE (p. 0)
+  - Chapitre 1-2 BIENS ET ACTIVITÉS EXISTANTS EN ZONE VIOLETTE (p. 0)
+  - Chapitre 1-2 BIENS ET ACTIVITÉS EXISTANTS EN HACHURÉE ROUGE (p. 0)
+  - Titre VIII Mesures de prévention, de protection et de sauvegarde (p. 41)
+  - Article 3-1 Mesures obligatoires (p. 47)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 0.922
 validation: null
-date_lecture: '2026-12-28T16:44:08+00:00'
+date_lecture: '2026-12-28T17:40:08+00:00'

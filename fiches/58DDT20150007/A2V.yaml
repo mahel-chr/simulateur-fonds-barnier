@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 58DDT20150007
+  code_zone: A2V
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 58DDT20150007
+    - REGLEMENT_PPR - Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/58DDT20150007/document/7124d4c9-fde8-4292-8d4d-1346baa16a6b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 81)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.988
+validation: null
+date_lecture: '2026-12-28T17:44:43+00:00'

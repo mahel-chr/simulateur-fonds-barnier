@@ -12,11 +12,20 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Titre 3 Mesures de prévention, de protection et de sauvegarde, et mesures relatives
+    à (p. 2)
+  - Titre 3 Mesures de prévention, de protection et de sauvegarde, et (p. 20)
+  - Chapitre I Mesures Obligatoires (p. 20)
+  - Article 1 Obligations imposées à tous les propriétaires et ayants-droits (p. 20)
+  - Article 2 Obligations imposées aux gestionnaires d’établissements recevant du
+    (p. 20)
+  - Article 1 Réalisation des travaux obligatoires au-delà du seuil de 10% de la (p.
+    21)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 0.958
 validation: null
-date_lecture: '2026-12-28T16:44:13+00:00'
+date_lecture: '2026-12-28T17:40:13+00:00'

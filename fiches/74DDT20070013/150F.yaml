@@ -1,0 +1,69 @@
+fiche:
+  id_gaspar: 74DDT20070013
+  code_zone: 150F
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: 'Règlement X , Zt et Zi Type de zone : Torrentiel, inondation risque
+        fort 1. Constructions, occupations et utilisations du sol Mesures recommandées
+        Installer des batardeaux (barrières anti-inondation) sur les ouvertures exposées,
+        afin de limiter ou de retarder au maximum la pénétration de l’eau dans le
+        bâtiment. En cas d’alerte, occulter les bouches d’aération et de ventilation,
+        les trappes d’accès au vide sanitaire.'
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 47
+      phrase: 'Les terrassements en déblai et en remblai générateurs d’instabilités
+        de terrain seront soutenus par des ouvrages calculés pour reprendre la poussée
+        des terres. 2. Camping / Caravanage Pour chaque terrain aménagé, exposé à
+        un risque naturel prévisible : respect des prescriptions d’alerte, d’information
+        et d’évacuation prescrites par le maire ou, le cas échéant, par le préfet.
+        (article L 443-2 du Code de l’Urbanisme.)'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 48
+      phrase: 'A l’occasion d’une réfection ou d’un entretien lourd, installation
+        au dessus de la cote de référence de tous les appareillages fixes sensibles
+        à l’eau, et de tous les dispositifs de commande des réseaux électriques et
+        techniques. 2. Camping / Caravanage Pour chaque terrain aménagé, exposé à
+        un risque naturel prévisible : respect des prescriptions d’alerte, d’information
+        et d’évacuation prescrites par le maire ou, le'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20070013/document/98218670-a0b1-4283-aea4-04110412a777
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 13)
+  - 2.6.2 Les constructions existantes (p. 15)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 43)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 51)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.982
+validation: null
+date_lecture: '2026-12-28T17:54:55+00:00'

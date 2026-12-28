@@ -1,0 +1,54 @@
+fiche:
+  id_gaspar: 04DDT20090010
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20090010/document/e7af9d7f-995e-4a0d-8227-4c887a9db3cb
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.7 LES MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 12)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 16)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 18)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires.
+    (p. 20)
+  - 3.1 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 22)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 23)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 26)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 31)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 33)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 34)
+  - 3.2 les travaux obligatoires pour la mise en conformité aux normes réglementaires
+    (p. 36)
+  - 1.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes. (p. 0)
+  - 1.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  - 2.2 les travaux sans extension des constructions existantes (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.972
+validation: null
+date_lecture: '2026-12-28T17:45:25+00:00'

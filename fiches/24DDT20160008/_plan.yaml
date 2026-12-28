@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 24DDT20160008
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    24DDT20160008 - REGLEMENT_PPR - vezere_montignac (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/24DDT20160008/document/68f39e36-8866-48ad-8cf4-be82a01aa386
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1- L’entretien, la réhabilitation, le changement de destination des bâtiments
+    existants (p. 14)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITÉS EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 24)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:49:58+00:00'

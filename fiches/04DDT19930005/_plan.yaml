@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 04DDT19930005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Plan de zonages réglementaires Zonage_reglementaire_Jausiers_PPRN_2001
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT19930005/document/6915a5ba-ee7a-404d-bc9a-fbc7a26725bd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:22+00:00'

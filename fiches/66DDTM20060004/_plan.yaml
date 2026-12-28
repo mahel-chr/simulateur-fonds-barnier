@@ -1,0 +1,78 @@
+fiche:
+  id_gaspar: 66DDTM20060004
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20060004
+        - REGLEMENT_PPR - Ortaffa (s.d.)
+      page: 10
+      phrase: Les garages, les annexes non habitables , les lieux de chargement, de
+        déchargement et de stockage agricole, ainsi que les locaux indispensables
+        pour assurer l’accès aux bâtiments à usage d’activité, doivent être situés
+        au minimum à 0,20m au-dessus du terrain naturel. 2. Réseaux Les branchements
+        électriques devront se situer au dessus de la côte de référence. Dans les
+        parties situées en dessous de la côte de
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20060004
+        - REGLEMENT_PPR - Ortaffa (s.d.)
+      page: 10
+      phrase: Les garages, les annexes non habitables , les lieux de chargement, de
+        déchargement et de stockage agricole, ainsi que les locaux indispensables
+        pour assurer l’accès aux bâtiments à usage d’activité, doivent être situés
+        au minimum à 0,20m au-dessus du terrain naturel. 2. Réseaux Les branchements
+        électriques devront se situer au dessus de la côte de référence. Dans les
+        parties situées en dessous de la côte de
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20060004
+        - REGLEMENT_PPR - Ortaffa (s.d.)
+      page: 20
+      phrase: Dans les cas où le premier plancher est potentiellement submersible
+        pour la crue de référence, toute nouvelle création, aménagement ou changement
+        de destination d’un plancher est subordonné à la création d’un espace refuge
+        couvert, situé au-dessus de la cote de référence, accessible de l’intérieur
+        en toutes circonstances, donnant accès à l’extérieur (fenêtre en façade ou
+        sur le toit, balcon, etc.) s’il n’existe pas
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20060004
+    - REGLEMENT_PPR - Ortaffa (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20060004/document/f6eaff07-08e0-4b5d-bb47-b494cf0b185c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 9)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 13)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 17)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 19)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 22)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.889
+validation: null
+date_lecture: '2026-12-28T17:54:31+00:00'

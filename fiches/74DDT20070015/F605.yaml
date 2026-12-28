@@ -1,0 +1,96 @@
+fiche:
+  id_gaspar: 74DDT20070015
+  code_zone: F605
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 72
+      phrase: 'BIENS ET ACTIVITÉS 1.1. Règlements Xt, Xr, J'' EXISTANTS Type de zone
+        : Torrentiel, ravinement/ruissellement Prescriptions fortes 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires dans la limite de
+        10 % de la valeur vénale ou estimée des biens Dans un délai de 5 ans à compter
+        de la date d’approbation du présent PPR, installer des batardeaux (barrières
+        anti-inondation) sur les ouvertures'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 78
+      phrase: 'Contrôle des objets dangereux ou polluants : dans un délai de 5 ans
+        à compter de la date d’approbation du présent PPR, le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30 kPa.'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 79
+      phrase: 'Dans un délai de 5 ans à compter de la date d’approbation du présent
+        PPR, compensation des terrassements en déblai et en remblai générateurs d’instabilités
+        de terrain par des ouvrages de soutènement calculés pour reprendre la poussée
+        des terres. 2. Camping / Caravanage Mesures obligatoires Pour chaque terrain
+        aménagé, exposé à un risque naturel prévisible : respect des prescriptions
+        d’alerte, d’information et'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 82
+      phrase: 'BIENS ET ACTIVITÉS 1.9. Règlements I, J, et M EXISTANTS Type de zone
+        : Torrentiel, inondation Prescriptions faibles et moyennes 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires dans la limite de
+        10 % de la valeur vénale ou estimée des biens Contrôle des objets flottants,
+        dangereux ou polluants : dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPR, les citernes à l’air'
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 83
+      phrase: Mesures recommandées En présence d'un sous-sol situé en dessous du niveau
+        de la chaussée, prévoir l'installation d'un clapet anti-retour dans le réseau
+        d'assainissement. 2. Établissement recevant du public Mesures obligatoires
+        Dans un délai de 2 ans à compter de la date d’approbation du présent PPR,
+        ils devront être munis d’un accès de sécurité extérieur établi au-dessus de
+        la cote TN+0,3 m, limitant l’encombrement
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20070015/document/483b0a5f-c2c5-45bc-845c-9f5806d1caf2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 9)
+  - 2.5.1.2 Les constructions existantes (p. 10)
+  - III Mesures sur les biens et activités existants (p. 71)
+  - IV Mesures de prévention, de protection et de sauvegarde (p. 85)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''clapets_anti_retour'']'
+  tri:
+    nature: texte
+    part_lisible: 0.966
+validation: null
+date_lecture: '2026-12-28T17:54:56+00:00'

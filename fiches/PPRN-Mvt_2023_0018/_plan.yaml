@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: PPRN-Mvt_2023_0018
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Mvt_2023_0018/document/92b53685-97d9-498e-aaf6-363167c79627
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.2.2 Biens et activités existants (p. 14)
+  - Article 3.1 Biens et activités existantsG (p. 0)
+  - Article 4.1 Biens et activités existantsJ (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.978
+validation: null
+date_lecture: '2026-12-28T18:02:33+00:00'

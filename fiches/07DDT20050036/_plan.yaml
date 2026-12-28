@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 07DDT20050036
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/07DDT20050036/document/c5adee02-fbe1-4bb9-8472-261e47998661
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2 la surélévation mesurée des constructions existantes dans un souci de mise
+    en (p. 7)
+  - 2.2 la surélévation des constructions existantes. (p. 10)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:47:27+00:00'

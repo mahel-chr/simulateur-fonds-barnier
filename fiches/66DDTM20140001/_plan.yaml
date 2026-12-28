@@ -1,0 +1,96 @@
+fiche:
+  id_gaspar: 66DDTM20140001
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20140001
+        - REGLEMENT_PPR - Baho (s.d.)
+      page: 14
+      phrase: DDTM des Pyrénées-Orientales - PPR de Baho - Règlement 14/49 ➢ La reconstruction,
+        la réhabilitation ou le réaménagement de bâtiments doit conduire à une réduction
+        de leur vulnérabilité (Cf. définition ci-après) et à favoriser l’écoulement
+        des eaux (orientation). La reconstruction n’est pas autorisée si le sinistre
+        est la conséquence d’une inondation. 2.2. Constructions à usage d'habitation
+        ou d'hébergement ➢ Les
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20140001
+        - REGLEMENT_PPR - Baho (s.d.)
+      page: 17
+      phrase: Les habitants doivent pouvoir en effet soit vivre le temps de l’inondation
+        sans se déplacer, soit réintégrer un logement intact après l'événement. ➢
+        Les planchers à usage d'activité nouvellement créés dans des constructions
+        existantes, peuvent être situés au niveau de l'existant s'il existe un espace
+        refuge. Sa surface doit représenter 0,50m2 par personne susceptible d'être
+        accueillie, avec un minimum de 15m2. ➢
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20140001
+        - REGLEMENT_PPR - Baho (s.d.)
+      page: 17
+      phrase: Les habitants doivent pouvoir en effet soit vivre le temps de l’inondation
+        sans se déplacer, soit réintégrer un logement intact après l'événement. ➢
+        Les planchers à usage d'activité nouvellement créés dans des constructions
+        existantes, peuvent être situés au niveau de l'existant s'il existe un espace
+        refuge. Sa surface doit représenter 0,50m2 par personne susceptible d'être
+        accueillie, avec un minimum de 15m2. ➢
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20140001
+        - REGLEMENT_PPR - Baho (s.d.)
+      page: 17
+      phrase: Les habitants doivent pouvoir en effet soit vivre le temps de l’inondation
+        sans se déplacer, soit réintégrer un logement intact après l'événement. ➢
+        Les planchers à usage d'activité nouvellement créés dans des constructions
+        existantes, peuvent être situés au niveau de l'existant s'il existe un espace
+        refuge. Sa surface doit représenter 0,50m2 par personne susceptible d'être
+        accueillie, avec un minimum de 15m2. ➢
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20140001
+    - REGLEMENT_PPR - Baho (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20140001/document/25949ab1-64ca-416e-91fd-2f671a1bd553
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 14)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 19)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 24)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 27)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 31)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    changement (p. 34)
+  controles:
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 14'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.918
+validation: null
+date_lecture: '2026-12-28T17:54:31+00:00'

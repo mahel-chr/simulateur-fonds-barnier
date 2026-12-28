@@ -1,0 +1,59 @@
+fiche:
+  id_gaspar: PPRN-Multi_2024_0002
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR PPRN-Multi_2024_0002
+        - REGLEMENT_PPR - 38094_PPRN_REGLEMENT_20030605.pdf (s.d.)
+      page: 23
+      phrase: Les travaux ou dispositifs de protection suivants sont recommandés x
+        x - Création d’un niveau refuge au-dessus de la cote ou hauteur de référence
+        ou d’une ouverture sur le toit, x x - Installation au-dessus de la cote de
+        la crue de référence de tous les appareillages fixes sensibles à l'eau, et
+        de tous les dispositifs de commande des réseaux électriques et techniques,
+        x x Dans le cas où ils s’avéreraient nécessaires
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR PPRN-Multi_2024_0002
+        - REGLEMENT_PPR - 38094_PPRN_REGLEMENT_20030605.pdf (s.d.)
+      page: 23
+      phrase: Les travaux ou dispositifs de protection suivants sont recommandés x
+        x - Création d’un niveau refuge au-dessus de la cote ou hauteur de référence
+        ou d’une ouverture sur le toit, x x - Installation au-dessus de la cote de
+        la crue de référence de tous les appareillages fixes sensibles à l'eau, et
+        de tous les dispositifs de commande des réseaux électriques et techniques,
+        x x Dans le cas où ils s’avéreraient nécessaires
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ent Nom du document 14/10/2024 Règlement du PPR PPRN-Multi_2024_0002 -
+    REGLEMENT_PPR - 38094_PPRN_REGLEMENT_20030605.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Multi_2024_0002/document/6e872dad-bd77-440c-94d0-1c85068b3579
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 22)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''ouvrants_occultation'',
+    ''zone_refuge'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T18:02:26+00:00'

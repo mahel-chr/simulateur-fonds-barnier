@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 13DDTM20050015
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20050015/document/4b1f7301-20fa-4bbf-b31f-74a7526e9a17
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE P 13 (p. 3)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.938
+validation: null
+date_lecture: '2026-12-28T17:48:26+00:00'

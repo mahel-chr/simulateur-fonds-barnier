@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 972DEAL20150030
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Reglement
+    Schoelcher (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/972DEAL20150030/document/4fcb0ca6-3491-40be-ba6e-6b1aefc06894
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.871
+validation: null
+date_lecture: '2026-12-28T17:58:43+00:00'

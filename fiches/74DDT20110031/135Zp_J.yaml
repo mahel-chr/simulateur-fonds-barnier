@@ -1,22 +1,37 @@
 fiche:
   id_gaspar: 74DDT20110031
   code_zone: 135Zp J
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 74191Zp+J.pdf
+      page: 9
+      phrase: L’organisation intérieure des pièces doit privilégier le positionnement
+        des zones de vie en partie abritée de la construction par rapport à la provenance
+        du phénomène. 2. Établissement recevant du public du premier groupe (catégories
+        1 à 4) Dans un délai de 2 ans à compter de la date d’approbation du présent
+        PPR, pour les bâtiments, leurs abords et annexes, préexistants et recevant
+        du public, une étude de danger
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: 74191Zp+J.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110031_REG/74191Zp+J.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article 5 Réglementations des biens et activités existants (p. 8)
   controles: []
-  ecarts: []
-
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
   tri:
     nature: mixte
     part_lisible: 0.667
 validation: null
-date_lecture: '2026-12-28T15:51:00+00:00'
+date_lecture: '2026-12-28T17:39:21+00:00'

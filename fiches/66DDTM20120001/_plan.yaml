@@ -1,0 +1,42 @@
+fiche:
+  id_gaspar: 66DDTM20120001
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 66DDTM20120001 - REGLEMENT_PPR - Le_Boulou
+        (s.d.)
+      page: 28
+      phrase: Ces travaux qui sont à la charge des propriétaires des constructions,
+        chantiers, travaux et installations de toute nature, doivent être réalisés
+        à compter de l’approbation de la présente révision. 4.4.2 Dans un délai de
+        un an à compter de la date de publication de l’arrêté approuvant le présent
+        PPRIF En zone rouge ainsi qu’en zone bleue B1, en raison de l’urgence face
+        au risque d’explosion en cas de feux de forêt,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 66DDTM20120001 - REGLEMENT_PPR - Le_Boulou
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20120001/document/991cac84-7e76-465e-a90f-84e8f534846b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.3 Mesures obligatoires à la charge de la commune 22 (p. 3)
+  - 4.4 Mesures obligatoires à la charge des propriétaires 24 (p. 4)
+  - 4.3 Mesures obligatoires à la charge de la commune (p. 26)
+  - 4.4 Mesures obligatoires à la charge des propriétaires (p. 28)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.949
+validation: null
+date_lecture: '2026-12-28T17:54:30+00:00'

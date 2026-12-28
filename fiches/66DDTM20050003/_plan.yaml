@@ -1,0 +1,46 @@
+fiche:
+  id_gaspar: 66DDTM20050003
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 66DDTM20050003 - REGLEMENT_PPR - Sorède
+        (s.d.)
+      page: 16
+      phrase: En effet sur les surfaces totales prévues pour les pare feux sont à
+        déduire les zones à débroussailler par les propriétaires des constructions,
+        soit réglementairement 50m en zone B1, et 100m en zone Rouge (voir plan des
+        Travaux). -installer trois citernes de 30m3 minimum chacune, deux le long
+        de la piste reliant le lotissement à Notre Dame du Château, une sur la piste
+        à l’ouest du lotissement selon le plan des
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 66DDTM20050003 - REGLEMENT_PPR - Sorède (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20050003/document/67e120e2-b770-4183-b925-03baaa23e4d2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Mesures obligatoires dans des délais fixés à la charge (p. 2)
+  - 3.4 Mesures obligatoires dans des délais fixés à la charge des (p. 2)
+  - 3.4.1 Mesures obligatoires immédiatement, dès publication (p. 2)
+  - 3.4.2 Mesures obligatoires dans un délai de un an à compter (p. 3)
+  - 3.4.3 Mesures obligatoires dans un délai de 5 ans à compter (p. 3)
+  - '3.3 Mesures obligatoires dans des délais fixés à la charge de la commune: (p.
+    15)'
+  - 3.4 Mesures obligatoires dans des délais fixés à la charge des propriétaires (p.
+    16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.917
+validation: null
+date_lecture: '2026-12-28T17:54:29+00:00'

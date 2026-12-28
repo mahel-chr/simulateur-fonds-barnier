@@ -1,22 +1,51 @@
 fiche:
   id_gaspar: 2BDDTM19970002
   code_zone: jaune
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-CORTE.pdf
+      page: 8
+      phrase: d'hébergement (hôtels, foyers, hôpitaux...) à condition qu'il n'y ait
+        pas augmentation de la capacité d'hébergement et pas Les articles suivants
+        tendent à améliorer la sécurité des de changement de destination. Les planchers
+        habitables personnes, des constructions existantes et interdire les crées
+        ou aménagés seront situés à 0.20 m au dessus de la cote de référence.constructions
+        nouvelles sauf exception pour les
+  - mesure: zone_refuge
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-CORTE.pdf
+      page: 8
+      phrase: Il n'existe pas de mesure de protection économiquement opportune pour
+        y autoriser la création et l'implantation de 5. Les constructions nouvelles
+        liées et nécessaires ànouveaux biens ou de nouvelles activités. l'exploitation
+        agricole, autres qu'à l'usage d'habitation, s'il n'y a pas sur le territoire
+        de l'exploitation de terrain moins exposéLes stations d'épuration sont interdites
+        quel qu'en soit le type. au risque
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: REG-PPRI-CORTE.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/REG-PPRI-CORTE.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - 3 L'aménagement des constructions existantes à usage (p. 8)
+  - 3 L'aménagement des constructions existantes à usage (p. 10)
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.909
 validation: null
-date_lecture: '2026-12-28T15:50:33+00:00'
+date_lecture: '2026-12-28T17:38:53+00:00'

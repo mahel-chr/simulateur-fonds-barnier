@@ -13,6 +13,9 @@ source:
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - 1.1.1 Mesures obligatoires (p. 33)
+  - 1.2.1 Mesures obligatoires en zones R1 et R2 (p. 33)
+  - 1.2.2 Mesures obligatoires en zones R1, R2, R3, R4, R5f, R5m et B1 (p. 34)
   - CHAPITRE 1 MESURES OBLIGATOIRES SUR LES BIENS ET ACTIVITÉS EXISTANTS, TOUTES LES
     ZONES. (p. 36)
   - CHAPITRE 2 MESURES OBLIGATOIRES SUR LES BIENS ET ACTIVITÉS EXISTANTS, DANS LES
@@ -25,4 +28,4 @@ rapport_lecture:
     nature: texte
     part_lisible: 0.95
 validation: null
-date_lecture: '2026-12-28T16:43:41+00:00'
+date_lecture: '2026-12-28T17:39:40+00:00'

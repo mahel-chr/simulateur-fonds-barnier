@@ -1,0 +1,103 @@
+fiche:
+  id_gaspar: 69DDT20190002
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 56
+      phrase: un diagnostic de vulnérabilité aux inondations devra être réalisé. Cette
+        étude devra prendre en compte le bâti et les équipements de l’habitation.
+        En se basant sur l’étude, il conviendra ensuite d’identifier des mesures pour
+        diminuer la vulnérabilité et de les mettre en place,
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 56
+      phrase: limiter selon la construction la pénétration de l'eau (par des systèmes
+        de protection fixes ou mobiles tels que batardeaux (*), sacs gonflables anti
+        inondation, etc),
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 56
+      phrase: afin d'éviter le refoulement des eaux d’égouts, les canalisations d'évacuation
+        des eaux usées devront être équipées de clapets anti-retour automatiques,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 56
+      phrase: les citernes, les cuves et les fosses devront être suffisamment enterrées
+        ou lestées ou surélevées pour résister à la crue de référence(*). L'orifice
+        de remplissage devra être situé au- dessus de la cote réglementaire de référence(*).
+        Les évents devront être situés à au moins 1 m au-dessus de la cote réglementaire
+        de référence(*).
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 57
+      phrase: 'tous les sites de stockage de produits polluants ou flottants, de matières
+        solides à l''air libre (gravats, flottants, végétaux…), présents avant la
+        date d''approbation du PPRNi du Morgon et du Nizerand, devront prendre les
+        dispositions nécessaires pour éviter le déversement de ces produits lors d’une
+        crue :'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 57
+      phrase: utiliser des matériaux hydrofuges pour l’isolation,
+  - mesure: diagnostic_vulnerabilite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 58
+      phrase: tous les biens, la contribution du fonds pour les études de diagnostic
+        de vulnérabilité est plafonnée à 50 % du montant des études.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/69DDT20190002/document/37e2c698-1a65-4095-ac50-f55af4f04e53
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 52)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 55)
+  - 2.1 Mesures obligatoires dans un délai de réalisation de 5 ans à compter (p. 56)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:00+00:00'

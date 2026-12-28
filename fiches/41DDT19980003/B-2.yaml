@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 41DDT19980003
+  code_zone: B-2
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 41DDT19980003
+    - REGLEMENT_PPR - Loir (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/41DDT19980003/document/50215aef-94cd-43e5-8700-f8955a4cbe82
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE 5 —- PRESCRIPTIONS RELATIVES AUX TRAVAUX SUR LES BIENS ET ACTIVITES EXISTANTS
+    (p. 12)
+  - ARTICLE 6 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITÉS EXISTANTS
+    (p. 34)
+  - ARTICLE 6 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITÉS EXISTANTS
+    (p. 37)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:16:55+00:00'

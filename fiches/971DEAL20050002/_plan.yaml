@@ -1,0 +1,59 @@
+fiche:
+  id_gaspar: 971DEAL20050002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 22/01/2025 Note de présentation du PPR 971DEAL20050002 - NOTE_PRESENTAT_PPR
+        - règlement de BasseTerre (s.d.)
+      page: 49
+      phrase: Assurer la protection des dépôts existants d’objets ou de produits dangereux
+        ou polluants. * * * * *
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR 971DEAL20050002 - NOTE_PRESENTAT_PPR
+    - règlement de BasseTerre (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/971DEAL20050002/document/f389e2a1-6718-4ac2-98bd-671fd43081f5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE II Mesures sur les biens et activités existants…………………………. 19 (p. 0)
+  - CHAPITRE II Mesures sur les biens et activités existants :………………………… 27 (p. 0)
+  - 'Article 3-1 Mesures obligatoires : ……………………………………………. 29 (p. 0)'
+  - 'CHAPITRE II Mesures sur les biens et activités existants: ………………………….. 36 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : …………………………………………….. 37 (p. 0)'
+  - 'CHAPITRE II Mesures sur les biens et activités existants: …………………………. 43 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : …………………………………………….. 44 (p. 0)'
+  - 'CHAPITRE II Mesures relatives aux biens et activités existants: …………………. 48 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : ……………………………………………... 48 (p. 3)'
+  - 3 Les mesures de prévention, de protection et de sauvegarde. (p. 13)
+  - 8.4 Mesures relatives aux biens et activités existants (p. 14)
+  - 8.5 Mesures de prévention, de protection et de sauvegarde (p. 14)
+  - CHAPITRE II MESURES RELATIVES AUX BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - CHAPITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 27)
+  - Article 3.1 Mesures obligatoires (p. 29)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 36)
+  - Article 3.1 Mesures obligatoires. (p. 37)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 43)
+  - Article 3.1 Mesures obligatoires. (p. 44)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 48)
+  - Article 3.1 Mesures obligatoires. (p. 48)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.98
+validation: null
+date_lecture: '2026-12-28T17:57:43+00:00'

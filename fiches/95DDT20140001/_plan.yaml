@@ -1,0 +1,41 @@
+fiche:
+  id_gaspar: 95DDT20140001
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Si aucune solution de surveillance n’est envisageable, les vides sous-minant
+        l’emprise de la construction, de l’annexe ou de la piscine enterrée existante
+        majorée d’une distance de 15 mètres (zone de protection) devront être comblés.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/95DDT20140001/document/27fad6b0-9ef7-4f95-b871-740d3711770a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2 Mesures rendues obligatoires sur les biens existants (p. 9)
+  - 2.3 Mesures de prévention, de protection et de sauvegarde (p. 10)
+  - Titre IV Dispositions applicables aux biens existants (p. 0)
+  - '1.1 Mesures générales applicables aux biens existants suivants : (p. 27)'
+  - '2.1 Mesures générales applicables aux biens existants suivants : (p. 29)'
+  - '3.1 Mesures générales applicables aux biens existants suivants : (p. 30)'
+  - '4.1 Mesures générales applicables aux biens existants suivants : (p. 31)'
+  - Titre V Mesures de prévention, de protection et de sauvegarde (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:57:41+00:00'

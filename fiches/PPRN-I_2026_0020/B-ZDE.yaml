@@ -1,0 +1,65 @@
+fiche:
+  id_gaspar: PPRN-I_2026_0020
+  code_zone: B-ZDE
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2026_0020
+        - REGLEMENT_PPR - Réglement PPRi Loire amont (s.d.)
+      page: 53
+      phrase: pour les activités qui comprenaient avant le sinistre des pièces destinées
+        à loger même de façon temporaire des personnes, celles-ci devront toutes avoir
+        accès à un niveau refuge* situé au-dessus des PHE* et ne pas augmenter le
+        nombre de logements, Loire, Saint-Claude-de-Diray, Saint- Denis-sur-Loire,
+        Saint-Dyé-sur-Loire, Saint-Laurent-Nouan et Suèvres. 53/148 Sous-chapitre
+        II.5.2 - Zone non urbanisée – aléa très
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2026_0020
+        - REGLEMENT_PPR - Réglement PPRi Loire amont (s.d.)
+      page: 138
+      phrase: 'ancrer les citernes enterrées : l’ancrage devra être calculé de façon
+        à résister à la pression hydrostatique correspondant aux plus hautes eaux*.'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: pe de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2026_0020
+    - REGLEMENT_PPR - Réglement PPRi Loire amont (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2026_0020/document/d5992a5d-fc71-4e6d-9579-6e0b40e744a7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article II.5.1.3 Prescriptions applicables aux évolutions de constructions existantes*
+    (p. 49)
+  - Article II.5.2.3 Prescriptions applicables aux évolutions de constructions existantes*
+    (p. 56)
+  - Article II.5.3.3 Prescriptions applicables aux évolutions de constructions existantes*
+    (p. 63)
+  - Article II.6.1.3 Prescriptions applicables aux évolutions de constructions existantes*
+    (p. 76)
+  - Article II.6.3.3 Prescriptions applicables aux constructions existantes* (p. 89)
+  - Article II.6.4.3 Prescriptions applicables aux constructions existantes* (p. 98)
+  - Article II.7.1.3 Prescriptions applicables aux constructions existantes* (p. 104)
+  - Article II.7.2.3 Prescriptions applicables aux constructions existantes* (p. 111)
+  - Article II.7.3.3 Prescriptions applicables aux constructions existantes* (p. 119)
+  - Article II.7.4.3 Prescriptions applicables aux constructions existantes* (p. 128)
+  - Chapitre III.2 Mesures sur les biens et activités existants (p. 138)
+  controles:
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 53'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:02+00:00'

@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 84DREAL20150024
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/84DREAL20150024/document/bfd77018-58d8-44db-9a7a-8ddcf1731c44
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE  8 RÈGLES APPLICABLES AUX CONSTRUCTIONS EXISTANTES (p. 0)
+  - TITRE 9 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.984
+validation: null
+date_lecture: '2026-12-28T17:57:39+00:00'

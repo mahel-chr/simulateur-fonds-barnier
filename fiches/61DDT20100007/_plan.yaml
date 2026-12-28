@@ -1,8 +1,36 @@
 fiche:
   id_gaspar: 61DDT20100007
   code_zone: '*'
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: dans un délai de 5 ans à compter de la date d'approbation du PPRI, les
+        citernes, enterrées ou non, et les citernes sous pression, ainsi que tous
+        les récipients contenant des hydrocarbures, du gaz, des engrais liquides,
+        des pesticides et d'une façon générale, des produits dangereux ou polluants
+        doivent être protégés contre l'inondation centennale. Cela peut se traduire,
+        par exemple, par l'arrimage des citernes, la
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: dans un délai de 5 ans à compter de la date d'approbation du PPRI, les
+        citernes, enterrées ou non, et les citernes sous pression, ainsi que tous
+        les récipients contenant des hydrocarbures, du gaz, des engrais liquides,
+        des pesticides et d'une façon générale, des produits dangereux ou polluants
+        doivent être protégés contre l'inondation centennale. Cela peut se traduire,
+        par exemple, par l'arrimage des citernes, la
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -12,11 +40,17 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Titre III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE SUR L'EXISTANT
+    25 (p. 0)
+  - Article 2 Mesures obligatoires 26 (p. 0)
+  - 3- de définir les mesures de prévention, de protection et de sauvegarde qui doivent
+    être prises, dans (p. 3)
+  - ARTICLE 2 MESURES OBLIGATOIRES (p. 26)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T16:43:50+00:00'
+date_lecture: '2026-12-28T17:39:49+00:00'

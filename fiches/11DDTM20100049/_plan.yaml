@@ -1,0 +1,163 @@
+fiche:
+  id_gaspar: 11DDTM20100049
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 31
+      phrase: La définition d’un calendrier de mise en œuvre des actions Pour tous
+        les autres biens situés en zone inondable Le propriétaire du bien est dans
+        l’obligation de mener un auto-diagnostic de vulnérabilité de l'habitation,
+        à l'aide de la fiche jointe en annexe au présent règlement, afin d'identifier
+        les critères de vulnérabilité puis de définir et de programmer les mesures
+        de réduction de vulnérabilité associées. ➢
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 31
+      phrase: La définition d’un calendrier de mise en œuvre des actions Pour tous
+        les autres biens situés en zone inondable Le propriétaire du bien est dans
+        l’obligation de mener un auto-diagnostic de vulnérabilité de l'habitation,
+        à l'aide de la fiche jointe en annexe au présent règlement, afin d'identifier
+        les critères de vulnérabilité puis de définir et de programmer les mesures
+        de réduction de vulnérabilité associées. ➢
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 31
+      phrase: La définition d’un calendrier de mise en œuvre des actions Pour tous
+        les autres biens situés en zone inondable Le propriétaire du bien est dans
+        l’obligation de mener un auto-diagnostic de vulnérabilité de l'habitation,
+        à l'aide de la fiche jointe en annexe au présent règlement, afin d'identifier
+        les critères de vulnérabilité puis de définir et de programmer les mesures
+        de réduction de vulnérabilité associées. ➢
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 32
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers).  arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+         différencier les
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 32
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers).  arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+         différencier les
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 32
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers).  arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+         différencier les
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 32
+      phrase: 'Ces travaux sont à réaliser dans un délai de 5 ans à partir de l''approbation
+        du présent PPR. 2) Mesures conseillées visant à limiter les dégâts pendant
+        l’inondation : ➢ traiter les éventuelles fissures pénétrantes, afin d’éviter
+        des entrées d’eau, ➢ installer des batardeaux, afin de limiter (ou retarder)
+        les entrées d’eau. Leur hauteur sera limitée à 0,80 m, afin de permettre leur
+        franchissement par les secours et'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 32
+      phrase: 'Ces travaux sont à réaliser dans un délai de 5 ans à partir de l''approbation
+        du présent PPR. 2) Mesures conseillées visant à limiter les dégâts pendant
+        l’inondation : ➢ traiter les éventuelles fissures pénétrantes, afin d’éviter
+        des entrées d’eau, ➢ installer des batardeaux, afin de limiter (ou retarder)
+        les entrées d’eau. Leur hauteur sera limitée à 0,80 m, afin de permettre leur
+        franchissement par les secours et'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        11DDTM20100049 - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+      page: 32
+      phrase: 'Ces travaux sont à réaliser dans un délai de 5 ans à partir de l''approbation
+        du présent PPR. 2) Mesures conseillées visant à limiter les dégâts pendant
+        l’inondation : ➢ traiter les éventuelles fissures pénétrantes, afin d’éviter
+        des entrées d’eau, ➢ installer des batardeaux, afin de limiter (ou retarder)
+        les entrées d’eau. Leur hauteur sera limitée à 0,80 m, afin de permettre leur
+        franchissement par les secours et'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20100049
+    - REGLEMENT_PPR - Pudre_modif_Mailhac (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20100049/document/f9790a8d-061b-473c-86f8-48ad8cd039d3
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre III Règles concernant la réduction de la vulnérabilité p. 29 (p. 2)
+  - I Mesures de prévention, de protection et de sauvegarde qui doivent être prises
+    par les (p. 30)
+  - Titre IV du règlement du PPRI « Mesures sur les biens et activités existants »
+    (p. 44)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:36+00:00'

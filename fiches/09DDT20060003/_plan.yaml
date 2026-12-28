@@ -1,0 +1,43 @@
+fiche:
+  id_gaspar: 09DDT20060003
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: les citernes de toute nature ou cuves à mazout, à gaz..., devront être
+        lestées ou fixées, résister à la pression hydrostatique et leurs orifices
+        non étanches et branchements sensibles situés au-dessus de la cote de référence.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/09DDT20060003/document/8aa00ae7-4161-4516-b25f-1b049f78a636
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée en (p. 21)'
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée en (p. 24)'
+  - 8 les extensions sans sous sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 24)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée en (p. 28)'
+  - 8 les extensions sans sous sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 28)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.868
+validation: null
+date_lecture: '2026-12-28T17:47:37+00:00'

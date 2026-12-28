@@ -1,0 +1,93 @@
+fiche:
+  id_gaspar: 31DDT20160007
+  code_zone: Ri
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 23
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possible. 3.2.7 Les travaux de
+        démolition de Ne pas augmenter la vulnérabilité d’autres sites ou bâti- construction.
+        ments. Une étude d’ensemble devra être
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possible. 3.1.5 Les constructions
+        et installations Limiter l’emprise au sol à 10 m² par parcelle d’usage. directement
+        liées à la pratique du Utiliser des
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Pour les stockages de produits polluants ou flottants, se référer au
+        chapitre « utilisation du sol » dans le règle- ment toutes zones). 3.1.9 Les
+        cuves et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Pour les stockages de produits polluants ou flottants, se référer au
+        chapitre « utilisation du sol » dans le règle- ment toutes zones). 3.1.9 Les
+        cuves et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'Cette disposition n''est valable que pour les zones situées en crête
+        de berge des rives de la Garonne (précisées sur les plans de zonage) et ne
+        peut remettre en question que le zonage lié à l''aléa effondrement. 2. Occupations
+        et utilisations du sol interdites Sont interdits :  Dans les zones exposées
+        au recul des berges, les voies nouvelles sauf en cas d''impossibilité technique
+        pour d''autre itinéraire ou la'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20160007/document/7bfd4baf-85fb-4b06-8a20-f26af136ba3a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 22)
+  - 3.2 Constructions existantes (p. 28)
+  - 3.2 Constructions existantes (p. 35)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    57)
+  - 4.5 Mesures imposées pour les biens et les activités existantes en zone de mouvements
+    de terrain (p. 57)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:51+00:00'

@@ -3,9 +3,15 @@ fiche:
   code_zone: '*'
   prescriptions: []
   aucune_obligation: true
-  citation_aucune: null
+  citation_aucune:
+    fichier: 01/01/2020 Règlement du PPR Règlement du PPR de l'Austreberthe et du
+      Saffimbec (s.d.)
+    page: 26
+    phrase: Tous les projets nouveaux et extensions sont interdits à l’exception de
+      ceux mentionnés ci-après.
   statut: a_relire
-  zones_exclues: []
+  zones_exclues:
+  - '*'
 source:
   fichier: 01/01/2020 Règlement du PPR Règlement du PPR de l'Austreberthe et du Saffimbec
     (s.d.)
@@ -13,11 +19,23 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
+  sections_lues:
+  - 2.2.1 Les biens et activités existants (p. 22)
+  - 2.2.1.1 Dispositions communes à toutes les constructions existantes (p. 23)
+  - 2.3.1 Les biens et activités existants (p. 32)
+  - '2.3.1.1 Dispositions communes à toutes les constructions existantes : (p. 32)'
+  - 2.4.1 Les biens et activités existants (p. 43)
+  - 2.4.1.1 Dispositions communes à toutes les constructions existantes (p. 43)
+  - 2.5.1 Les biens et activités existants (p. 52)
+  - 2.5.1.1 Dispositions communes à toutes les constructions existantes (p. 52)
+  - 3.1 Mesures obligatoires (p. 61)
+  - 3.1.2 Mesures obligatoires de réduction de la vulnérabilité des constructions
+    (p. 62)
+  controles:
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 38'
   ecarts: []
   tri:
     nature: texte
     part_lisible: 0.972
 validation: null
-date_lecture: '2026-12-28T16:43:51+00:00'
+date_lecture: '2026-12-28T17:39:49+00:00'

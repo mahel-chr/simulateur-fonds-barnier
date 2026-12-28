@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 13DDTM20120045
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 13DDTM20120045 - REGLEMENT_PPR - PPRIF_Roquevaire
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20120045/document/1ff2d961-1fdf-430b-9cdb-17cd43a65ded
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.703
+validation: null
+date_lecture: '2026-12-28T17:48:35+00:00'

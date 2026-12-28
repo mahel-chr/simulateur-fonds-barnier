@@ -1,22 +1,151 @@
 fiche:
   id_gaspar: 37DDT20200001
   code_zone: AZDE
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 51
+      phrase: mettre en place un clapet anti-retour, dans un regard, sur la conduite
+        d’évacuation des eaux usées afin d’éviter le reflux de celles-ci dans les
+        bâtiments. Ce clapet doit être entretenu régulièrement.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 51
+      phrase: placer les équipements sensibles (coffrets électriques, machinerie d’ascenseurs
+        …) au-dessus des PHEC.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 51
+      phrase: ancrer les citernes enterrées et les rendre aptes à résister à la pression
+        hydrostatique correspondant aux PHEC ; lester les citernes non enterrées ou
+        les fixer solidement au sol à l’aide de dispositifs adéquats, ou les placer
+        au-dessus de la cote des PHEC et rendre étanche les orifices de remplissage,
+        ou positionner le débouché des tuyaux d’évents au-dessus de la cote des PHEC.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 53
+      phrase: Mettre en œuvre les mesures de réduction de la vulnérabilité (voir en
+        tête d’article 4) Les extensions, remises aux - Être liées et nécessaires
+        à une exploitation agricole et/ou A ZDE normes (avec ou sans forestière 4
+        - 6 démolition/ - Être nécessaire à la gestion, à l’entretien ou à reconstruction)
+        des l’exploitation des terrains en zone inondable bâtiments agricoles - Justifier
+        de l’impossibilité de construire
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 54
+      phrase: Réaliser un auto-diagnostic de vulnérabilité de l’exploitation agricole
+        vis-à-vis du risque d’inondation préalablement à toute construction Les extensions
+        des - Limiter l’emprise au sol totale (stockages et bâtiments) à A ZDE constructions
+        pour les l’emprise au sol du bâti existant à la date d’approbation 4 - 7 activités
+        de stockages de du présent PPRi augmentée de 30 % granulats destinés à la
+        commercialisation ou
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 54
+      phrase: Mettre en œuvre les mesures de réduction de la vulnérabilité (voir en
+        tête d’article 4) Les piscines privatives - Ne pas dépasser 25 m² d’emprise
+        au sol pour les bassins A ZDE de piscines non enterrées et/ ou les abris de
+        piscines 4 - 9 (amovibles ou non) La superficie des bassins de piscines enterrés
+        n’est pas réglementée
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 268
+      phrase: 'PPRI Val de Cisse – Révision approuvée le 16/05/2023 – Règlement 268/272
+        La zone refuge ou le niveau habitable au-dessus des PHEC Mettre hors d’eau
+        les équipements de génie climatique :'
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 269
+      phrase: 'PPRI Val de Cisse – Révision approuvée le 16/05/2023 – Règlement 269/272
+        Mettre hors d’eau les tableaux électriques de répartition, les dispositifs
+        de protection, et les différents équipements de communication PPRI Val de
+        Cisse – Révision approuvée le 16/05/2023 – Règlement 270/272 Mise en place
+        de dispositifs d’étanchéité temporaires et amovibles dont les batardeaux :'
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
+      page: 271
+      phrase: 'Protection des personnes en présence de piscines :'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: Reglement_PPRi_ValDeCisse_20230516.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT037A/PPR/Reglement_PPRi_ValDeCisse_20230516.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
-  ecarts: []
-
+  sections_lues:
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 51)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 65)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 79)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 93)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 106)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 114)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 127)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 144)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 162)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 180)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 191)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 197)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 211)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 224)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 237)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 250)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 259)
+  - Article 4 Prescriptions applicables aux constructions existantes (p. 262)
+  - 6.1 Les mesures de prévention rendues obligatoires (p. 265)
+  controles:
+  - 'zone_refuge/recommande : citation introuvable mot pour mot à la page 268'
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 269'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''zone_refuge'']'
   tri:
     nature: texte
     part_lisible: 0.941
 validation: null
-date_lecture: '2026-12-28T15:50:44+00:00'
+date_lecture: '2026-12-28T17:39:06+00:00'

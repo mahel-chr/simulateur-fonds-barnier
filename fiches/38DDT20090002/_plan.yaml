@@ -1,0 +1,43 @@
+fiche:
+  id_gaspar: 38DDT20090002
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20090002
+        - REGLEMENT_PPR - 38433_PPRN_REGLEMENT_20091202.pdf (s.d.)
+      page: 28
+      phrase: soit déplacés hors de portée des eaux lors des crues, x (cf. mesures
+        techniques 7 et 9) x * les emprises de piscines et excavations importantes
+        doivent être matérialisées 2 - Dispositions particulières x - l’exercice des
+        activités autorisées avant la date d’opposabilité du présent Plan de Prévention
+        reste autorisé x - le choix des travaux relève de la responsabilité du maître
+        d’ouvrage, qui peut prendre conseil
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20090002 -
+    REGLEMENT_PPR - 38433_PPRN_REGLEMENT_20091202.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20090002/document/f95e0218-9389-4a73-996c-adb245a07e53
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 27)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 36)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.986
+validation: null
+date_lecture: '2026-12-28T17:52:52+00:00'

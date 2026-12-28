@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 31DDT20060036
+  code_zone: '3'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Nom du document - - Document not available 14/10/2024 Règlement du PPR
+    31DDT20060036 - REGLEMENT_PPR - Ore (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20060036/document/a7ca5e36-f031-43aa-b511-c52f1e98aea0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:50:02+00:00'

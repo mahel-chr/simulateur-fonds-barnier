@@ -1,22 +1,96 @@
 fiche:
   id_gaspar: 74DDT20160002
   code_zone: Za
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: reglement_Manigod.pdf
+      page: 35
+      phrase: 'Les mesures recommandées, bien que non obligatoires, sont d’importance.
+        Elles n’ouvrent cependant pas droit au financement par le FPRNM. 16337 II
+        2 d Reglement Manigod.doc janvier 2019 35/49 Règlements Xt et Zt Type de zone
+        : Torrentiel Prescriptions fortes RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS
+        1. Constructions, occupations et utilisations du sol Mesures obligatoires
+        dans la limite de 10 % de la valeur'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: reglement_Manigod.pdf
+      page: 37
+      phrase: 'Contrôle des objets dangereux ou polluants : le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30kPa.'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: reglement_Manigod.pdf
+      page: 43
+      phrase: Aménager un accès de secours sur les façades non exposées, ou à défaut
+        mettre en place une protection (filets, merlons). 2. Établissement recevant
+        du public du premier groupe (catégories 1 à 4) Mesures obligatoires Dans un
+        délai de 2 ans à compter de la date d’approbation du présent PPR, pour les
+        bâtiments, leurs abords et annexes, préexistants et recevant du public, une
+        étude de risque incluant une étude
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: reglement_Manigod.pdf
+      page: 44
+      phrase: A l’occasion d’une réfection ou d’un entretien lourd, installer au-dessus
+        de 20cm au-dessus du terrain naturel tous les appareillages fixes sensibles
+        à l’eau, et tous les dispositifs de commande des réseaux électriques et techniques.
+        2. Établissement recevant du public du premier groupe (catégories 1 à 4) Mesures
+        obligatoires Dans un délai de 2 ans à compter de la date d’approbation du
+        présent PPR, pour les
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: reglement_Manigod.pdf
+      page: 45
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public du premier groupe (catégories 1 à 4) Mesures obligatoires Dans un délai
+        de 2 ans à compter de la date d’approbation du présent PPR, pour les bâtiments,
+        leurs abords et annexes, préexistants et recevant du public, une étude de
+        risque définira les conditions de mise en sécurité des occupants et usagers,
+        et, s’il s’agit d’un service public lié
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: reglement_Manigod.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20160002_REG/reglement_Manigod.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
-  ecarts: []
-
+  sections_lues:
+  - 3.3 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 9)
+  - 3.5.2 Les constructions existantes (p. 11)
+  - III Réglementation des biens et activités existants (p. 35)
+  - 2 Établissement recevant du public du premier groupe (catégories 1 à 4) - Mesures
+    obligatoires (p. 36)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 35'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'']'
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T15:51:04+00:00'
+date_lecture: '2026-12-28T17:39:24+00:00'

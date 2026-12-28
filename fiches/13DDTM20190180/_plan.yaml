@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 13DDTM20190180
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20190180/document/1b4bae2b-f50f-4655-a13e-439ff55a9c5e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 Règles applicables aux constructions existantes (p. 37)
+  - 5 Mesures de prévention, de protection et de sauvegarde (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.759
+validation: null
+date_lecture: '2026-12-28T17:48:40+00:00'

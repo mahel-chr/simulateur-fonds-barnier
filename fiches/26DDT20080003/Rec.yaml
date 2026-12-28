@@ -3,21 +3,37 @@ fiche:
   code_zone: Rec
   prescriptions: []
   aucune_obligation: true
-  citation_aucune: null
+  citation_aucune:
+    fichier: 26DDT20080003_reglement.pdf
+    page: 18
+    phrase: II.4.1. Règlement Rec Zones réglementaires Rec Type de zone Interdiction
+      Phénomène ayant entraîné Eboulements/chute de blocs (e) et Chute de petits blocs
+      et de la classification de la zone pierres (c) en rouge (Les risque de glissement
+      de terrain n 'ont pas d'incidence sur la réglementation très restrictive de
+      cette zone rouge) Aléa Aléa moyen à fort II.4.1.1.Réglementation des projets
+      nouveaux (i)Sont interdits
   statut: a_relire
-  zones_exclues: []
+  zones_exclues:
+  - Rec
+  - Rg
 source:
   fichier: 26DDT20080003_reglement.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT026A/PPRN/reglements/26DDT20080003_reglement.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - '1.2.4.2 Constructions existantes : 9 (p. 2)'
   - III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE. 36 (p. 3)
-  controles: []
-  ecarts: []
-
+  - 111.2 Mesures de protection 37 (p. 0)
+  - 111.3 Mesures de sauvegarde 38 (p. 0)
+  - '1.2.4.2 Constructions existantes : (p. 8)'
+  controles:
+  - 'arrimage_cuves/interdit : citation introuvable mot pour mot à la page 18'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''balisage_piscines'',
+    ''produits_polluants'']'
   tri:
     nature: mixte
     part_lisible: 0.833
 validation: null
-date_lecture: '2026-12-28T15:50:28+00:00'
+date_lecture: '2026-12-28T17:38:49+00:00'

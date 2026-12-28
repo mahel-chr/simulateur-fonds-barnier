@@ -1,0 +1,50 @@
+fiche:
+  id_gaspar: 19DDT20030002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 19DDT20030002
+        - REGLEMENT_PPR - réglement_PPRI_Correze (s.d.)
+      page: 14
+      phrase: la mise hors d'eau de tout stockage de produits dangereux. La liste
+        de ces produits est fixée par la nomenclature des installations classées et
+        la réglementation sanitaire départementale,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 19DDT20030002
+        - REGLEMENT_PPR - réglement_PPRI_Correze (s.d.)
+      page: 14
+      phrase: la mise en place de dispositifs visant à empêcher la dispersion d'objets
+        ou de produits dangereux, polluants ou flottants, tels que cuve à gaz ou mazout.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 19DDT20030002
+    - REGLEMENT_PPR - réglement_PPRI_Correze (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/19DDT20030002/document/8bfcb485-531f-461c-817c-b81f34792f58
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 12 IV.1. ENTRETIEN DES
+    OUVRAGES ET COURS D'EAU 12 IV.2. POUR LES BIENS ET ACTIVITES EXISTANTES 12 (p.
+    2)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 14)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.938
+validation: null
+date_lecture: '2026-12-28T17:42:07+00:00'

@@ -1,0 +1,163 @@
+fiche:
+  id_gaspar: 31DDT20160017
+  code_zone: B7
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 26
+      phrase: Cette interdiction s’applique notamment aux affouillements et exhaussements
+        quel que soit leur volume, aux dépôts de matériaux (notamment de produits
+        dangereux), aux constructions ou installations provisoires.
+  - mesure: mise_hors_eau_electricite
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 30
+      phrase: III. Occupation et utilisation du sol soumises à prescription Sous réserve
+        de ne pas aggraver les risques ni d’en provoquer de nouveaux et de ne pas
+        conduire à une augmentation de la population exposée, les occupations et les
+        utilisations du sol suivantes, relevant ou non du Code de l’urbanisme, sont
+        autorisables sous condition de la mise hors eau des équipements sensibles
+        avec coupure automatique de mise en
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 30
+      phrase: III. Occupation et utilisation du sol soumises à prescription Sous réserve
+        de ne pas aggraver les risques ni d’en provoquer de nouveaux et de ne pas
+        conduire à une augmentation de la population exposée, les occupations et les
+        utilisations du sol suivantes, relevant ou non du Code de l’urbanisme, sont
+        autorisables sous condition de la mise hors eau des équipements sensibles
+        avec coupure automatique de mise en
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 31
+      phrase: III.3. Les constructions de piscine, à condition de matérialiser en
+        zone inondable leur emprise par un marquage visible en cas de submersion.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 89
+      phrase: 'Équipements sensibles : réseaux électriques, appareils électromécaniques,
+        chaudières, biens de valeur, etc, sensibles à l’eau.'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 89
+      phrase: 'les bâtiments d’habitation, d’élevage, de stockage de matériel ou de
+        fourrage, de serres ou de constructions légères, de silos, de cuves… Existant
+        :'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 90
+      phrase: 'Septembre 2016 – Version 8 84 Règlement PPRN mouvement de terrain d''Aspet
+        IV.3. Annexe 3 : liste non exhaustive des produits et matières dangereux ou
+        flottants, des équipements sensibles à l’eau.'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 91
+      phrase: 'Matières et produits dangereux : Acides divers (nitriques, sulfuriques…)
+        Détergents divers ;  Pétrole et ses dérivés sous forme gazeuse ou liquide
+        ;  Calcium, sodium, potassium, magnésium, soufre, phosphore et leurs produits
+        dérivés ;  Acétone, ammoniaque et leurs produits dérivés ;  Produits cellulosiques
+        ;  Produits pharmaceutiques ;  … Produits flottants :  Pneus ;  Bois et
+        meubles (grumes, bois scié…)'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 91
+      phrase: 'Matières et produits dangereux : Acides divers (nitriques, sulfuriques…)
+        Détergents divers ;  Pétrole et ses dérivés sous forme gazeuse ou liquide
+        ;  Calcium, sodium, potassium, magnésium, soufre, phosphore et leurs produits
+        dérivés ;  Acétone, ammoniaque et leurs produits dérivés ;  Produits cellulosiques
+        ;  Produits pharmaceutiques ;  … Produits flottants :  Pneus ;  Bois et
+        meubles (grumes, bois scié…)'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+        - REGLEMENT_PPR - Aspet (s.d.)
+      page: 91
+      phrase: 'Matières et produits dangereux : Acides divers (nitriques, sulfuriques…)
+        Détergents divers ;  Pétrole et ses dérivés sous forme gazeuse ou liquide
+        ;  Calcium, sodium, potassium, magnésium, soufre, phosphore et leurs produits
+        dérivés ;  Acétone, ammoniaque et leurs produits dérivés ;  Produits cellulosiques
+        ;  Produits pharmaceutiques ;  … Produits flottants :  Pneus ;  Bois et
+        meubles (grumes, bois scié…)'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20160017
+    - REGLEMENT_PPR - Aspet (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20160017/document/2071c072-4e0b-40c3-8222-83f31e514f15
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - IV Recommandations pour les constructions existantes (p. 25)
+  - IV Recommandations pour les constructions existantes (p. 28)
+  - IV Recommandations pour les constructions existantes (p. 32)
+  - IV Recommandations pour les constructions existantes (p. 39)
+  - III MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 81)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 90'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.945
+validation: null
+date_lecture: '2026-12-28T17:50:51+00:00'

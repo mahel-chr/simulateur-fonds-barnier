@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 78DDT20210001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/78DDT20210001/document/bc4af7ee-6737-4b62-a92a-a53058b0231a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre 3 Mesures de prévention, de protection et de sauvegarde (p. 13)
+  - Titre 4 Mesures applicables aux biens et activités existants (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.92
+validation: null
+date_lecture: '2026-12-28T17:45:12+00:00'

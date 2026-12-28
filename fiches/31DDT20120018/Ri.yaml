@@ -1,0 +1,146 @@
+fiche:
+  id_gaspar: 31DDT20120018
+  code_zone: Ri
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 30
+      phrase: 'Sont obligatoires dans un délai de réalisation de cinq ans : ✔la mise
+        hors d’eau de tout stockage de produits dangereux. La liste de ces produits
+        est fixée par la nomenclature des installations classées et la réglementation
+        sanitaire départementale. ✔la mise en place de dispositifs visant à empêcher
+        la dispersion d’objets ou de produits dangereux, polluants ou flottants, tels
+        que cuve à gaz ou mazout ✔la mise hors'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 30
+      phrase: 'Sont obligatoires dans un délai de réalisation de cinq ans : ✔la mise
+        hors d’eau de tout stockage de produits dangereux. La liste de ces produits
+        est fixée par la nomenclature des installations classées et la réglementation
+        sanitaire départementale. ✔la mise en place de dispositifs visant à empêcher
+        la dispersion d’objets ou de produits dangereux, polluants ou flottants, tels
+        que cuve à gaz ou mazout ✔la mise hors'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 30
+      phrase: 'Est obligatoire dans un délai de deux ans à compter de l’approbation
+        du PPR initial : ✔la mise en place d’un système de balisage visible au-dessus
+        de la cote de référence pour les piscines existantes de particulier Est obligatoire
+        dans un délai de six mois à compter de l’approbation du PPR initial : ✔les
+        aires de stationnement privé ou public doivent indiquer l’inondabilité de
+        façon visible pour tout utilisateur, et'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 31
+      phrase: Dans un délai de 2 ans à compter de l’approbation du PPR, les équipements
+        sensibles de télécommunication seront mis hors d’eau ou protégés contre les
+        crues et facilement accessibles en cas d’inondation par le gestionnaire. En
+        cas d’impossibilité à surélever ou protéger les équipements correspondants
+        vu les contraintes techniques, le gestionnaire devra réduire au maximum la
+        vulnérabilité de ses équipements et
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 31
+      phrase: 'Les travaux ou dispositifs de protection suivants sont recommandés
+        : ✔installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ✔installation
+        d’une ouverture « fusible » en RDC si les niveaux d’eau PHEC sont supérieurs
+        à 1 mètre ✔il est recommandé de doter'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 31
+      phrase: 'Les travaux ou dispositifs de protection suivants sont recommandés
+        : ✔installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ✔installation
+        d’une ouverture « fusible » en RDC si les niveaux d’eau PHEC sont supérieurs
+        à 1 mètre ✔il est recommandé de doter'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+        - REGLEMENT_PPR - Mons (s.d.)
+      page: 31
+      phrase: 'Les travaux ou dispositifs de protection suivants sont recommandés
+        : ✔installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ✔installation
+        d’une ouverture « fusible » en RDC si les niveaux d’eau PHEC sont supérieurs
+        à 1 mètre ✔il est recommandé de doter'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120018
+    - REGLEMENT_PPR - Mons (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20120018/document/b305e08e-68d2-4795-aad6-7cef8b31317a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 12)
+  - 3.2 Constructions existantes (p. 17)
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE ET RECOMMANDATIONS (p.
+    29)
+  - 4.1 Mesures de sauvegarde imposées à la commune (p. 29)
+  - 4.2 Mesures de prévention et de sauvegarde imposées aux gestionnaires des établissements
+    (p. 30)
+  - 4.3 Mesures de prévention imposées pour les biens et pour les activités existantes
+    en zone inondable (p. 30)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    31)
+  - 4.5 Mesures imposées pour les biens et activités existantes en zone mouvement
+    de terrain (p. 31)
+  - 4.6 Recommandations pour les biens et les activités existantes en zone inondable
+    (p. 31)
+  - 4.8 Recommandations pour les biens et activités existantes en zone de mouvement
+    de terrain (p. 32)
+  - 4.9 Mesures d’information préventive imposées au maire de la commune (p. 32)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.929
+validation: null
+date_lecture: '2026-12-28T17:50:30+00:00'

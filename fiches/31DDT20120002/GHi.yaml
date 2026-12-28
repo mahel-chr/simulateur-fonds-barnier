@@ -1,0 +1,47 @@
+fiche:
+  id_gaspar: 31DDT20120002
+  code_zone: GHi
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: Dans un délai de 2 ans à compter de l’approbation du PPRI, les équipements
+        sensibles de télécommunication seront mis hors d’eau ou protégés contre les
+        crues et facilement accessibles en cas d’inondation par le gestionnaire. En
+        cas d’impossibilité à surélever ou protéger les équipements correspondants
+        vu les contraintes techniques, le gestionnaire devra réduire au maximum la
+        vulnérabilité de ses équipements et
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20120002/document/050fd734-4f95-4d1e-9c57-4cf7a5771cc8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 13)
+  - 3.2.5 L’extension limitée des habitations existantes. Limiter l’emprise au sol
+    à 20 m². (p. 14)
+  - 3.2.13 L’extension des constructions existantes pour Situer le premier plancher
+    au-dessus des PHEC (sauf (p. 16)
+  - 3.2 Constructions existantes (p. 18)
+  - 3.2 Constructions existantes (p. 22)
+  - 3.2.10 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 23)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    27)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:27+00:00'

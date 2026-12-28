@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 24DDT20050002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20050002
+    - REGLEMENT_PPR - montponnais (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/24DDT20050002/document/7e6c65c9-5384-4564-a4e0-df97b9c1a575
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.95
+validation: null
+date_lecture: '2026-12-28T17:44:28+00:00'

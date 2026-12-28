@@ -13,11 +13,13 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - 1.4.3 Vis-à-vis des constructions existantes à la date d’approbation du PPRI (p.
+    8)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 0.96
 validation: null
-date_lecture: '2026-12-28T16:41:06+00:00'
+date_lecture: '2026-12-28T17:39:36+00:00'

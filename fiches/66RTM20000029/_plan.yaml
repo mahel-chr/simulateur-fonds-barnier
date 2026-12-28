@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 66RTM20000029
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66RTM20000029
+    - REGLEMENT_PPR - Banyuls_sur_Mer (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66RTM20000029/document/9c219c89-4cd0-412b-9885-d6f658246973
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2 Les mesures sur l’existant ont pour objectif la réduction du risque en agissant
+    sur (p. 12)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''zone_refuge'']'
+  tri:
+    nature: mixte
+    part_lisible: 0.854
+validation: null
+date_lecture: '2026-12-28T17:54:36+00:00'

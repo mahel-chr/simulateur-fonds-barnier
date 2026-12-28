@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 12DDT20150149
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150149
+    - REGLEMENT_PPR - PPRi_sorguesDourdouAval (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/12DDT20150149/document/29e82840-bd8a-466e-8080-52eee2f6475c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.95
+validation: null
+date_lecture: '2026-12-28T17:48:21+00:00'

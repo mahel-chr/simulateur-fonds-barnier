@@ -1,0 +1,43 @@
+fiche:
+  id_gaspar: 38DDT20120001
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 38DDT20120001 - REGLEMENT_PPR
+        - 38397_PPRN_REGLEMENT_20111107_REV2_1.pdf (s.d.)
+      page: 37
+      phrase: 'Dans les secteurs indicés rouges (RT), violets (VT) et bleus (Bt) :
+        x – Sous un délai de 1 an, pour tous les E.R.P., application de l’article
+        5 du titre I relatif à la sécurité des personnes Dans les secteurs indicés
+        rouges (RT) et violets (VT) : x – Sous un délai de 1 an, vérification et,
+        si nécessaire, modification des conditions de stockage des produits dangereux
+        ou polluants de façon à ce qu’ils ne puissent ni'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ent Nom du document 14/10/2024 Règlement du PPR 38DDT20120001 - REGLEMENT_PPR
+    - 38397_PPRN_REGLEMENT_20111107_REV2_1.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20120001/document/521b365c-e0cf-4c87-b626-cdc204149a29
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS 37 (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 43 (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 36)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - I mesures imposées (p. 43)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:52:52+00:00'

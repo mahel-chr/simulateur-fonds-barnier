@@ -1,0 +1,101 @@
+fiche:
+  id_gaspar: 24DDT20150057
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        24DDT20150057 - REGLEMENT_PPR - isle_amont_auvezere (s.d.)'
+      page: 11
+      phrase: Les dépôts de stockage de produits dangereux pour la sécurité ou la
+        salubrité publiques sont autorisés et devront être placés au minimum à 20
+        cm au-dessus de la cote de référence. Si pour des impératifs techniques justifiés,
+        cette disposition n’était pas réalisable, un dispositif étanche, résistant
+        aux effets de la crue centennale et garantissant la mise hors d’atteinte des
+        eaux peut être admis; s’il existe des
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        24DDT20150057 - REGLEMENT_PPR - isle_amont_auvezere (s.d.)'
+      page: 12
+      phrase: Les clôtures, à structure aérée sont autorisées, avec un muret ne devant
+        pas excéder 40 cm ou à plantations arbustives. Ces dispositions ne sont pas
+        applicables aux clôtures des piscines des particuliers et celles de certains
+        équipements publics (station d’épuration, station de pompage d’eau potable
+        … etc) qui devront être conformes aux textes réglementaires en vigueur.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        24DDT20150057 - REGLEMENT_PPR - isle_amont_auvezere (s.d.)'
+      page: 13
+      phrase: soit dans une citerne étanche, à condition d’être lestée ou arrimée
+        de façon à résister aux effets de la crue centennale; les orifices de remplissage
+        et les débouchés des tuyaux évents devront dépasser au moins de 20 cm la cote
+        de référence.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20150057
+    - REGLEMENT_PPR - isle_amont_auvezere (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/24DDT20150057/document/9fac2630-fd7c-4298-8808-d13a13e37630
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1- Biens et activités existants (p. 10)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 17)
+  - 1- Biens et activités existants (p. 28)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 35)
+  - 1- Biens et activités existants (p. 46)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 53)
+  - 1- Biens et activités existants (p. 64)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 71)
+  - 1- Biens et activités existants (p. 82)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 89)
+  - 1- Biens et activités existants (p. 100)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 107)
+  - 1- Biens et activités existants (p. 118)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 125)
+  - 1- Biens et activités existants (p. 136)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 143)
+  - 1- Biens et activités existants (p. 154)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 161)
+  - 1- Biens et activités existants (p. 172)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 179)
+  - 1- Biens et activités existants (p. 190)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 197)
+  - 1- Biens et activités existants (p. 208)
+  - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS EN ZONE INONDABLE
+    ROUGE ET BLEUE (p. 215)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.944
+validation: null
+date_lecture: '2026-12-28T17:42:20+00:00'

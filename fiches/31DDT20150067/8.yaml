@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 31DDT20150067
+  code_zone: '8'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '- - Document not available 14/10/2024 Règlement du PPR 31DDT20150067 -
+    REGLEMENT_PPR - Saint Paul d''Oueil (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150067/document/62444f3e-ea08-4e5f-97ed-7ae687d3963c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:10:23+00:00'

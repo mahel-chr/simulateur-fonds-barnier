@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT19990008
+  code_zone: B
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Saint-Didier-de-Formans - 07/03/2002
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT19990008/document/6c1cf93d-85b9-463d-80e1-90c7f802deaa
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:13+00:00'

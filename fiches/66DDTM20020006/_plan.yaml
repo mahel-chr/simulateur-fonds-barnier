@@ -1,0 +1,47 @@
+fiche:
+  id_gaspar: 66DDTM20020006
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 66DDTM20020006 - REGLEMENT_PPR - Villelongue_Dels_Monts
+        (s.d.)
+      page: 15
+      phrase: Obligation de débroussaillement 2x10ml le long de la voie desservant
+        les habitations situées à l’est du village (:voir plan des travaux.) Ces travaux
+        sont à la charge des propriétaires des constructions, chantiers, travaux et
+        installations de toute nature ils doivent être réalisés à compter de l’approbation
+        du présent PPR. 3.4.2.Dans un délai de un an à compter de la date de publication
+        du présent arrêté En zone
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 66DDTM20020006 - REGLEMENT_PPR - Villelongue_Dels_Monts
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20020006/document/dac1b671-b8ef-411b-8fae-cc12efb5b61b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Mesures obligatoires dans des délais fixés à la charge (p. 2)
+  - 3.4 Mesures obligatoires dans des délais fixés à la charge des (p. 2)
+  - 3.4.1 Mesures obligatoires immédiatement, dès publication (p. 2)
+  - 3.4.2 Mesures obligatoires dans un délai de un an à compter (p. 3)
+  - 3.4.3 Mesures obligatoires dans un délai de 5 ans à compter (p. 3)
+  - '3.3 Mesures obligatoires dans des délais fixés à la charge de la commune: (p.
+    14)'
+  - 3.4 Mesures obligatoires dans des délais fixés à la charge des propriétaires (p.
+    15)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.909
+validation: null
+date_lecture: '2026-12-28T17:54:28+00:00'

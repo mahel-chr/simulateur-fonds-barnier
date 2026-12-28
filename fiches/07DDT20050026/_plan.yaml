@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 07DDT20050026
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/07DDT20050026/document/e39958c6-3d6f-44b1-91f5-405c55ccf029
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2 LA SURÉLÉVATION MESURÉE DES CONSTRUCTIONS EXISTANTES DANS UN SOUCI DE MISE
+    EN SÉCURITÉ, C’EST À (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:47:26+00:00'

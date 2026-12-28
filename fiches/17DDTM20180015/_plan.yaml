@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 17DDTM20180015
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/17DDTM20180015/document/59ad726b-508d-44ba-8c56-ac88ac586c3a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5.1 Ces mesures obligatoires dans les délais indiqués visent à réduire l’impact
+    d’un phénomène sur les (p. 95)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.99
+validation: null
+date_lecture: '2026-12-28T17:49:42+00:00'

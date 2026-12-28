@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 38DDT20190002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20190002/document/54fbaed7-9fab-4e68-8fd9-8f1935571cbe
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Chapitre 1 Mesures imposées aux collectivités (p. 208)
+  - Chapitre  2 Mesures imposées aux gestionnaires des (p. 212)
+  - Chapitre 3 Mesures imposées aux autres organismes ou (p. 212)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.974
+validation: null
+date_lecture: '2026-12-28T17:52:56+00:00'

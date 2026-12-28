@@ -1,0 +1,74 @@
+fiche:
+  id_gaspar: 66DDTM20040005
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20040005
+        - REGLEMENT_PPR - Torreilles (s.d.)
+      page: 23
+      phrase: Zone Altitude des planchers II Au dessus de la cote de référence II
+        a Si cote des PHE < 1,00m, planchers habitables à la cote TN + 1,20m avec
+        une pièce d'au moins 15m² à l'étage Si cote des PHE > 1,00m, planchers habitables
+        à l'étage Autres planchers règles communes ci-dessous II b Au dessus de la
+        cote de référence II c Au dessus de la cote de référence II d Planchers habitables
+        à l'étage Planchers destinés à
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20040005
+        - REGLEMENT_PPR - Torreilles (s.d.)
+      page: 24
+      phrase: Dans ce dernier cas, cette extension ne pourra dépasser 30% de la superficie
+        de la pièce à laquelle elle se rattache. − En ce qui concerne les garages,
+        les annexes non habitables, les lieux de chargement et de déchargement ainsi
+        que les locaux indispensables pour assurer l’accès aux bâtiments à usage d’activité,
+        les planchers peuvent être placés en dessous de la cote de référence mais
+        ils doivent être situés dans
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20040005
+        - REGLEMENT_PPR - Torreilles (s.d.)
+      page: 24
+      phrase: Dans ce dernier cas, cette extension ne pourra dépasser 30% de la superficie
+        de la pièce à laquelle elle se rattache. − En ce qui concerne les garages,
+        les annexes non habitables, les lieux de chargement et de déchargement ainsi
+        que les locaux indispensables pour assurer l’accès aux bâtiments à usage d’activité,
+        les planchers peuvent être placés en dessous de la cote de référence mais
+        ils doivent être situés dans
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20040005
+    - REGLEMENT_PPR - Torreilles (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20040005/document/3b7946ca-c438-4785-8a73-26e37d9c142d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 21)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 25)
+  - 2.1 Entretien des bâtiments existants et reconstructions sans changement de destination
+    (p. 27)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.86
+validation: null
+date_lecture: '2026-12-28T17:54:29+00:00'

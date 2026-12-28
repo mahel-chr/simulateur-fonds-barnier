@@ -1,0 +1,87 @@
+fiche:
+  id_gaspar: 38DDT20060005
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20060005
+        - REGLEMENT_PPR - 38565_PPRN_REGLEMENT_20110422.pdf (s.d.)
+      page: 37
+      phrase: soit arrimés de manière à ne pas être entraînés par les crues et stockés
+        de manière à ne pas polluer les eaux, ni subir de dégradations. Il en est
+        ainsi de toutes cuves, réservoirs, citernes x (cf. mesures techniques 7 et
+        9) x * les emprises de piscines et excavations importantes doivent être matérialisées
+        x (cf. mesure technique 8) 1-2- Règles visant à réduire la vulnérabilité des
+        biens x - dans les ICPE soumises à
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20060005
+        - REGLEMENT_PPR - 38565_PPRN_REGLEMENT_20110422.pdf (s.d.)
+      page: 37
+      phrase: soit arrimés de manière à ne pas être entraînés par les crues et stockés
+        de manière à ne pas polluer les eaux, ni subir de dégradations. Il en est
+        ainsi de toutes cuves, réservoirs, citernes x (cf. mesures techniques 7 et
+        9) x * les emprises de piscines et excavations importantes doivent être matérialisées
+        x (cf. mesure technique 8) 1-2- Règles visant à réduire la vulnérabilité des
+        biens x - dans les ICPE soumises à
+  - mesure: diagnostic_vulnerabilite
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20060005
+        - REGLEMENT_PPR - 38565_PPRN_REGLEMENT_20110422.pdf (s.d.)
+      page: 37
+      phrase: soit arrimés de manière à ne pas être entraînés par les crues et stockés
+        de manière à ne pas polluer les eaux, ni subir de dégradations. Il en est
+        ainsi de toutes cuves, réservoirs, citernes x (cf. mesures techniques 7 et
+        9) x * les emprises de piscines et excavations importantes doivent être matérialisées
+        x (cf. mesure technique 8) 1-2- Règles visant à réduire la vulnérabilité des
+        biens x - dans les ICPE soumises à
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20060005
+        - REGLEMENT_PPR - 38565_PPRN_REGLEMENT_20110422.pdf (s.d.)
+      page: 39
+      phrase: 'permettre le regroupement des occupants, au-dessus de la hauteur de
+        référence, dans un lieu sécurisé : en créant une zone refuge (cf .mesure technique
+        1) :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e document Nom du document 14/10/2024 Règlement du PPR 38DDT20060005 -
+    REGLEMENT_PPR - 38565_PPRN_REGLEMENT_20110422.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20060005/document/ea746cc3-30e7-4b61-ae58-5a77bc480d73
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS 35 (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 36)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 50)'
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''balisage_piscines'',
+    ''diagnostic_vulnerabilite'']'
+  tri:
+    nature: texte
+    part_lisible: 0.981
+validation: null
+date_lecture: '2026-12-28T17:52:50+00:00'

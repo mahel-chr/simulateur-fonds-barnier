@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 39DDT20200002
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 15
+      phrase: L’aménagement des établissements et équipements sensibles à condition
+        de ne pas augmenter leur vulnérabilité.
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/39DDT20200002/document/f74af3cb-3c5d-43f0-9040-243aeff22189
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'CHAPITRE 2 Mesures de prévention, de protection et de sauvegarde générales, paragraphe
+    I.2.1 : (p. 5)'
+  - 'CHAPITRE 2 Mesures de prévention, de protection et de sauvegarde générales, paragraphe
+    I.2.1 : (p. 5)'
+  - CHAPITRE 2 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE GÉNÉRALES (p.
+    9)
+  - CHAPITRE 2 BIENS EXISTANTS (p. 14)
+  - CHAPITRE 2 BIENS EXISTANTS (p. 18)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:52:57+00:00'

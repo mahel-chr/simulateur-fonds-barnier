@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 14DDTM20120001
+  code_zone: BG1
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 14DDTM20120001 - REGLEMENT_PPR - PPRmvt_PortEnBessin
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/14DDTM20120001/document/23f462b8-ca58-4031-94ce-ea9542979b4e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 41)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.969
+validation: null
+date_lecture: '2026-12-28T17:45:08+00:00'

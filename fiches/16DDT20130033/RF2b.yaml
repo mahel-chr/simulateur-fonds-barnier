@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 16DDT20130033
+  code_zone: RF2b
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 16DDT20130033 - REGLEMENT_PPR - PPR MT Saint
+    Même les Carrières (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/16DDT20130033/document/9b12adeb-3d07-4119-9945-8dd91880c1ef
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 2 Mesures de prévention, de protection et de sauvegarde générales (p.
+    7)
+  - TITRE VI MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:48:44+00:00'

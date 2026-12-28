@@ -1,0 +1,217 @@
+fiche:
+  id_gaspar: 59DDTM20160001
+  code_zone: bleu foncé
+  prescriptions:
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 75
+      phrase: 'Pour le quartier des Escardines, le délai de réalisation est ramené
+        à deux ans pour tenir compte de la dangerosité du site : les terrains concernés
+        sont situés entre la dune littorale et une digue rétro-littorale. Leur position
+        en contrebas et leur isolement par rapport au bourg les rendent très difficiles
+        d’accès pour les secours en situation de crise. Cette mesure est imposée par
+        la nécessité d’assurer au plus'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 76
+      phrase: 'Pour des raisons de sécurité, les dispositifs de protection ne devront
+        pas dépasser 1 m de hauteur (exemple de dispositifs : batardeau, sacs de sable,
+        etc. ; cf. Annexe 2 : Exemples de dispositifs de protection et conseils d’utilisation
+        des pompes), ➢par les entrées d’air et ventilations basses situées sous la
+        cote de référence, (soit en rehaussant ces ouvertures au-dessus de la cote
+        de référence, soit au moyen de'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 76
+      phrase: 'OU 2. Adapter l’intérieur du bien, pour les parties situées au-dessous
+        de la cote de référence, afin de le rendre insensible aux dégradations par
+        immersion ; ce choix peut être privilégié par exemple lors de travaux de rénovation
+        (mesures cumulatives) : ➢Utilisation de matériaux de construction choisis
+        pour ne pas présenter de risques de dégradation irréversible sous l’action
+        de l’eau, ➢Remplacement des cloisons de'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 76
+      phrase: 'OU 2. Adapter l’intérieur du bien, pour les parties situées au-dessous
+        de la cote de référence, afin de le rendre insensible aux dégradations par
+        immersion ; ce choix peut être privilégié par exemple lors de travaux de rénovation
+        (mesures cumulatives) : ➢Utilisation de matériaux de construction choisis
+        pour ne pas présenter de risques de dégradation irréversible sous l’action
+        de l’eau, ➢Remplacement des cloisons de'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 76
+      phrase: 'OU 2. Adapter l’intérieur du bien, pour les parties situées au-dessous
+        de la cote de référence, afin de le rendre insensible aux dégradations par
+        immersion ; ce choix peut être privilégié par exemple lors de travaux de rénovation
+        (mesures cumulatives) : ➢Utilisation de matériaux de construction choisis
+        pour ne pas présenter de risques de dégradation irréversible sous l’action
+        de l’eau, ➢Remplacement des cloisons de'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 76
+      phrase: 'OU 2. Adapter l’intérieur du bien, pour les parties situées au-dessous
+        de la cote de référence, afin de le rendre insensible aux dégradations par
+        immersion ; ce choix peut être privilégié par exemple lors de travaux de rénovation
+        (mesures cumulatives) : ➢Utilisation de matériaux de construction choisis
+        pour ne pas présenter de risques de dégradation irréversible sous l’action
+        de l’eau, ➢Remplacement des cloisons de'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 76
+      phrase: 'OU 2. Adapter l’intérieur du bien, pour les parties situées au-dessous
+        de la cote de référence, afin de le rendre insensible aux dégradations par
+        immersion ; ce choix peut être privilégié par exemple lors de travaux de rénovation
+        (mesures cumulatives) : ➢Utilisation de matériaux de construction choisis
+        pour ne pas présenter de risques de dégradation irréversible sous l’action
+        de l’eau, ➢Remplacement des cloisons de'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 78
+      phrase: IV.2.4 Mesures obligatoires spécifiques aux gestionnaires de réseaux
+        ou d’équipements sensibles Les gestionnaires de réseaux ou d’équipements sensibles
+        devront, dans un délai de 2 ans à compter de l’approbation du présent PPRL,
+        réaliser un diagnostic vis-à-vis du risque, concernant les équipements sensibles
+        situés en zones de submersion marine par le phénomène de référence et cités
+        ci-dessous, afin d’assurer la
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 79
+      phrase: Dans les zones vert clair, bleu foncé, bleu clair, jaune et rose, afin
+        de faciliter la mise hors de portée de l’eau des personnes et faciliter l’attente
+        des secours, il est conseillé la création ou l’aménagement d’une zone refuge
+        au-dessus de la cote de référence, répondant aux prescriptions spécifiques
+        de réalisation énoncées au paragraphe III.4.
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 79
+      phrase: Les circuits électriques au sein du bâtiment pourront être individualisés,
+        entre parties inondables et parties hors d’eau, afin d’isoler les parties
+        du réseau intérieur vulnérables lors de la submersion tout en ménageant l’alimentation
+        électrique dans les pièces hors d’eau.
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 79
+      phrase: En complément aux obturations qui pourraient être réalisées sur les
+        ouvertures de bâtiments (portes, fenêtres, portes-fenêtres, situés sous la
+        cote de référence) afin de limiter temporairement la pénétration des eaux,
+        ou pour les locaux qui ne seraient pas protégés, il est possible de prévoir
+        un dispositif permettant l’évacuation des eaux d’infiltration résiduelles
+        (au moyen d’une pompe d’épuisement ou d’un
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 80
+      phrase: IV.3.3 Pour les gestionnaires de réseaux ou d’équipements sensibles
+        IV.3.3.1 Assainissement L’ensemble du réseau d’assainissement des eaux usées
+        pourra être rendu étanche (tampons de regards notamment) de manière à limiter
+        l’intrusion d’eaux parasites dans le réseau et en tête de station d’épuration.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: collectivites
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+        (s.d.)
+      page: 86
+      phrase: V.3 Mesures obligatoires à mettre en œuvre par les Établissements Recevant
+        du Public (ERP) et au sein des bâtiments collectifs Le risque encouru par
+        les personnes fréquentant ou séjournant dans les établissements recevant du
+        public (entreprises, établissements publics, piscines, campings, musées, hôpitaux,
+        écoles, crèches, etc.) et les bâtiments collectifs quel que soit leur usage
+        (habitation, activités, etc.) sera
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 59DDTM20160001 - REGLEMENT_PPR - Règlement
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59DDTM20160001/document/057f654b-9d5a-4a07-aefc-235daaf287d5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 73)
+  - TITRE V MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE COMMUNES À TOUTES
+    LES ZONES (p. 83)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''zone_refuge'']'
+  tri:
+    nature: mixte
+    part_lisible: 0.804
+validation: null
+date_lecture: '2026-12-28T17:45:03+00:00'

@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 01DDT20120013
+  code_zone: B
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: cument 14/10/2024 Règlement du PPR 01DDT20120013 - REGLEMENT_PPR - PPRI
+    Pont_de_Vaux / Gorrevod / Reyssouze / Boz / Ozan (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20120013/document/98780049-40e3-4494-bcb5-45e9d63f69e9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 7 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE SUR LES BIENS ET ACTIVITES
+    EXISTANTS (p. 0)
+  - 7.1 Prescriptions rendues obligatoires par le PPRi (p. 26)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''balisage_piscines'',
+    ''batardeaux'', ''clapets_anti_retour'', ''materiaux_hydrofuges'', ''mise_hors_eau_electricite'',
+    ''mise_hors_eau_equipements'', ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 0.912
+validation: null
+date_lecture: '2026-12-28T17:44:34+00:00'

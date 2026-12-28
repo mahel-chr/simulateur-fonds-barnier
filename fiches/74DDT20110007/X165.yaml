@@ -1,0 +1,72 @@
+fiche:
+  id_gaspar: 74DDT20110007
+  code_zone: X165
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: X sol et non destinés à l’occupation humaine, sont autorisés et ne sont
+        pas soumis aux prescriptions 1.1 à 1.4 et 1.6 à 1.7. 1.9. Les bâtiments, équipements
+        et installations dont le fonctionnement est primordial pour X la sécurité
+        civile, pour la défense ou pour le maintien de l’ordre public ne sont pas
+        autorisés. 1.10. Les établissements recevant du public avec hébergement qui
+        ne posséderaient pas de zones de
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 37
+      phrase: À défaut de réalisation de l’étude mentionnée au 1.1, la prescription
+        1.6 devra être respectée. 1.2. Aucune pièce destinée à une occupation humaine
+        (pièce d’habitation, bureau, atelier, commerce…) ou infrastructure et/ou équipement
+        essentiel au fonctionnement normal du X bâtiment (chaudière, ascenseur…) et
+        au maintien de son activité, ne sera réalisée au- dessous de la cote TN +
+        X mètres (sauf si technique de mise
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110007/document/22266356-4684-4a57-b78c-f7b728e3b001
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.4 Qu’en est-il des biens et activités existants implantés (p. 18)
+  - 3.6.2 Les constructions existantes (p. 19)
+  - X situées à l’étage et dans le volume des constructions existantes. (p. 29)
+  - 1.8 Les abris légers, annexes de bâtiment existant, ne dépassant pas 20 m² d’emprise
+    au (p. 31)
+  - 1.2 Les eaux usées seront rejetées dans les réseaux existants ou après traitement
+    dans (p. 34)
+  - 1.3 Les eaux pluviales et de drainage seront rejetées dans les réseaux existants
+    ou dans (p. 34)
+  - 1.8 Les abris légers, annexes de bâtiment existant, ne dépassant pas 20 m² d’emprise
+    au (p. 34)
+  - 1.2 Les eaux usées seront rejetées dans les réseaux existants ou après traitement
+    dans (p. 36)
+  - 1.3 Les eaux pluviales et de drainage seront rejetées dans les réseaux existants
+    ou dans (p. 36)
+  - 1.6 Les abris légers, annexes de bâtiment existant, ne dépassant pas 20 m² d’emprise
+    au (p. 36)
+  - 1.3 Les eaux usées seront rejetées dans les réseaux existants ou après traitement
+    dans (p. 37)
+  - 1.4 Les eaux pluviales et de drainage seront rejetées dans les réseaux existants
+    ou dans (p. 37)
+  - Titre IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 59)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.952
+validation: null
+date_lecture: '2026-12-28T17:54:58+00:00'

@@ -1,0 +1,53 @@
+fiche:
+  id_gaspar: 49DDT20150011
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 78
+      phrase: réaliser un auto-diagnostic de vulnérabilité de son habitation ;
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 78
+      phrase: sauf impossibilité technique, installer les équipements sensibles (chaudières,
+        production d’eau chaude, machinerie d’ascenseurs, VMC) au-dessus des PHEC
+        ;
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 78
+      phrase: installer des batardeaux permettant de limiter la pénétration de l’eau
+        par les ouvertures ;
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/49DDT20150011/document/c7abdb7a-c668-4796-8d00-b9d411f648b7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.1 Mesures recommandées pour les bâtiments existants (p. 78)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.975
+validation: null
+date_lecture: '2026-12-28T17:42:03+00:00'

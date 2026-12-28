@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 32DDT20140503
+  code_zone: Bleu
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 32DDT20140503 - REGLEMENT_PPR - règlement_PPRI_Sainte_christie
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/32DDT20140503/document/59ec61a0-0be2-4eb5-8a05-1bb8ca3ea1ae
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.905
+validation: null
+date_lecture: '2026-12-28T17:51:15+00:00'

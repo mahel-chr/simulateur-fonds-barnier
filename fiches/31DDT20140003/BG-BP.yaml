@@ -1,0 +1,132 @@
+fiche:
+  id_gaspar: 31DDT20140003
+  code_zone: BG-BP
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: Les accès doivent être reportés sur les façades abritées. Les ouvertures
+        seront situées au minimum 1 mètre au-dessus du terrain naturel, mais possibilité
+        sur cette hauteur d'un cuvelage étanche ou vide sanitaire,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: Les locaux dont les planchers destinés à recevoir des matériels coûteux
+        ou à stocker des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières…) seront installés 1 mètre au-dessus du terrain
+        naturel ou dans une enceinte étanche, fermée, lestée ou arrimée résistant
+        aux effets de la crue jusqu'à la
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: torrentielle sont obligatoires dans un délai de réalisation de 5 ans
+        La mise hors d’eau de tout stockage de produits dangereux. La liste de ces
+        produits est fixée par la nomenclature des installations classées et la réglementation
+        sanitaire départementale.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Les piscines existantes devront être dotées dans un délai de deux ans
+        d’un système de balisage visible au-dessus de la cote de référence.
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous la cote de référence (obturation des ouvertures,
+        relèvement des seuils, ...).
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Il est recommandé de situer au-dessus de la cote de référence ou dans
+        une enceinte étanche, fermée, lestée ou arrimée résistant aux effets de la
+        crue jusqu'à la hauteur de la cote de référence, tous les matériels coûteux
+        et le stockage des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières…).
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: Il est recommandé de lester ou fixer les citernes de toute nature ou
+        cuves à mazout, à gaz..., de manière à résister à la pression hydrostatique
+        et de situer leurs orifices non étanches et branchements sensibles au-dessus
+        de la cote de référence.
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: Les citernes enterrées seront lestées ou fixées solidement.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20140003/document/53a95131-bf23-4e9c-a312-c9902624b7d4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Constructions existantes (p. 8)
+  - 3.3.3 L’extension limitée des habitations existantes Limiter l’emprise au sol
+    à 20m². (p. 8)
+  - 3.3.9 L’extension des constructions existantes pour Situer le premier plancher
+    et les (p. 9)
+  - 3.3.11 La surélévation des constructions existantes Ne pas augmenter la population
+    exposée (p. 10)
+  - 5 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 24)
+  - 5.2 Pour les établissements sensibles existants en zone inondable et crue (p.
+    24)
+  - 5.3 Pour les biens et pour les activités existantes en zone inondable et crue
+    (p. 25)
+  - 5.4 Recommandations pour les biens et pour les activités existantes en zones (p.
+    25)
+  controles:
+  - 'mise_hors_eau_equipements/recommande : citation introuvable mot pour mot à la
+    page 25'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''ouvrants_occultation'']'
+  tri:
+    nature: texte
+    part_lisible: 0.925
+validation: null
+date_lecture: '2026-12-28T17:50:31+00:00'

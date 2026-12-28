@@ -1,8 +1,38 @@
 fiche:
   id_gaspar: 81DDT20110005
   code_zone: '*'
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        81DDT20110005 - REGLEMENT_PPR - PPRi bassin du THORE (s.d.)'
+      page: 17
+      phrase: Dans la mesure où ils peuvent être déplacés sans la réalisation de travaux
+        importants, les chaudières individuelles ou collectives, les équipements électriques,
+        électroniques, micro-mécaniques et les appareils électroménagers vulnérables
+        à l'eau doivent être placés au-dessus de la cote de référence. A défaut, leur
+        protection sera réalisée par un cuvelage étanche jusqu’à une hauteur supérieure
+        à la crue de référence.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        81DDT20110005 - REGLEMENT_PPR - PPRi bassin du THORE (s.d.)'
+      page: 17
+      phrase: Dans la mesure où ils peuvent être déplacés sans la réalisation de travaux
+        importants, les chaudières individuelles ou collectives, les équipements électriques,
+        électroniques, micro-mécaniques et les appareils électroménagers vulnérables
+        à l'eau doivent être placés au-dessus de la cote de référence. A défaut, leur
+        protection sera réalisée par un cuvelage étanche jusqu’à une hauteur supérieure
+        à la crue de référence.
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -14,11 +44,12 @@ source:
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
-  - TITRE V MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 19)
+  - Article III.2 Dispositions applicables aux biens et activités existants (p. 17)
+  - TITRE V MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T16:44:03+00:00'
+date_lecture: '2026-12-28T17:40:03+00:00'

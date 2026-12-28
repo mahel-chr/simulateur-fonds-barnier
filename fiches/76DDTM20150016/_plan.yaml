@@ -1,0 +1,147 @@
+fiche:
+  id_gaspar: 76DDTM20150016
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 10.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 41
+      phrase: Les réseaux (électriques, eau potable, eaux usées) et autres équipements
+        sensibles* et dispositifs de gestion (mécaniques ou électromécaniques) doivent
+        être placés au minimum à la cote de l’aléa 2100*.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 10.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 41
+      phrase: Tout stockage permanent ou temporaire de produits dangereux, toxiques
+        ou organiques doit être placé en priorité hors zone d’aléa et sinon au minimum
+        à la cote de l’aléa 2100* s’il est situé en zone d’aléa.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 10.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 41
+      phrase: Pour les changements de destination*, si cela est possible techniquement,
+        le 1er niveau de plancher* sera situé au minimum à la cote de l’aléa 2100*.
+        Dans le cas d’un changement de destination* vers un ERP* ou des activités
+        secondaires ou tertiaires, un espace refuge* doit être aménagé.
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 10.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 45
+      phrase: 'Les surfaces aménagées en zone inondable (stationnements, cheminements
+        piétons et cyclistes etc.) des projets autorisés doivent favoriser l’utilisation
+        de matériaux perméables. Exemple : dallages ajourés, stationnements végétalisés…
+        5.2 Les projets autorisés sur les biens et activités existants* Les démolitions/reconstructions
+        sont traitées au paragraphe « projets nouveaux* ». 5.2.1Lesconstructionsexistantes*
+        Sauf'
+  - mesure: zone_refuge
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 52
+      phrase: 'Les extensions non imposées par une mise aux normes. 6.2 Les projets
+        autorisés sur les biens et activités existants* Les démolitions/reconstructions
+        sont traitées au paragraphe « projets nouveaux* ». 6.2.1Lesconstructionsexistantes*
+        Sauf mention contraire, en intégrant les dispositions communes du chapitre
+        dédié et, le cas échéant, en intégrant les conditions particulières suivantes,
+        sont autorisés :  L’aménagement'
+  - mesure: batardeaux
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 52
+      phrase: 'Les extensions non imposées par une mise aux normes. 6.2 Les projets
+        autorisés sur les biens et activités existants* Les démolitions/reconstructions
+        sont traitées au paragraphe « projets nouveaux* ». 6.2.1Lesconstructionsexistantes*
+        Sauf mention contraire, en intégrant les dispositions communes du chapitre
+        dédié et, le cas échéant, en intégrant les conditions particulières suivantes,
+        sont autorisés :  L’aménagement'
+  - mesure: diagnostic_vulnerabilite
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 57
+      phrase: Les critères de réduction de la vulnérabilité* dans le cadre d’une opération
+        de renouvellement urbain* correspondent à une comparaison entre l’aménagement
+        actuel et l’aménagement futur du secteur considéré afin de réduire la vulnérabilité
+        globale* (nombre de personnes exposées, bâti adapté, gestion des écoulements,
+        etc.). La comparaison nécessite un diagnostic de vulnérabilité* avant et après
+        l’opération.
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 10.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 71
+      phrase: Réaliser un diagnostic de vulnérabilité* dans le but d'étudier et de
+        définir les adaptations techniques et les mesures envisageables pour réduire
+        la vulnérabilité* des personnes et les dommages au bâti et aux biens. Le diagnostic
+        de vulnérabilité doit également analyser les mesures de réduction de la vulnérabilité*
+        du bâtiment permettant un retour à la normale aussi rapide que possible après
+        la submersion (mise hors
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 10.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR (s.d.)
+      page: 72
+      phrase: les équipements et matériaux nécessaires à l'exploitation agricole,
+        tels que cuves de combustible, abreuvoirs pour le bétail, ballots de paille
+        ou de foin, bois de coupe, stockage de fertilisants ou aliments d’élevage,
+        etc susceptibles d’être entraînés par les eaux,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/76DDTM20150016/document/aa94e444-e9a5-48ab-a419-a34f0275db69
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.2.1 Biens et activités existants* (p. 38)
+  - 9.2 Les biens et activités existants* (p. 65)
+  - 10.1 Mesures obligatoires pour les biens et autres (p. 70)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : délai 10.0 ans > 5 ans (L.562-1 III)'
+  - 'produits_polluants/obligatoire : délai 10.0 ans > 5 ans (L.562-1 III)'
+  - 'zone_refuge/obligatoire : délai 10.0 ans > 5 ans (L.562-1 III)'
+  - 'batardeaux/obligatoire : délai 10.0 ans > 5 ans (L.562-1 III)'
+  - 'diagnostic_vulnerabilite/obligatoire : délai 10.0 ans > 5 ans (L.562-1 III)'
+  - 'arrimage_cuves/obligatoire : délai 10.0 ans > 5 ans (L.562-1 III)'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.99
+validation: null
+date_lecture: '2026-12-28T17:42:27+00:00'

@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT20060015
+  code_zone: Rg
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: l"> Date Type de document Nom du document 14/10/2024 Règlement du PPR Reglement
+    PPRN-multi Injoux-Genissiat - 25/04/2007 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20060015/document/f0f9027f-6087-4124-95bc-4b6677dce77f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:16+00:00'

@@ -9,14 +9,13 @@ fiche:
 source:
   fichier: 74021X.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT19990011_REG/74021X.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues: []
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.9
 validation: null
-date_lecture: '2026-12-28T15:50:53+00:00'
+date_lecture: '2026-12-28T17:39:15+00:00'

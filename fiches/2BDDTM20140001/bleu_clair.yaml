@@ -1,22 +1,133 @@
 fiche:
   id_gaspar: 2BDDTM20140001
   code_zone: bleu clair
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 12
+      phrase: 'En ce qui concerne les autres occupations et utilisations du sol :
+        6. Les bâtiments et les logements directement liés et nécessaires à l’exploitation
+        agricole sont autorisés à condition qu’il n’y ait pas, sur le territoire de
+        l’exploitation, de terrains moins exposés au risque que celui faisant l’objet
+        de la demande. 7. Les stations d''épuration, mis à part le lagunage, peuvent
+        être admises dans les zones bleues en'
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 13
+      phrase: Pour plus d’information se référer au point 3 de l’article 19 du présent
+        règlement concernant les piscines et les bassins enterrés. 9. Les locaux techniques
+        sont autorisés à condition de ne pas aggraver les risques et de ne pas modifier
+        l’écoulement des eaux. 10. Les aménagements et créations de terrains de plein
+        air, de sports et de loisirs sont autorisés à condition de ne pas aggraver
+        les risques, de ne pas faire
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 20
+      phrase: 'La priorité doit être donnée aux mesures permettant la mise en sécurité
+        des personnes (création de zone refuge, limiter la circulation d’objets flottants,
+        réduire la pénétration de l’eau à l’intérieur des bâtiments …). 3. Matérialiser
+        les emprises des piscines et des bassins enterrés Cible : propriétaire ou
+        gestionnaire du bâtiment Délai de réalisation : 5 ans à partir de la date
+        d’approbation du présent PPR En cas'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 20
+      phrase: Les particuliers, les propriétaires ou gestionnaires de bâtiments collectifs
+        devront créer des zones de refuge pour les constructions existantes à usage
+        d’habitation ou d’hébergement ne comportant pas de plancher à au moins 0,20
+        m au-dessus de la cote de référence. Cet espace devra comporter un point d’attente
+        des secours à au moins 0,20 m au-dessus de cette cote, et sera dimensionnée
+        en fonction du nombre
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 20
+      phrase: Les particuliers, les propriétaires ou gestionnaires de bâtiments collectifs
+        devront créer des zones de refuge pour les constructions existantes à usage
+        d’habitation ou d’hébergement ne comportant pas de plancher à au moins 0,20
+        m au-dessus de la cote de référence. Cet espace devra comporter un point d’attente
+        des secours à au moins 0,20 m au-dessus de cette cote, et sera dimensionnée
+        en fonction du nombre
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 22
+      phrase: installer des clapets anti-retour ;
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 22
+      phrase: utiliser des isolants thermiques retenant faiblement l’eau (éviter la
+        laine de verre) et utiliser des matériaux hydrofuges (certaines plaques de
+        plâtre, cloisons…) ;
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
+      page: 22
+      phrase: mettre hors d’eau le tableau électrique, créer un réseau électrique
+        descendant ;
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: 2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/Fiumorbo/2BDDTM20140001_reglement_prunelli-di-fiumorbu.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
-  ecarts: []
-
+  sections_lues:
+  - '1.4 Article 4 : Prescriptions relatives aux constructions existantes : (p. 0)'
+  - 5 L'aménagement et l’extension des constructions existantes à usage d'hébergement
+    (hébergements (p. 12)
+  - 12 L’aménagement des constructions existantes ne faisant pas l’objet d’une occupation
+    permanente (p. 13)
+  - 5 Mesures de prévention, de protection et de sauvegarde (p. 0)
+  - '5.1 Article 17 : Les mesures de prévention, de protection et de sauvegarde (p.
+    17)'
+  - 2 Mise en œuvre des mesures obligatoires imposées par le diagnostic (p. 20)
+  controles:
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 12'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''clapets_anti_retour'',
+    ''materiaux_hydrofuges'', ''mise_hors_eau_electricite'']'
   tri:
     nature: texte
     part_lisible: 0.917
 validation: null
-date_lecture: '2026-12-28T15:50:35+00:00'
+date_lecture: '2026-12-28T17:38:57+00:00'

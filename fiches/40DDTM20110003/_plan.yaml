@@ -1,0 +1,108 @@
+fiche:
+  id_gaspar: 40DDTM20110003
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Prescriptions Niveau de vulnérabilité du bâti faible modéré élevé Non
+        Non OuiUn espace refuge* sera créé ou adapté pour permettre aux occupants
+        du bâtiment de se mettre à l’abri en attendant l’évacuation ou le retrait
+        des eaux. Cet espace sera implanté au-dessus de la cote de référence. Sa structure
+        et son dimensionnement seront suffisants. Il sera accessible de l’intérieur
+        et présentera une issue accessible depuis
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Des dispositifs d’étanchéité temporaires et amovibles Oui Oui Oui (batardeaux)
+        d’une hauteur maximale d’un mètre seront mis en place sur les ouvertures exposées
+        des bâtiments en cas d’alerte vague submersion de niveau orange ou rouge.
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: On empêchera la dispersion et la flottaison d’objets Oui Oui Oui susceptibles
+        d’être emportés par l’eau et de blesser des personnes, de heurter et de fragiliser
+        les bâtiments, de polluer l’environnement ou de créer des embâcles.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: les citernes extérieures seront lestées ou ancrées au sol support ou
+        implantées au-dessus de la cote de référence ;
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Un dispositif d’ouverture manuel sera installé sur tous les Non Non
+        Oui ouvrants et portes.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: Des clapets anti-retour seront posés sur les canalisations. Non Oui
+        Oui Oui Oui OuiL’emprise des piscines et bassins privés enterrés sera matérialisée
+        par un dispositif de balisage afin d’éviter les noyades pendant les submersions.
+        Ce balisage doit être robuste et correctement arrimé afin de ne pas être emporté.**
+        *Dans la mesure où la réalisation d’un espace refuge s’avérerait impossible
+        pour des raisons
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: Des clapets anti-retour seront posés sur les canalisations. Non Oui
+        Oui Oui Oui OuiL’emprise des piscines et bassins privés enterrés sera matérialisée
+        par un dispositif de balisage afin d’éviter les noyades pendant les submersions.
+        Ce balisage doit être robuste et correctement arrimé afin de ne pas être emporté.**
+        *Dans la mesure où la réalisation d’un espace refuge s’avérerait impossible
+        pour des raisons
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/40DDTM20110003/document/1a780981-0908-47e2-9b43-347ce5901834
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - III Mesures sur les biens et activités existants (p. 23)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''diagnostic_vulnerabilite'']'
+  tri:
+    nature: texte
+    part_lisible: 0.919
+validation: null
+date_lecture: '2026-12-28T17:45:01+00:00'

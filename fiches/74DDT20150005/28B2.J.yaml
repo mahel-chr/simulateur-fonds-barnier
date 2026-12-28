@@ -1,0 +1,97 @@
+fiche:
+  id_gaspar: 74DDT20150005
+  code_zone: 28B2.J
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: 'Les mesures recommandées, bien que non obligatoires, sont d’importance.
+        Elles n’ouvrent cependant pas droit au financement par le FPRNM. 38/51 mars
+        2021 15483 I 2 h Reglement.doc Règlements Xt et Zt Type de zone : Torrentiel
+        Prescriptions fortes RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires dans la limite de
+        10 % de la valeur vénale ou'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'Contrôle des objets dangereux ou polluants : le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30kPa.'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: Aménager un accès de secours sur les façades non exposées, ou à défaut
+        mettre en place une protection (filets, merlons). 2. Établissement recevant
+        du public du premier groupe (catégories 1 à 4) Mesures obligatoires Dans un
+        délai de 2 ans à compter de la date d’approbation du présent PPR, pour les
+        bâtiments, leurs abords et annexes, préexistants et recevant du public, une
+        étude de risque incluant une étude
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 45
+      phrase: A l’occasion d’une réfection, employer de matériaux insensibles à l’eau
+        dans les niveaux inférieurs. 2. Établissement recevant du public du premier
+        groupe (catégories 1 à 4) Mesures obligatoires Dans un délai de 2 ans à compter
+        de la date d’approbation du présent PPR, pour les bâtiments, leurs abords
+        et annexes, préexistants et recevant du public, une étude de risque définira
+        les conditions de mise en sécurité des
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 46
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public du premier groupe (catégories 1 à 4) Mesures obligatoires Dans un délai
+        de 2 ans à compter de la date d’approbation du présent PPR, pour les bâtiments,
+        leurs abords et annexes, préexistants et recevant du public, une étude de
+        risque définira les conditions de mise en sécurité des occupants et usagers,
+        et, s’il s’agit d’un service public lié
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20150005/document/02279277-653c-40f2-9532-2be4d9e5eda4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 11)
+  - 3.5.2 Les constructions existantes (p. 13)
+  - III Réglementation des biens et activités existants (p. 38)
+  - 2 Établissement recevant du public du premier groupe (catégories 1 à 4) - Mesures
+    obligatoires (p. 39)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 38'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''zone_refuge'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:55:06+00:00'

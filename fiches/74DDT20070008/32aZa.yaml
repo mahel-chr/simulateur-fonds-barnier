@@ -9,16 +9,15 @@ fiche:
 source:
   fichier: 74208Za.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20070008_REG/74208Za.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
   - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 4)
   controles: []
   ecarts:
   - 'mots-clés d''obligation non retenus par la lecture : [''produits_polluants'']'
-
   tri:
     nature: mixte
     part_lisible: 0.8
 validation: null
-date_lecture: '2026-12-28T15:50:58+00:00'
+date_lecture: '2026-12-28T17:39:19+00:00'

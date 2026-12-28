@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT20120048
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR Reglement
+    PPRN-multi Saint-Rambert-en-Bugey - 02/02/2015 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20120048/document/e02a75f9-1219-4922-ae0a-28caddd4b607
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.938
+validation: null
+date_lecture: '2026-12-28T17:45:19+00:00'

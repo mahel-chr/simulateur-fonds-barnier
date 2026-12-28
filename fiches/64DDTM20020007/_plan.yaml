@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 64DDTM20020007
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ="col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    64DDTM20020007 - REGLEMENT_PPR - PPRi d'Espoey (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM20020007/document/582b7f63-8d63-43c2-becb-56b2f1abb981
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.962
+validation: null
+date_lecture: '2026-12-28T17:54:05+00:00'

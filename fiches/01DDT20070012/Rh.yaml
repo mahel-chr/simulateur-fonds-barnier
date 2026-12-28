@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT20070012
+  code_zone: Rh
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Autre Reglement PPRI Saint-Martin-du-Fresne - 10/09/2011 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20070012/document/dfc056d9-5fb3-43b3-9d3b-3557dc46af3d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.1 Mesures de prévention, de protection et de sauvegarde (p. 9)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:18+00:00'

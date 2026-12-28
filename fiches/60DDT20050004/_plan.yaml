@@ -1,0 +1,30 @@
+fiche:
+  id_gaspar: 60DDT20050004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Type de document Nom du document 14/10/2024 Règlement du PPR 60DDT20050004
+    - REGLEMENT_PPR - Règlement PPRi du Noyonnais (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/60DDT20050004/document/6db21edf-ae7a-4169-a9a0-a09197b25b1c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE  III DISPOSITIONS APPLICABLES AUX BIENS ET ACTIVITES EXISTANTS A LA DATE
+    D’ENTREE EN VIGUEUR DU REGLEMENT (p. 8)
+  - Article 74 Les mesures imposées en application des articles 67 à 73 doivent être
+    réalisées (p. 8)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - Article 76 Les mesures imposées en application de l’article 75 doivent être réalisées
+    dans les 5 (p. 8)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:03+00:00'

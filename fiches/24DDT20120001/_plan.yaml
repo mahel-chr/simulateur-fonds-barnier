@@ -1,8 +1,50 @@
 fiche:
   id_gaspar: 24DDT20120001
   code_zone: '*'
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20120001
+        - REGLEMENT_PPR - dronne (s.d.)
+      page: 9
+      phrase: Les dépôts de stockage de produits dangereux pour la sécurité ou la
+        salubrité publique sont autorisés et devront être placés au minimum à 20 cm
+        au-dessus de la cote de référence. Si pour des impératifs techniques justifiés,
+        cette disposition n’était pas réalisable, un dispositif étanche, résistant
+        aux effets de la crue centennale et garantissant la mise hors d’atteinte des
+        eaux peut être admis ; s’il existe des
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20120001
+        - REGLEMENT_PPR - dronne (s.d.)
+      page: 10
+      phrase: Les clôtures, à structure aérée sont autorisées, avec un muret ne devant
+        pas excéder 40 cm ou à plantations arbustives. Ces dispositions ne sont pas
+        applicables aux clôtures des piscines des particuliers et celles de certains
+        équipements publics ( station d’épuration, station de pompage d’eau potable
+        …etc) qui devront être conformes aux textes réglementaires en vigueur.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20120001
+        - REGLEMENT_PPR - dronne (s.d.)
+      page: 11
+      phrase: soit dans une citerne étanche située au-dessous du niveau de référence,
+        à condition d’être lestée ou arrimée de façon à résister aux effets de la
+        crue centennale ; les orifices de remplissage et les débouchés des tuyaux
+        évents devront dépasser au moins de 20 cm la cote de référence.
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -14,24 +56,43 @@ source:
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - 1- Biens et activités existants (p. 8)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 14)
+  - 1- Biens et activités existants (p. 23)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 29)
+  - 1- Biens et activités existants (p. 38)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 44)
+  - 1- Biens et activités existants (p. 53)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 59)
+  - 1- Biens et activités existants (p. 68)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 74)
+  - 1- Biens et activités existants (p. 83)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 89)
+  - 1- Biens et activités existants (p. 98)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 104)
+  - 1- Biens et activités existants (p. 113)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 119)
+  - 1- Biens et activités existants (p. 128)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 134)
+  - 1- Biens et activités existants (p. 143)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 149)
+  - 1- Biens et activités existants (p. 158)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 164)
+  - 1- Biens et activités existants (p. 174)
   - CHAPITRE V MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 179)
+  - 1- Biens et activités existants (p. 188)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 194)
+  - 1- Biens et activités existants (p. 203)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 209)
+  - 1- Biens et activités existants (p. 218)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 224)
+  - 1- Biens et activités existants (p. 233)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 239)
+  - 1- Biens et activités existants (p. 248)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 254)
+  - 1- Biens et activités existants (p. 263)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 269)
+  - 1- Biens et activités existants (p. 278)
   - CHAPITRE IV MESURES APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 284)
   controles: []
   ecarts: []
@@ -39,4 +100,4 @@ rapport_lecture:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T16:44:09+00:00'
+date_lecture: '2026-12-28T17:40:08+00:00'

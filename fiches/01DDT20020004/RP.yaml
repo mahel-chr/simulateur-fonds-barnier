@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT20020004
+  code_zone: RP
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR Reglement
+    PPRI Saint-Germain-les-Paroisses - 04/06/2002 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20020004/document/dd54a3f9-2847-4a8e-b248-31673904d526
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:14+00:00'

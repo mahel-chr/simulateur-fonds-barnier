@@ -1,0 +1,171 @@
+fiche:
+  id_gaspar: 86DDT20160001
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 27
+      phrase: Les piscines à usage privatif sous réserve qu’elles soient démontables
+        ou enterrées, réalisées sans exhaussement et entourées d’un balisage visible
+        permanent au- dessus de la cote projet* pour des raisons de sécurité en cas
+        de crue*. En cas d’installation* de piscines démontables, elles devront être
+        ancrées au sol de manière à résister à une crue*. Il pourra être réalisé un
+        abri piscine (dôme…) constitué d’une
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 42
+      phrase: 'Les extensions* des constructions existantes, à condition que : o le
+        premier plancher habitable pour les constructions à usage d’habitation soit
+        situé au – dessus de la cote projet*. o les parties de la construction situées
+        au-dessous de la cote projet* pourront être utilisées comme garage, annexe*
+        technique à l’habitation ou comme activité tertiaire (commerce, bureaux…).
+        Dans ce dernier cas, les mesures liées à'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 58
+      phrase: Un clapet anti-retour sera installé sur la canalisation d’évacuation
+        des eaux usées reliant le bâtiment au réseau collectif. La réalisation des
+        réseaux sur le terrain devra comporter des regards permettant une inspection
+        visuelle de l’état du réseau et une intervention éventuelle pour les déboucher.
+        Ces regards devront être équipés d’un tampon verrouillable pour éviter leur
+        éjection en cas de mise en pression du
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 59
+      phrase: D) les chaudières et les équipements* sous pression, ainsi que tous
+        les récipients contenant des hydrocarbures, ou du gaz, devront être protégés
+        contre l'inondation de référence.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 59
+      phrase: 'le stockage : le stockage des produits sensibles à l’eau, ainsi que
+        le stockage de quantités ou concentrations de produits polluants inférieures
+        aux normes minimales fixées pour leur autorisation ou déclaration au titre
+        de la législation sur les installations* classées, devront être réalisés dans
+        un récipient étanche, résistant à la crue de référence* et lestés ou fixés
+        pour qu’ils ne soient pas emportés par la'
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 61
+      phrase: 'Sont donc rendus obligatoires pour les propriétaires ou leurs groupements
+        : a) la réalisation d''un diagnostic de vulnérabilité* lorsqu’il concerne
+        :'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 62
+      phrase: Dans l'hypothèse où cette zone refuge* ne serait techniquement pas réalisable,
+        il appartient au propriétaire de la construction d'en informer la commune
+        ou l’EPCI en charge de l'établissement du Plan Communal ou Intercommunal de
+        Sauvegarde* qui, selon le cas, peut prévoir une évacuation du bâtiment en
+        cas de vigilance orange. c) un système d'obturation, temporaire ou permanent,
+        des ouvertures* dont tout ou partie se
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 62
+      phrase: Dans l'hypothèse où cette zone refuge* ne serait techniquement pas réalisable,
+        il appartient au propriétaire de la construction d'en informer la commune
+        ou l’EPCI en charge de l'établissement du Plan Communal ou Intercommunal de
+        Sauvegarde* qui, selon le cas, peut prévoir une évacuation du bâtiment en
+        cas de vigilance orange. c) un système d'obturation, temporaire ou permanent,
+        des ouvertures* dont tout ou partie se
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 62
+      phrase: Pour ces derniers, leur hauteur sera limitée à 80 cm. d) les gros équipements*
+        électriques et matériels sensibles à l'eau (tableau électrique, programmateur,
+        module de commande, centrale de ventilation, climatisation…) doivent être
+        placés à minima à la cote projet*. Ces travaux de réduction de la vulnérabilité*
+        sont obligatoires dans la limite du respect des normes (notamment électriques).
+        e) les citernes et aires
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+        Clain aval réglement sect CAGC (s.d.)
+      page: 62
+      phrase: Pour ces derniers, leur hauteur sera limitée à 80 cm. d) les gros équipements*
+        électriques et matériels sensibles à l'eau (tableau électrique, programmateur,
+        module de commande, centrale de ventilation, climatisation…) doivent être
+        placés à minima à la cote projet*. Ces travaux de réduction de la vulnérabilité*
+        sont obligatoires dans la limite du respect des normes (notamment électriques).
+        e) les citernes et aires
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 20240724-PPRI
+    Clain aval réglement sect CAGC (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/86DDT20160001/document/42db5180-8a6f-4df7-b4b5-8890709d7d45
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '2.2.2.1 Pour les biens et activités existants CONSTRUCTIONS EXISTANTES : (p.
+    24)'
+  - 2.3.2.1 Pour les biens et activités existants CONSTRUCTIONS EXISTANTES (p. 32)
+  - 2.5.2.1 Pour les biens et activités existants CONSTRUCTIONS EXISTANTES (p. 50)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.932
+validation: null
+date_lecture: '2026-12-28T17:44:53+00:00'

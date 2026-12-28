@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 01DDT20110002
+  code_zone: B2
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Reglement PPRI Thil - 17/06/2013 (s.d.)
+      page: 17
+      phrase: de toutes les installations comportant des dépôts de substances inflammables
+        ou toxiques qui relèvent de la législation des installations classées pour
+        la protection de l’environnement susceptibles de créer par danger d’explosion
+        ou d’émanation de produits nocifs des risques pour la santé ou la sécurité
+        des populations voisines et pour l’environnement. Concernant les stations­services,
+        il est considéré que seules
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Thil - 17/06/2013 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20110002/document/9ea8e6b3-118b-41ab-b07b-1e459ce36677
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5.2 Mesures de prévention, de protection et de sauvegarde (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.944
+validation: null
+date_lecture: '2026-12-28T17:45:19+00:00'

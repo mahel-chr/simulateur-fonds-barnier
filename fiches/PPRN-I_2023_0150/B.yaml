@@ -1,0 +1,95 @@
+fiche:
+  id_gaspar: PPRN-I_2023_0150
+  code_zone: B
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: 'Chaque commune ou groupement de communes devra assurer l’alimentation
+        en eau potable par temps de crue par l’une au moins des ressources disponibles
+        : mise hors d’eau et/ou étanchéification des têtes de puits, mise hors d’eau
+        des équipements sensibles (pompes, armoires électriques, systèmes de traitement…),'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Les réseaux électriques situés au-dessous de la cote de référence (sauf
+        alimentation étanche de pompe submersible) devront être dotés de dispositifs
+        de mise hors circuit automatique ou rétablis au-dessus de la cote de référence
+        Un dispositif manuel est également admis en cas d’occupation permanente des
+        locaux. La mise hors circuit devra être effective en cas de montée des eaux,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Les citernes, les cuves et les fosses devront être suffisamment enterrées
+        ou lestées ou surélevées pour résister à la crue de référence. L’orifice de
+        remplissage devra être situé au-dessus de la cote de référence. Les évents
+        devront être situés au moins un mètre au-dessus de la cote de référence. 2.Mesuresvisantàfaciliterlagestiondecrise
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Afin qu’ils ne constituent pas des pièges lorsqu’ils sont submergés,
+        les bassins (piscine, agrément, etc.), les fossés ou les dénivellations marquées,
+        quelle que soit la profondeur, doivent être signalés ou entourés de barrière
+        de manière efficace jusqu’à la cote de référence. 3.Mesuresvisantàréduirelavulnérabilitédesbiens
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: afin d’éviter le refoulement des eaux d’égouts, les canalisations d’évacuation
+        des eaux usées devront être équipées de clapets anti-retour automatiques.
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Dans le cadre de travaux de rénovation, d’aménagement ou suite à un
+        sinistre, les menuiseries, portes, fenêtres ainsi que tous les vantaux situés
+        au-dessous de la cote de référence devront être constitués soit avec des matériaux
+        peu sensibles à l’eau, soit avec des matériaux convenablement traités, 28/37
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2023_0150/document/660ec59c-38f8-4300-b029-9fa98d81dd84
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 4.1 Prescriptions rendues obligatoires par le PPRI (p. 26)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:53+00:00'

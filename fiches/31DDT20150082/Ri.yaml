@@ -1,0 +1,165 @@
+fiche:
+  id_gaspar: 31DDT20150082
+  code_zone: Ri
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: Implanter au même endroit ou dans une zone de moindre risque tout en
+        n’augmentant pas la vulnérabilité d’autres sites ou bâtiments (une étude d’ensemble
+        et des justifications sur l’impossibilité de localiser le bâtiment hors zone
+        à risque devront être fournies pour le démontrer). 3.2.4 L’extension limitée
+        des habitations Limiter l’emprise au sol à 20m². existantes Situer le premier
+        plancher au-dessus des PHEC (sauf
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: impossibilité fonctionnelle et présence d’un niveau refuge adapté).
+        3.2.4 L’extension des constructions annexes Placer les équipements sensibles
+        au-dessus des PHEC ou d’habitation (abri de jardins, garage, …) les protéger
+        par tout dispositif assurant l’étanchéité et les 3.2.5 Les travaux de démolition
+        de construction Ne pas augmenter la vulnérabilité d’autres sites ou bâtiments
+        (une étude d’ensemble devra être
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: impossibilité fonctionnelle et présence d’un niveau refuge adapté).
+        3.2.4 L’extension des constructions annexes Placer les équipements sensibles
+        au-dessus des PHEC ou d’habitation (abri de jardins, garage, …) les protéger
+        par tout dispositif assurant l’étanchéité et les 3.2.5 Les travaux de démolition
+        de construction Ne pas augmenter la vulnérabilité d’autres sites ou bâtiments
+        (une étude d’ensemble devra être
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: 'Sont obligatoires dans un délai de cinq ans à compter de la date d’approbation
+        du PPR : -la mise hors d’eau de tout stockage de produits dangereux. La liste
+        de ces produits est fixée par la nomenclature des installations classées et
+        la réglementation sanitaire départementale ; -la mise en place de dispositifs
+        visant à empêcher la dispersion d’objets ou de produits dangereux, polluants
+        ou flottants, tels que cuve à'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: 'Sont obligatoires dans un délai de cinq ans à compter de la date d’approbation
+        du PPR : -la mise hors d’eau de tout stockage de produits dangereux. La liste
+        de ces produits est fixée par la nomenclature des installations classées et
+        la réglementation sanitaire départementale ; -la mise en place de dispositifs
+        visant à empêcher la dispersion d’objets ou de produits dangereux, polluants
+        ou flottants, tels que cuve à'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: 'Est obligatoire dans un délai de deux ans à compter de l’approbation
+        du PPR : -la mise en place d’un système de balisage visible au-dessus de la
+        cote de référence pour les piscines existantes de particulier.'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Dans un délai de 2 ans à compter de l’approbation du PPR, les équipements
+        sensibles de télécommunication seront mis hors d’eau ou protégés contre les
+        crues et facilement accessibles en cas d’inondation par le gestionnaire. En
+        cas d’impossibilité à surélever ou protéger les équipements correspondants
+        vu les contraintes techniques, le gestionnaire devra réduire au maximum la
+        vulnérabilité de ses équipements et
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ;
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: pendant la période propice aux crues, il est recommandé d’assurer le
+        remplissage maximum des citernes enterrées afin de les lester ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150082/document/3a3368e5-2cce-4564-9c47-b22743fc3621
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 9)
+  - 3.2.12 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 11)
+  - 3.2 Constructions existantes (p. 13)
+  - 3.2 Constructions existantes (p. 15)
+  - 3.2.16 L’extension des habitations existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 16)
+  - 3.2 Constructions existantes (p. 20)
+  - 3.2.3 L’extension des habitations existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 20)
+  - 3.2.11 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 21)
+  - 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE ET RECOMMANDATIONS (p.
+    26)
+  - '4.1 Mesures de sauvegarde imposées à la commune : (p. 26)'
+  - 4.2 Mesures de prévention et de sauvegarde imposées aux gestionnaires des (p.
+    27)
+  - 4.3 Mesures de prévention imposées pour les biens et pour les activités existantes
+    en zone (p. 27)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    28)
+  - 4.5 Recommandations pour les biens et les activités existantes en zone inondable
+    (p. 28)
+  - 4.7 Mesures d’information préventive imposées au maire de la commune (p. 29)
+  controles:
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 20'
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 20'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:45+00:00'

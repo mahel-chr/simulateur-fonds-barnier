@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 57DDT20090004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/57DDT20090004/document/8de46294-cc08-4491-90c8-9a0b32269898
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 15 (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.941
+validation: null
+date_lecture: '2026-12-28T17:53:57+00:00'

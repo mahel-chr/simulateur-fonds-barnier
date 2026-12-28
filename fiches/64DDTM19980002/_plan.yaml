@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 64DDTM19980002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' Date Type de document Nom du document 14/10/2024 Règlement du PPR 64DDTM19980002
+    - REGLEMENT_PPR - Règlement PPRI Artix (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM19980002/document/0825ae8c-1ee4-4056-a911-456600b12f70
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:03+00:00'

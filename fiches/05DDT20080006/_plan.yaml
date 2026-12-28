@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 05DDT20080006
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 05DDT20080006
+    - REGLEMENT_PPR - Saint Etienne en Dévoluy (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/05DDT20080006/document/42c66c1d-4ba6-49d3-9d76-339c79fc6f2d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.938
+validation: null
+date_lecture: '2026-12-28T17:45:35+00:00'

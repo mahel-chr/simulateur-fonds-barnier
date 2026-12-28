@@ -1,0 +1,208 @@
+fiche:
+  id_gaspar: 25DREAL20130001
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Remarque : en application de l’article L.561-3 du code de l’environnement,
+        les études et travaux de prévention définis et rendues obligatoires par un
+        plan de prévention des risques naturels peuvent être subventionnés au titre
+        du fond de prévention des risques naturels majeurs. L’arrêté du 12 janvier
+        2005 fixe les modalités d’attribution des subventions (40% pour les biens
+        à usage d’habitation, 20% pour les biens à'
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Énoncé des mesures : ♦ Les constructions à usage d’habitation devront
+        comporter un espace « refuge » (cf glossaire), accessible de l’intérieur et
+        de l’extérieur. ♦ Les ouvertures telles que bouches d’aération, d’évacuations,
+        drains et vide sanitaire, situés sous la cote de référence, devront être équipés
+        de dispositifs bloquant les détritus et objets (en pratique des grilles fines).
+        ♦ Les dépôts extérieurs de'
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Énoncé des mesures : ♦ Les constructions à usage d’habitation devront
+        comporter un espace « refuge » (cf glossaire), accessible de l’intérieur et
+        de l’extérieur. ♦ Les ouvertures telles que bouches d’aération, d’évacuations,
+        drains et vide sanitaire, situés sous la cote de référence, devront être équipés
+        de dispositifs bloquant les détritus et objets (en pratique des grilles fines).
+        ♦ Les dépôts extérieurs de'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Énoncé des mesures : ♦ Les constructions à usage d’habitation devront
+        comporter un espace « refuge » (cf glossaire), accessible de l’intérieur et
+        de l’extérieur. ♦ Les ouvertures telles que bouches d’aération, d’évacuations,
+        drains et vide sanitaire, situés sous la cote de référence, devront être équipés
+        de dispositifs bloquant les détritus et objets (en pratique des grilles fines).
+        ♦ Les dépôts extérieurs de'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Énoncé des mesures : ♦ Les constructions à usage d’habitation devront
+        comporter un espace « refuge » (cf glossaire), accessible de l’intérieur et
+        de l’extérieur. ♦ Les ouvertures telles que bouches d’aération, d’évacuations,
+        drains et vide sanitaire, situés sous la cote de référence, devront être équipés
+        de dispositifs bloquant les détritus et objets (en pratique des grilles fines).
+        ♦ Les dépôts extérieurs de'
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Énoncé des mesures : ♦ Les constructions à usage d’habitation devront
+        comporter un espace « refuge » (cf glossaire), accessible de l’intérieur et
+        de l’extérieur. ♦ Les ouvertures telles que bouches d’aération, d’évacuations,
+        drains et vide sanitaire, situés sous la cote de référence, devront être équipés
+        de dispositifs bloquant les détritus et objets (en pratique des grilles fines).
+        ♦ Les dépôts extérieurs de'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: 'Énoncé des mesures : ♦ Les constructions à usage d’habitation devront
+        comporter un espace « refuge » (cf glossaire), accessible de l’intérieur et
+        de l’extérieur. ♦ Les ouvertures telles que bouches d’aération, d’évacuations,
+        drains et vide sanitaire, situés sous la cote de référence, devront être équipés
+        de dispositifs bloquant les détritus et objets (en pratique des grilles fines).
+        ♦ Les dépôts extérieurs de'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: ♦ Pour les constructions situées en secteurs d’aléas faible, ou moyen,
+        réaliser un diagnostic de vulnérabilité, tel que décrit à l’article 4.2.1.1
+        (le diagnostic n’ouvre pas droit à subvention dans ce cas). ♦ Rehausser les
+        planchers existants ou installer les planchers nouveaux au-dessus de la cote
+        de référence. ♦ Utiliser des isolants thermiques retenant faiblement l’eau
+        (type polystyrène extrudé), plutôt que des
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: 'Les opérations de remembrement doivent être mises en œuvre en tenant
+        compte de leurs effets induits sur les écoulements et ruissellements. Elles
+        doivent donc être accompagnées de mesures générales et particulières compensatoires.
+        5 RECOMMANDATIONS EN CAS DE CRUE Avant la crue : ♦ Installer les batardeaux,
+        occulter les ouvertures d’aération, fermer les clapets anti-retour sur les
+        canalisations d’eaux usées. ♦ Ouvrir'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: 'Les opérations de remembrement doivent être mises en œuvre en tenant
+        compte de leurs effets induits sur les écoulements et ruissellements. Elles
+        doivent donc être accompagnées de mesures générales et particulières compensatoires.
+        5 RECOMMANDATIONS EN CAS DE CRUE Avant la crue : ♦ Installer les batardeaux,
+        occulter les ouvertures d’aération, fermer les clapets anti-retour sur les
+        canalisations d’eaux usées. ♦ Ouvrir'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: 'Les opérations de remembrement doivent être mises en œuvre en tenant
+        compte de leurs effets induits sur les écoulements et ruissellements. Elles
+        doivent donc être accompagnées de mesures générales et particulières compensatoires.
+        5 RECOMMANDATIONS EN CAS DE CRUE Avant la crue : ♦ Installer les batardeaux,
+        occulter les ouvertures d’aération, fermer les clapets anti-retour sur les
+        canalisations d’eaux usées. ♦ Ouvrir'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: 'Les opérations de remembrement doivent être mises en œuvre en tenant
+        compte de leurs effets induits sur les écoulements et ruissellements. Elles
+        doivent donc être accompagnées de mesures générales et particulières compensatoires.
+        5 RECOMMANDATIONS EN CAS DE CRUE Avant la crue : ♦ Installer les batardeaux,
+        occulter les ouvertures d’aération, fermer les clapets anti-retour sur les
+        canalisations d’eaux usées. ♦ Ouvrir'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/25DREAL20130001/document/27f6d4fb-40ef-4fee-9013-0656ba3626ef
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.2.1 Mesures obligatoires (p. 16)
+  - 4.2.2.2 Mesures sur la construction en elle-même (p. 17)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 16'
+  - 'clapets_anti_retour/recommande : citation introuvable mot pour mot à la page
+    16'
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 16'
+  - 'mise_hors_eau_equipements/recommande : citation introuvable mot pour mot à la
+    page 16'
+  - 'balisage_piscines/recommande : citation introuvable mot pour mot à la page 16'
+  - 'ouvrants_occultation/recommande : citation introuvable mot pour mot à la page
+    16'
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 18'
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 18'
+  - 'clapets_anti_retour/obligatoire : citation introuvable mot pour mot à la page
+    18'
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 18'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'',
+    ''mise_hors_eau_equipements'', ''ouvrants_occultation'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:38+00:00'

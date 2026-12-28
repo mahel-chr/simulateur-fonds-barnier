@@ -1,0 +1,175 @@
+fiche:
+  id_gaspar: 86DDT20190002
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 22
+      phrase: Les piscines à usage privatif sous réserve qu’elles soient démontables
+        ou enterrées, réalisées sans exhaussement et entourées d’un balisage visible
+        permanent au- dessus de la cote projet* pour des raisons de sécurité en cas
+        de crue*. En cas PPRi de la Vienne section médiane – Règlement ZONE ROUGE
+        22/64 ZONE ROUGE d’installation* de piscines démontables, elles devront être
+        ancrées au sol de manière à résister à une
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 30
+      phrase: 'Les nouvelles constructions* et/ou la démolition/reconstruction* dans
+        le cadre d''un programme de renouvellement urbain* de bâtiments, à condition
+        que : ◦le premier plancher habitable pour les constructions* à usage d''habitation*
+        soit situé au-dessus de la cote projet*. ◦les parties situées au-dessous de
+        cette cote pourront être utilisées comme garage, annexe* technique à l''habitation*
+        ou comme activité tertiaire'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 51
+      phrase: 'les réseaux d''eau : un clapet anti-retour sera installé sur la canalisation
+        d’évacuation des eaux usées reliant le bâtiment au réseau collectif. La réalisation
+        des réseaux sur le terrain devra comporter des regards permettant une inspection
+        visuelle de l’état du réseau et une intervention éventuelle pour les déboucher.
+        Ces regards devront être équipés d’un tampon verrouillable pour éviter leur
+        éjection en cas de'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 52
+      phrase: 'les équipements* : ◦les matériels électriques, électroniques, micromécaniques
+        et appareils de chauffage, seront placés au-dessus de la cote projet*. ◦les
+        citernes enterrées seront lestées ou fixées ; les citernes extérieures seront
+        fixées au sol support, lestées et équipées de muret de protection à hauteur
+        de la cote projet*. ◦le mobilier d’extérieur, à l’exclusion du mobilier aisément
+        déplaçable, sera ancré ou'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 52
+      phrase: 'les équipements* : ◦les matériels électriques, électroniques, micromécaniques
+        et appareils de chauffage, seront placés au-dessus de la cote projet*. ◦les
+        citernes enterrées seront lestées ou fixées ; les citernes extérieures seront
+        fixées au sol support, lestées et équipées de muret de protection à hauteur
+        de la cote projet*. ◦le mobilier d’extérieur, à l’exclusion du mobilier aisément
+        déplaçable, sera ancré ou'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 52
+      phrase: 'le stockage : le stockage des produits sensibles à l’eau, ainsi que
+        le stockage de quantités ou concentrations de produits polluants inférieures
+        aux normes minimales fixées pour leur autorisation ou déclaration au titre
+        de la législation sur les installations classées, devront être réalisés dans
+        un récipient étanche, résistant à la crue* de référence* et lestés ou fixés
+        pour qu’ils ne soient pas emportés par la'
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 54
+      phrase: Le diagnostic de vulnérabilité* doit être transmis dans le délai de
+        5 ans suite à l’approbation du PPRi à l’autorité compétente en matière d’urbanisme
+        avec une copie au Préfet du département de la Vienne.
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 55
+      phrase: Dans l'hypothèse où cette zone refuge* ne serait techniquement pas réalisable,
+        il appartient au propriétaire de la construction* d'en informer la commune
+        ou l’EPCI en charge de l'établissement du Plan Communal ou Intercommunal de
+        Sauvegarde* qui, selon le cas, peut prévoir une évacuation du bâtiment en
+        cas de vigilance orange. 4.1.3 - Obturation, temporaire ou permanent, des
+        ouvertures Un système d'obturation,
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 55
+      phrase: Dans l'hypothèse où cette zone refuge* ne serait techniquement pas réalisable,
+        il appartient au propriétaire de la construction* d'en informer la commune
+        ou l’EPCI en charge de l'établissement du Plan Communal ou Intercommunal de
+        Sauvegarde* qui, selon le cas, peut prévoir une évacuation du bâtiment en
+        cas de vigilance orange. 4.1.3 - Obturation, temporaire ou permanent, des
+        ouvertures Un système d'obturation,
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+        - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+      page: 55
+      phrase: Dans l'hypothèse où cette zone refuge* ne serait techniquement pas réalisable,
+        il appartient au propriétaire de la construction* d'en informer la commune
+        ou l’EPCI en charge de l'établissement du Plan Communal ou Intercommunal de
+        Sauvegarde* qui, selon le cas, peut prévoir une évacuation du bâtiment en
+        cas de vigilance orange. 4.1.3 - Obturation, temporaire ou permanent, des
+        ouvertures Un système d'obturation,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ent Nom du document 14/10/2024 Règlement du PPR 86DDT20190002 - REGLEMENT_PPR
+    - 20250917_PPRI Vienne règlement sect GPCU (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/86DDT20190002/document/51beaefb-9c24-4982-bb8f-a48a243f7363
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2.2.1 Pour les biens et activités existants (p. 19)
+  - 2.3.2.1 Pour les biens et activités existants (p. 26)
+  - 2.4.2.1 Pour les biens et activités existants (p. 34)
+  - 2.5.2.1 Pour les biens et activités existants (p. 42)
+  controles:
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 22'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.984
+validation: null
+date_lecture: '2026-12-28T17:45:04+00:00'

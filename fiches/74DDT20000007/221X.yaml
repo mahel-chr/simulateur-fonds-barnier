@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 74DDT20000007
+  code_zone: 221X
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20000007/document/9da86d0b-765d-4971-9ef2-3d5cb6ea86cd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.975
+validation: null
+date_lecture: '2026-12-28T17:54:49+00:00'

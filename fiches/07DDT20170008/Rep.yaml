@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 07DDT20170008
+  code_zone: Rep
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 07DDT20170008
+    - REGLEMENT_PPR - Règlement du PPRi Aubenas (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/07DDT20170008/document/96d6c9d6-98f4-4b76-842a-824df386e15a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.951
+validation: null
+date_lecture: '2026-12-28T17:47:33+00:00'

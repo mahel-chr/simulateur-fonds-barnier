@@ -1,0 +1,186 @@
+fiche:
+  id_gaspar: 01DDT20120036
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 30
+      phrase: Mesures visant à améliorer la sécurité des personnes :̶ Les dispositifs
+        de coupure des réseaux techniques (électricité, eau, gaz) et les équipements
+        de chauffage électrique sont installés au-dessus de la cote de référence*.
+        Ces dispositifs sont automatiques dans le cas où l’occupation des locaux n'est
+        pas permanente. Le réseau électrique est descendant et séparatif par étage.̶
+        Les citernes, les cuves et les fosses
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 30
+      phrase: Mesures visant à améliorer la sécurité des personnes :̶ Les dispositifs
+        de coupure des réseaux techniques (électricité, eau, gaz) et les équipements
+        de chauffage électrique sont installés au-dessus de la cote de référence*.
+        Ces dispositifs sont automatiques dans le cas où l’occupation des locaux n'est
+        pas permanente. Le réseau électrique est descendant et séparatif par étage.̶
+        Les citernes, les cuves et les fosses
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 30
+      phrase: Mesures visant à faciliter la gestion de crise et le retour à la normale
+        :̶ Tout lieu de séjour est muni en façade sur le domaine public d’un ou plusieurs
+        points d’ancrage proche(s) d’une issue permettant l’évacuation des personnes
+        par les secours à l’aide d’embarcation, quel que soit le niveau atteint par
+        la crue jusqu’à la cote de référence*.̶ Afin qu’ils ne constituent pas des
+        pièges lorsqu’ils sont submergés,
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 30
+      phrase: Mesures visant à faciliter la gestion de crise et le retour à la normale
+        :̶ Tout lieu de séjour est muni en façade sur le domaine public d’un ou plusieurs
+        points d’ancrage proche(s) d’une issue permettant l’évacuation des personnes
+        par les secours à l’aide d’embarcation, quel que soit le niveau atteint par
+        la crue jusqu’à la cote de référence*.̶ Afin qu’ils ne constituent pas des
+        pièges lorsqu’ils sont submergés,
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 31
+      phrase: Mesures visant à réduire la vulnérabilité des biens :̶ Les équipements
+        électriques (sauf ceux liés à des ouvertures submersibles), électroniques,
+        micro- mécaniques et les appareils électroménagers sont placés au-dessus de
+        la cote de référence. En cas d’impossibilité technique, ils sont démontables,
+        et déplacés au-dessus de la cote de référence en cas de montée des eaux ou
+        d'absence prolongée. Leur installation est,
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 31
+      phrase: Mesures visant à réduire la vulnérabilité des biens :̶ Les équipements
+        électriques (sauf ceux liés à des ouvertures submersibles), électroniques,
+        micro- mécaniques et les appareils électroménagers sont placés au-dessus de
+        la cote de référence. En cas d’impossibilité technique, ils sont démontables,
+        et déplacés au-dessus de la cote de référence en cas de montée des eaux ou
+        d'absence prolongée. Leur installation est,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 31
+      phrase: Mesures visant à réduire la vulnérabilité des biens :̶ Les équipements
+        électriques (sauf ceux liés à des ouvertures submersibles), électroniques,
+        micro- mécaniques et les appareils électroménagers sont placés au-dessus de
+        la cote de référence. En cas d’impossibilité technique, ils sont démontables,
+        et déplacés au-dessus de la cote de référence en cas de montée des eaux ou
+        d'absence prolongée. Leur installation est,
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 31
+      phrase: Mesures visant à réduire la vulnérabilité des biens :̶ Les équipements
+        électriques (sauf ceux liés à des ouvertures submersibles), électroniques,
+        micro- mécaniques et les appareils électroménagers sont placés au-dessus de
+        la cote de référence. En cas d’impossibilité technique, ils sont démontables,
+        et déplacés au-dessus de la cote de référence en cas de montée des eaux ou
+        d'absence prolongée. Leur installation est,
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 31
+      phrase: 'Objectifs du diagnostic de vulnérabilité aux inondations demandé à
+        l’appui des demandes de subventions pour la réalisation des mesures listées
+        ci-dessus :̶ réunir le maximum d’informations sur l’aléa « inondation » local
+        : niveau maximum dans le bâtiment, pièces touchées, vitesse et mode d’entrée
+        de l’eau, modalités de l’alerte, etc. ;̶ faire le bilan des dégâts que peut
+        subir le bâtiment (dans sa structure, ses'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 36
+      phrase: 'Niveau refuge : plancher situé au-dessus de la cote altimétrique de
+        la crue de référence, et accessible par les occupants du lieu en cas d''aléa.
+        L''évacuation du bâtiment par le niveau refuge doit être rendue possible.'
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Reglement PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+      page: 36
+      phrase: 'Optimiser la cote du premier niveau d''une construction ou d''une installation
+        : le premier niveau de certaines constructions est toléré sous le niveau de
+        la cote de référence en raison de fortes contraintes architecturales, constructives
+        ou d''accessibilité. En effet, dans le Val de Saône, l''écart d''altitude
+        entre le terrain naturel et la cote de référence est souvent supérieur à 1
+        m et atteint plus de 5 m par'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR Reglement
+    PPRI Saint-Bernard / Trevoux - 27/02/2014 (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20120036/document/6483ea8c-17a0-42b8-a7a0-5c1b746bb34d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 13.3 Liste des mesures obligatoires en aléa inondation (p. 30)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.949
+validation: null
+date_lecture: '2026-12-28T17:45:05+00:00'

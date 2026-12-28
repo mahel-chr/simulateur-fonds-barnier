@@ -1,0 +1,83 @@
+fiche:
+  id_gaspar: 74DDT20130001
+  code_zone: 79X
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: 'MESURES SUR LES BIENS ET ACTIVITES EXISTANTS Règlement X et Zt Type
+        de zone : Torrentiel Zones à prescriptions fortes 1. Constructions, occupations
+        et utilisations du sol Mesures recommandées Installer des batardeaux (barrières
+        anti-inondation) sur les ouvertures exposées, afin de limiter ou de retarder
+        au maximum la pénétration de l’eau dans le bâtiment. En cas d’alerte, occulter
+        les bouches d’aération et de'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 37
+      phrase: 'Contrôle des objets dangereux ou polluants : le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30 KPa.'
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: 'Les terrassements en déblai et en remblai générateurs d’instabilités
+        de terrain seront soutenus par des ouvrages calculés pour reprendre la poussée
+        des terres. 2. Camping / Caravanage Pour chaque terrain aménagé, exposé à
+        un risque naturel prévisible : respect des prescriptions d’alerte, d’information
+        et d’évacuation prescrites par le maire ou, le cas échéant, par le préfet.
+        (article L 443-2 du Code de l’Urbanisme.)'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'Application des mesures définies par l’étude. 3. Camping / Caravanage
+        Pour chaque terrain aménagé, exposé à un risque naturel prévisible : respect
+        des prescriptions d’alerte, d’information et d’évacuation prescrites par le
+        maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de l’Urbanisme.)
+        MESURES SUR LES BIENS ET ACTIVITES EXISTANTS Règlements J et N Type de zone
+        : Torrentiel et ruissellement zones à'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20130001/document/b3364d70-7752-4a7c-9d16-2ab2748ee4e9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 11)
+  - 2.6.2 Les constructions existantes (p. 12)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 34)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 43)
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 40'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''batardeaux'',
+    ''mise_hors_eau_equipements'']'
+  tri:
+    nature: texte
+    part_lisible: 0.979
+validation: null
+date_lecture: '2026-12-28T17:55:05+00:00'

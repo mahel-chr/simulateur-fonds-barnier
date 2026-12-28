@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 73PREF19980020
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR 73PREF19980020 - NOTE_PRESENTAT_PPR
+    - Règlement inondation (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/73PREF19980020/document/15f9f0d1-d17d-4c73-b678-a188e8955f2e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:41+00:00'

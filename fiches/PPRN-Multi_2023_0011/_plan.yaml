@@ -1,0 +1,39 @@
+fiche:
+  id_gaspar: PPRN-Multi_2023_0011
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 158
+      phrase: 'Diminuer la vulnérabilité des réseaux : par exemple, pour les réseaux
+        électriques, mettre hors d’eau les postes moyenne et basse tensions ainsi
+        que les branchements et compteurs des particuliers ; pour les réseaux d’eau
+        potable, mettre hors d’eau des équipements sensibles (pompes, armoires électriques)
+        et assurer l’étanchéité des équipements.'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Multi_2023_0011/document/068f4d84-70cb-4490-b2a8-269d520177b1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre V Mesures sur les biens et activités existants (p. 157)
+  - Titre VI Mesures de prévention, de protection et de sauvegarde (p. 158)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''mise_hors_eau_electricite'',
+    ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 0.976
+validation: null
+date_lecture: '2026-12-28T18:02:25+00:00'

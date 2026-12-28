@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 01DDT19950008
+  code_zone: B
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Autre Reglement PPRmt Pougny - 20/12/1995 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT19950008/document/8b17440a-6bae-48eb-b3ff-abd46fb6e9a8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:13+00:00'

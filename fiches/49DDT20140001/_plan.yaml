@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 49DDT20140001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/49DDT20140001/document/0bdd2cf0-bb9b-4e84-adbc-3efa7ac0693c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre 3 Mesures de prévention, de protection et de sauvegarde (p. 1)
+  - Titre 4 Mesures sur les biens et activités existants (p. 2)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.923
+validation: null
+date_lecture: '2026-12-28T17:42:21+00:00'

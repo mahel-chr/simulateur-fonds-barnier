@@ -1,0 +1,54 @@
+fiche:
+  id_gaspar: 971DEAL20050006
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 971DEAL20050006
+        - REGLEMENT_PPR - règlement de VieuxFort (s.d.)
+      page: 44
+      phrase: Assurer la protection des dépôts existants d’objets ou de produits dangereux
+        ou polluants. * * * * *
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 971DEAL20050006
+    - REGLEMENT_PPR - règlement de VieuxFort (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/971DEAL20050006/document/180ca0f1-2da8-4856-b4bd-9be2b62b3a93
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE II Mesures sur les biens et activités existants…………………………. 19 (p. 0)
+  - CHAPITRE II Mesures sur les biens et activités existants :………………………… 28 (p. 0)
+  - 'Article 3-1 Mesures obligatoires : ……………………………………………. 29 (p. 0)'
+  - 'CHAPITRE II Mesures sur les biens et activités existants: ………………………….. 36 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : …………………………………………….. 37 (p. 0)'
+  - 'CHAPITRE II Mesures relatives aux biens et activités existants: …………………. 42 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : ……………………………………………... 43 (p. 0)'
+  - 3 Les mesures de prévention, de protection et de sauvegarde. (p. 14)
+  - 8.4 Mesures relatives aux biens et activités existants (p. 15)
+  - 8.5 Mesures de prévention, de protection et de sauvegarde (p. 16)
+  - CHAPITRE II MESURES RELATIVES AUX BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - CHAPITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 29)
+  - Article 3.1 Mesures obligatoires (p. 30)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 37)
+  - Article 3.1 Mesures obligatoires. (p. 38)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 43)
+  - Article 3.1 Mesures obligatoires. (p. 44)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.955
+validation: null
+date_lecture: '2026-12-28T17:57:44+00:00'

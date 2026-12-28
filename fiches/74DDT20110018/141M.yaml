@@ -1,0 +1,97 @@
+fiche:
+  id_gaspar: 74DDT20110018
+  code_zone: 141M
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'Règlement Xt, Xr Type de zone : Crue torrentielle ou ruissellement
+        et ravinement Prescriptions fortes 1. Constructions, occupations et utilisations
+        du sol Mesures obligatoires Dans un délai de 5 ans à compter de la date d’approbation
+        du présent PPRN, installer des batardeaux (barrières anti-inondation) afin
+        de limiter ou de retarder au maximum la pénétration de l’eau dans le bâtiment.
+        En cas d’alerte, occulter les'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: 'Règlements E Terrains hydromorphes Prescriptions faibles 1. Constructions,
+        occupations et utilisations du sol Mesures obliggatoires Dans un délai de
+        5 ans à compter de la date d’approbation du présent PPRN, sous la cote TN
+        + 0,5 ms, le bâtiment, s’il accueille une infrastructure essentielle à son
+        fonctionnement normal (chaudière, ascenseur…), sera pourvu d’une technique
+        de mise hors d’eau (exemple : pompe…).'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 45
+      phrase: 'Règlement F Terrains hydromorphes Prescriptions moyennes 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires Dans un délai de 5
+        ans à compter de la date d’approbation du présent PPRN, sous la cote TN +
+        0,8 ms, le bâtiment, s’il accueille une infrastructure essentielle à son fonctionnement
+        normal (chaudière, ascenseur…), sera pourvu d’une technique de mise hors d’eau
+        (exemple : pompe…) Dans un'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 48
+      phrase: 'Règlements I, et K Type de zone : Crue torrentielle, ruissellement
+        et inondation Prescriptions faibles 1. Constructions, occupations et utilisations
+        du sol Mesures recommandées Contrôle des objets flottants, dangereux ou polluants
+        : dans un délai de 2 ans à compter de la date d’approbation du présent PPRN,
+        les citernes à l’air libre seront amarrées à un massif de béton servant de
+        lest. Les citernes enterrées seront'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 49
+      phrase: 'Règlements J, J'', L et M Type de zone : Crue torrentielle, ruissellement
+        et inondation Prescriptions moyennes ou fortes 1. Constructions, occupations
+        et utilisations du sol Mesures obligatoires Contrôle des objets flottants,
+        dangereux ou polluants : dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPRN, les citernes à l’air libre seront amarrées à un massif de
+        béton servant de lest. Les citernes'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110018/document/29fbcbb4-acd0-41f9-adf2-a454e2dea454
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPRN ? (p. 15)
+  - 2.6.2 Les constructions existantes (p. 16)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 39)
+  - IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 50)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.982
+validation: null
+date_lecture: '2026-12-28T17:55:00+00:00'

@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 01DDT20030004
+  code_zone: R
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e de document Nom du document 14/10/2024 Règlement du PPR 01DDT20030004
+    - REGLEMENT_PPR - PPR Charnoz sur Ain_01/09/2005 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20030004/document/563ef28f-fe7b-4b8c-97d8-8da6840b7cbd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.3.1 Biens et activités existants (p. 6)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:14+00:00'

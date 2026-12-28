@@ -1,0 +1,80 @@
+fiche:
+  id_gaspar: 66DDTM20040009
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 66DDTM20040009 - REGLEMENT_PPR - Palau_del_Vidre (s.d.)
+      page: 16
+      phrase: Les extensions spatiales des campings ne doivent pas conduire à une
+        augmentation du nombre d’emplacements, chacun d’eux ne pouvant inclure qu’une
+        seule unité d’hébergement, d’une superficie maximale de 40 m². Aucune autre
+        structure (de type abri de jardin) ne pourra y être implantée. Elles devront
+        obligatoirement être accompagnées d’un espace refuge (défini ci-après), s'il
+        n'existe pas ou est insuffisant. Une
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 66DDTM20040009 - REGLEMENT_PPR - Palau_del_Vidre (s.d.)
+      page: 18
+      phrase: De même , des remblais peuvent être réalisés à cet usage sous réserve
+        qu'ils soient limités au strict nécessaire et positionnés hors des zones de
+        fort écoulement. 2. Réseaux Pour les constructions nouvelles et les nouveaux
+        projets sur l'existant, les branchements électriques devront se situer au
+        dessus de la côte de référence. Dans les parties situées en dessous de la
+        côte de référence, la distribution électrique
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 66DDTM20040009 - REGLEMENT_PPR - Palau_del_Vidre (s.d.)
+      page: 18
+      phrase: De même , des remblais peuvent être réalisés à cet usage sous réserve
+        qu'ils soient limités au strict nécessaire et positionnés hors des zones de
+        fort écoulement. 2. Réseaux Pour les constructions nouvelles et les nouveaux
+        projets sur l'existant, les branchements électriques devront se situer au
+        dessus de la côte de référence. Dans les parties situées en dessous de la
+        côte de référence, la distribution électrique
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    66DDTM20040009 - REGLEMENT_PPR - Palau_del_Vidre (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20040009/document/ea87da29-4e39-4a16-be8d-752739c64810
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 15)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 21)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 26)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 30)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 18'
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    18'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.951
+validation: null
+date_lecture: '2026-12-28T17:54:30+00:00'

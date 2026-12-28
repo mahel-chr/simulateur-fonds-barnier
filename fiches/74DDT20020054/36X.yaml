@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 74DDT20020054
+  code_zone: 36X
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20020054/document/33628aa0-e06f-4f91-b219-5ba837a37f10
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 8)
+  - 2.6.2 Les constructions existantes (p. 10)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 15)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.96
+validation: null
+date_lecture: '2026-12-28T17:54:53+00:00'

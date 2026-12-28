@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 66DDTM20140026
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20140026
+    - REGLEMENT_PPR - Saint_Michel_de_Llotes (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20140026/document/78b16c0d-8e13-4dde-85d3-4790fc71da9d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.958
+validation: null
+date_lecture: '2026-12-28T17:54:34+00:00'

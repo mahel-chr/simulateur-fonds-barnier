@@ -12,11 +12,12 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - 2 Dispositions applicables aux constructions existantes (p. 50)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 0.967
 validation: null
-date_lecture: '2026-12-28T16:44:04+00:00'
+date_lecture: '2026-12-28T17:40:04+00:00'

@@ -1,0 +1,41 @@
+fiche:
+  id_gaspar: 66DDTM20020002
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 66DDTM20020002 - REGLEMENT_PPR - Céret
+        (s.d.)
+      page: 26
+      phrase: 'réhabilitation de la citerne (Ci) attenante au site : curage et enlèvement
+        des arbres présents à proximité immédiate de la citerne, réparation du dispositif
+        de fermeture. ♦ Interdire le stationnement sur la voie d’accès au lotissement
+        des Hauts de Céret depuis la RD618. 4.3.2 Dans un délai de un an à compter
+        de la date de publication du présent arrêté ♦ Information de la population
+        exposée au risque :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 66DDTM20020002 - REGLEMENT_PPR - Céret (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20020002/document/a9dd9c0e-f6cf-4602-8ac7-b46dae1ccbf0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.3 Mesures obligatoires à la charge de la commune 26 (p. 3)
+  - 4.4 Mesures obligatoires à la charge des propriétaires 28 (p. 3)
+  - 4.3 Mesures obligatoires à la charge de la commune (p. 26)
+  - 4.4 Mesures obligatoires à la charge des propriétaires (p. 28)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.949
+validation: null
+date_lecture: '2026-12-28T17:54:28+00:00'

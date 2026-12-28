@@ -1,0 +1,96 @@
+fiche:
+  id_gaspar: 56DDTM20120001
+  code_zone: '*'
+  prescriptions:
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: les volets électriques sur les ouvrants doivent comprendre une option
+        ouverture manuelle sur au moins un ouvrant,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: les équipements tels que le compteur électrique, les réseaux électriques,
+        la chaudière, la cuve à fioul doivent être surélevés,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: les équipements tels que le compteur électrique, les réseaux électriques,
+        la chaudière, la cuve à fioul doivent être surélevés,
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: l’utilisation de matériaux et de revêtement hydrofuges ou peu sensibles
+        à l'eau pour les sols et les murs est demandée,
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: l’installation de clapets anti-retour sur les réseaux d'assainissement
+        est demandée,
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: les feuillures le long des ouvertures doivent être mises en place pour
+        accueillir des batardeaux en cas d'événement.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+      page: 16
+      phrase: De même, la création d'une zone refuge permettant la mise en sécurité
+        des habitants en cas de submersion est encouragée dans les constructions dont
+        le niveau de plancher est inférieur au niveau de référence (3,70 m NGF dans
+        la cuvette, 4,50 m ou 5,00 m NGF sur autres secteurs cf carte de zonage réglementaire).
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/56DDTM20120001/document/a521ce16-ec3a-4f3c-8000-ece83778552b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Chapitre 6 Réduction de la vulnérabilité (p. 16)
+  - Titre III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 18)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.909
+validation: null
+date_lecture: '2026-12-28T17:53:54+00:00'

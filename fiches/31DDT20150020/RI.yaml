@@ -1,0 +1,47 @@
+fiche:
+  id_gaspar: 31DDT20150020
+  code_zone: RI
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune:
+    fichier: Règlement du PPR (14/10/2024)
+    page: 10
+    phrase: permettant de réduire leur vulnérabilité. par création de logements supplémentaires.
+      33.13 |Le changement de destination et les Ne pas augmenter la population exposée
+      aménagements internes des constructions par création de logements supplémentaires.
+      existantes ne conduisant pas à la création Situer le premier plancher à l'étage
+      (sauf d'établissement sensible ou recevant du public, |impossibilité fonctionnelle
+      et
+  statut: a_relire
+  zones_exclues:
+  - RI
+  - RP
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150020/document/1efb6779-eea9-4b81-b4ff-5d02c8eb85ed
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 33.10 |L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 10)
+  - 33.12 |La surélévation des constructions existantes Ne pas augmenter la population
+    exposée (p. 10)
+  - 3.3 Constructions existantes (p. 15)
+  - 3.3.4 L'extension limitée des habitations existantes |Limiter l'emprise au sol
+    à 20m°. (p. 19)
+  - 3.3.2 L'extension des habitations existantes Situer le premier plancher habitable
+    au- (p. 26)
+  - 3.3.8 L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 26)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 19'
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 30'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''zone_refuge'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:55:24+00:00'

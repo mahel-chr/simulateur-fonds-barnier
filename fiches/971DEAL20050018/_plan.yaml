@@ -1,0 +1,65 @@
+fiche:
+  id_gaspar: 971DEAL20050018
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 22/01/2025 Note de présentation du PPR 971DEAL20050018 - NOTE_PRESENTAT_PPR
+        - règlement La Désirade (s.d.)
+      page: 53
+      phrase: Assurer la protection des dépôts existants d’objets ou de produits dangereux
+        ou polluants. ¾ Les cartes d’aléas n° E9 à E11 de l’atlas cartographique du
+        PPR indiquent la présence d’un aléa mouvement de terrain en masse faible au
+        niveau du quartier du Souffleur, avec une extension jusqu’à la ravine Cybelle
+        Le niveau d’aléa grand mouvement de terrain en masse est caractérisé par des
+        indices morphologiques
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR 971DEAL20050018 - NOTE_PRESENTAT_PPR
+    - règlement La Désirade (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/971DEAL20050018/document/a36561b7-74ec-4027-af8e-a92bc56f0c13
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE II Mesures sur les biens et activités existants…………………………. 19 (p. 0)
+  - CHAPITRE II Mesures sur les biens et activités existants :………………………… 29 (p. 0)
+  - 'Article 3-1 Mesures obligatoires : ……………………………………………. 30 (p. 0)'
+  - 'CHAPITRE II Mesures sur les biens et activités existants: ………………………….. 38 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : …………………………………………….. 39 (p. 0)'
+  - 'CHAPITRE II Mesures sur les biens et activités existants: …………………………. 45 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : …………………………………………….. 46 (p. 0)'
+  - 'CHAPITRE II Mesures relatives aux biens et activités existants: …………………. 51 (p.
+    0)'
+  - 'Article 3-1 Mesures obligatoires : ……………………………………………... 52 (p. 0)'
+  - 3 Les mesures de prévention, de protection et de sauvegarde. (p. 14)
+  - 8.4 Mesures relatives aux biens et activités existants (p. 15)
+  - 8.5 Mesures de prévention, de protection et de sauvegarde (p. 16)
+  - CHAPITRE II MESURES RELATIVES AUX BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - CHAPITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 29)
+  - Article 3.1 Mesures obligatoires (p. 30)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 39)
+  - Article 3.1 Mesures obligatoires. (p. 40)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 46)
+  - Article 3.1 Mesures obligatoires. (p. 47)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 52)
+  - Article 3.1 Mesures obligatoires. (p. 53)
+  controles:
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    53'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.963
+validation: null
+date_lecture: '2026-12-28T17:57:45+00:00'

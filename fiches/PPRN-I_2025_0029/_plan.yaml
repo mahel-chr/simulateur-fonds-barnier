@@ -1,0 +1,175 @@
+fiche:
+  id_gaspar: PPRN-I_2025_0029
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 39
+      phrase: assurer la protection par tous les moyens appropriés des dépôts existants
+        d’objets, de matériaux ou de produits dangereux ou polluants,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 39
+      phrase: arrimer les serres, les citernes et les cuves enterrées ou non,
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 39
+      phrase: matérialiser l’emprise des piscines et bassins.
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 43
+      phrase: 'Équiper les ouvertures des bâtiments implantés au niveau du terrain
+        naturel de dispositif anti-intrusion de l’eau (ex : batardeaux).'
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 43
+      phrase: Prévoir un dispositif de verrouillage des tampons et des regards de
+        visite des nouveaux réseaux et intégrer des clapets anti-retour.
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 46
+      phrase: Action de creuser due aux remous et aux tourbillons engendrés dans Affouiller
+        un courant d'eau butant sur un obstacle naturel (rive concave de méandre)
+        ou artificiel (pile de pont, ouvrage,etc…) Phénomène naturel d'occurrence
+        et d'intensité données. L'occurrence Aléa est la probabilité de survenue d'un
+        événement. L'intensité exprime l'importance du phénomène évaluée ou mesurée
+        par des paramètres physiques (hauteur
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 46
+      phrase: 'Ces accès doivent donc être : o praticables : avec un itinéraire situé
+        au-dessus de la CMHE (le terme CMHE est défini dans le glossaire) o suffisants
+        : leur nombre et leur gabarit doivent permettre une évacuation d’urgence rapide
+        de l’ensemble des personnes concernées sur le site, voire des biens stockés
+        (évacuation des produits dangereux si une telle procédure est prévue), ainsi
+        que l’intervention des services de'
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 49
+      phrase: identifier les facteurs de vulnérabilité des installations (ouvertures,
+        49/61 réseau électrique, chauffage, cloisons…),
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 59
+      phrase: Vulnérabilité Désigne la vulnérabilité d’un bien (construction, installation,
+        ouvrage) structurelle ou d’un projet, liée à sa conception, sa construction
+        ou son organisation. Il est possible de la diminuer en mettant en place les
+        mesures de mitigation définies par le présent règlement ou les mesures définies
+        par un diagnostic de vulnérabilité propre au projet. 59/61 Zone hors d’eau
+        La zone hors d’eau (dite aussi
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 59
+      phrase: Vulnérabilité Désigne la vulnérabilité d’un bien (construction, installation,
+        ouvrage) structurelle ou d’un projet, liée à sa conception, sa construction
+        ou son organisation. Il est possible de la diminuer en mettant en place les
+        mesures de mitigation définies par le présent règlement ou les mesures définies
+        par un diagnostic de vulnérabilité propre au projet. 59/61 Zone hors d’eau
+        La zone hors d’eau (dite aussi
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+        - REGLEMENT_PPR - Val_de_Cher (s.d.)
+      page: 60
+      phrase: Cette zone hors d’eau peut permettre également la mise hors d’eau de
+        certains équipements sensibles.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2025_0029
+    - REGLEMENT_PPR - Val_de_Cher (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2025_0029/document/41d5a00f-fb87-4d6e-be72-db957466d2c7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 Mesures de prévention, de protection et de sauvegarde, et (p. 39)
+  - Chapitre I Mesures obligatoires (p. 39)
+  - 3.1 Obligations imposées à tous les propriétaires et ayant-droits (p. 39)
+  - 3.2 Obligations imposées aux gestionnaires d’établissements recevant du public
+    (p. 39)
+  - 3.3 Obligations imposées aux gestionnaires de parcs de stationnement couverts
+    (p. 40)
+  - 3.4 Obligations imposées à tous les propriétaires (p. 40)
+  - 3.12 Réalisation des travaux obligatoires au-delà du seuil de 10 % de la valeur
+    (p. 43)
+  - 3.15 Réaménagement des bâtiments existants (p. 43)
+  controles:
+  - 'mise_hors_eau_electricite/recommande : citation introuvable mot pour mot à la
+    page 49'
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 59'
+  - 'diagnostic_vulnerabilite/obligatoire : citation introuvable mot pour mot à la
+    page 59'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''mise_hors_eau_electricite'']'
+  tri:
+    nature: texte
+    part_lisible: 0.984
+validation: null
+date_lecture: '2026-12-28T17:42:30+00:00'

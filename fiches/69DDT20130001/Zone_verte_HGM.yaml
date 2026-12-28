@@ -1,8 +1,97 @@
 fiche:
   id_gaspar: 69DDT20130001
   code_zone: Zone verte HGM
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 52
+      phrase: en zones urbanisées rouges, créer un niveau refuge ou une issue au dessus
+        de la cote pour l'évacuation,
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 52
+      phrase: les réseaux (gaz, téléphone, électricité) situés au-dessous de la cote
+        de référence ( sauf alimentation étanche de pompe submersible) devront être
+        dotés de dispositifs de mise hors circuit automatique ou rétablis au-dessus
+        de la cote de référence. Un dispositif manuel est également admis en cas d'occupation
+        permanente des locaux. La mise hors circuit devra être effective en cas de
+        montée des eaux,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 52
+      phrase: les citernes, les cuves et les fosses devront être suffisamment enterrées
+        ou lestées ou surélevées pour résister à la crue de référence. L'orifice de
+        remplissage devra être situé au-dessus de la cote de référence. Les évents
+        devront être situés au moins un mètre au-dessus de la cote de référence.
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 52
+      phrase: limiter selon la construction la pénétration de l'eau (par des systèmes
+        de protection fixes ou mobiles tels que batardeaux, sacs gonflables anti inondation,
+        etc...),
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 52
+      phrase: afin d'éviter le refoulement des eaux d’égouts, les canalisations d'évacuation
+        des eaux usées devront être équipées de clapets anti-retour automatiques,
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 53
+      phrase: faire réaliser une étude de diagnostic de vulnérabilité par rapport
+        aux inondations, concernant le bâti, les équipements, les matériels et le
+        fonctionnement de l'activité, puis mise en place des solutions préconisées
+        au vu du résultat de l'étude,
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 53
+      phrase: utiliser des matériaux hydrofuges pour l’isolation,
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 57
+      phrase: Aussi, dans le cas de petites cuvettes, rapidement remplies par les
+        écoulements, la cote du terrain naturel à prendre en compte est celle des
+        terrains environnants.
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -12,11 +101,15 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Titre III Mesures de prévention, de protection et de sauvegarde (p. 50)
+  - Titre IV Mesures sur les biens et activités existants (p. 52)
   controles: []
-  ecarts: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''materiaux_hydrofuges'',
+    ''produits_polluants'']'
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T16:43:59+00:00'
+date_lecture: '2026-12-28T17:39:59+00:00'

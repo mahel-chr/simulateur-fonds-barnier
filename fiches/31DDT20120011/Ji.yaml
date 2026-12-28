@@ -1,0 +1,114 @@
+fiche:
+  id_gaspar: 31DDT20120011
+  code_zone: Ji
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+        - REGLEMENT_PPR - Aigrefeuille (s.d.)
+      page: 20
+      phrase: la mise hors d’eau de tout stockage de produits dangereux. La liste
+        de ces produits est fixée par la nomenclature des installations classées et
+        la réglementation sanitaire départementale.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+        - REGLEMENT_PPR - Aigrefeuille (s.d.)
+      page: 20
+      phrase: la mise en place de dispositifs visant à empêcher la dispersion d’objets
+        ou de produits dangereux, polluants ou flottants, tels que cuve à gaz ou mazout
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+        - REGLEMENT_PPR - Aigrefeuille (s.d.)
+      page: 21
+      phrase: Dans un délai de 2 ans à compter de l’approbation du PPR, les équipements
+        sensibles de télécommunication seront mis hors d’eau ou protégés contre les
+        crues et facilement accessibles en cas d’inondation par le gestionnaire. En
+        cas d’impossibilité à surélever ou protéger les équipements correspondants
+        vu les contraintes techniques, le gestionnaire devra réduire au maximum la
+        vulnérabilité de ses équipements et
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+        - REGLEMENT_PPR - Aigrefeuille (s.d.)
+      page: 21
+      phrase: Installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+        - REGLEMENT_PPR - Aigrefeuille (s.d.)
+      page: 21
+      phrase: pendant la période propice aux crues, il est recommandé d’assurer le
+        remplissage maximum des citernes enterrées afin de les lester.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+        - REGLEMENT_PPR - Aigrefeuille (s.d.)
+      page: 21
+      phrase: 'En outre, il est recommandé aux habitants des zones inondables, quel
+        que soit le niveau de l’aléa, d’examiner toutes les possibilités de mise hors
+        d’eau rapide des équipements sensibles. 4.6. Mesures d’intérêt collectif :
+        Responsabilité et recommandations liées à l’entretien des cours d’eau a) Responsabilités
+        en matière d''entretien des cours d''eau et des berges Pour la Saune (cours
+        d''eau non domanial) et ses'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120011
+    - REGLEMENT_PPR - Aigrefeuille (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20120011/document/250acf2e-6f0e-44d9-85e7-883d35d58de5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 12)
+  - 3.2 Constructions existantes (p. 17)
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE ET RECOMMANDATIONS (p.
+    19)
+  - 4.1 Mesures de sauvegarde imposées à la commune (p. 19)
+  - 4.2 Mesures de prévention et de sauvegarde imposées aux gestionnaires des établissements
+    (p. 20)
+  - 4.3 Mesures de prévention imposées pour les biens et pour les activités existantes
+    en zone inondable (p. 20)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    21)
+  - 4.5 Recommandations pour les biens et les activités existantes en zone inondable
+    (p. 21)
+  - 4.7 Mesures d’information préventive imposées au maire de la commune (p. 22)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:28+00:00'

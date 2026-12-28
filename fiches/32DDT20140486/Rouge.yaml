@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 32DDT20140486
+  code_zone: Rouge
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 32DDT20140486 - REGLEMENT_PPR - règlement_PPRI_Castillon_massas
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/32DDT20140486/document/f1bc9562-7beb-4adb-80bf-ca0dc031ecf0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.86
+validation: null
+date_lecture: '2026-12-28T17:51:06+00:00'

@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 02DDT20070021
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/02DDT20070021/document/923fde2f-7254-4c12-9c6f-496edef87b1a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 5 Prescriptions et mesures obligatoires (p. 0)
+  - Article 5.1 Prescriptions et mesures obligatoires sur les bâtiments (p. 21)
+  - Article 5.2 Mesures de prévention, de protection et de sauvegarde (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.939
+validation: null
+date_lecture: '2026-12-28T17:44:34+00:00'

@@ -12,11 +12,14 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article 2-1-2 Prescriptions applicables aux biens et activités existants (p. 9)
+  - Article 2-2-2 Prescriptions applicables aux biens et activités existants (p. 11)
+  - Article 3-2 Dispositions applicables aux biens et activités existants (p. 16)
   controles: []
   ecarts: []
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T16:41:06+00:00'
+date_lecture: '2026-12-28T17:39:37+00:00'

@@ -1,0 +1,75 @@
+fiche:
+  id_gaspar: 44DDTM20080006
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 49
+      phrase: 'Etude relative à l’exposition au risque d’inondation de l’ensemble
+        du réseau électrique :'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 50
+      phrase: Dans un délai de 5 ans à compter de l'approbation du PPR, les équipements
+        sensibles de télécommunication doivent être mis hors d'eau ou protégés contre
+        les crues par le gestionnaire. En cas d'impossibilité de surélever ou de protéger
+        ces équipements au regard de contraintes techniques, le gestionnaire doit
+        réduire au maximum leur vulnérabilité et prévenir au mieux les conséquences
+        de l'inondation sur le
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 51
+      phrase: il est recommandé de mettre en place des dispositifs adaptés (tels que
+        clapets anti-retour par exemple) sur les réseaux d'assainissement eaux usées
+        et eaux pluviales le cas échéant afin de prévenir tout risque de remontée
+        des eaux de crues vers les bâtiments existants ;
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 51
+      phrase: il est recommandé de positionner les équipements sensibles ou vulnérables
+        au-dessus de la cote de l'aléa de référence ou de les protéger par tout dispositif
+        assurant l'étanchéité ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/44DDTM20080006/document/6e0a8a53-243a-41a5-9465-aa1031e06fc1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Chapitre II Mesures obligatoires (p. 0)
+  - Article 5 Mesures imposées aux gestionnaires des réseaux publics ou collectifs
+    (p. 49)
+  - Article 6 Mesures obligatoires en matière d'entretien des cours d'eau (p. 50)
+  - Article 1 Recommandations pour les biens et activités existants à la date d'approbation
+    du PPR (p. 51)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:23+00:00'

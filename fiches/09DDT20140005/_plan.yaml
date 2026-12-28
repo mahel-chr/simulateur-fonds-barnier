@@ -1,0 +1,138 @@
+fiche:
+  id_gaspar: 09DDT20140005
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: III.1.1. Bâti existant (sans changement d’usage qui conduirait à la
+        création de surface habitable) ➢ Les planchers des surfaces utilisables devront
+        être situés au-dessus de la côte de référence sauf impossibilité fonctionnelle
+        dûment justifiée ; ➢ pas de nouvelle ouverture en dessous de la hauteur de
+        référence mais possibilité entre le niveau du terrain naturel et la hauteur
+        de référence d'un cuvelage étanche ou
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: III.1.1. Bâti existant (sans changement d’usage qui conduirait à la
+        création de surface habitable) ➢ Les planchers des surfaces utilisables devront
+        être situés au-dessus de la côte de référence sauf impossibilité fonctionnelle
+        dûment justifiée ; ➢ pas de nouvelle ouverture en dessous de la hauteur de
+        référence mais possibilité entre le niveau du terrain naturel et la hauteur
+        de référence d'un cuvelage étanche ou
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: en cas de reconstruction d'un bâtiment ou de changement d’affectation,
+        le RESI pourra être dépassé à concurrence du RESI de la construction existante
+        à la date d’opposabilité du présent plan ; les autres prescriptions ci-dessous
+        sont toutefois applicables ; ➢ les constructions nouvelles devront présenter
+        leur plus petite dimension à la direction de l’écoulement principal ; ➢ les
+        accès doivent être reportés sur les
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: en cas de reconstruction d'un bâtiment ou de changement d’affectation,
+        le RESI pourra être dépassé à concurrence du RESI de la construction existante
+        à la date d’opposabilité du présent plan ; les autres prescriptions ci-dessous
+        sont toutefois applicables ; ➢ les constructions nouvelles devront présenter
+        leur plus petite dimension à la direction de l’écoulement principal ; ➢ les
+        accès doivent être reportés sur les
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: en cas de reconstruction d'un bâtiment ou de changement d’affectation,
+        le RESI pourra être dépassé à concurrence du RESI de la construction existante
+        à la date d’opposabilité du présent plan ; les autres prescriptions ci-dessous
+        sont toutefois applicables ; ➢ les constructions nouvelles devront présenter
+        leur plus petite dimension à la direction de l’écoulement principal ; ➢ les
+        accès doivent être reportés sur les
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 36
+      phrase: III.1.3. Autres Prescriptions applicables ➢ Entretien régulier des fossés
+        et des réseaux d’évacuation des eaux pluviales ; ➢ perméabilité à au moins
+        80 % des clôtures s'opposant à l'écoulement des eaux et suppression des obstacles
+        au retour des eaux de débordement vers le cours d'eau ; ➢ entretien et protection
+        de la ripisylve des berges du cours d'eau ; ➢ maintien en état de propreté
+        du lit du cours d'eau ; ➢
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/09DDT20140005/document/9c7de7c2-44e9-4992-8433-fd8c807200b0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 2 Mesures de prévention, de protection et de sauvegarde générale 10 (p.
+    3)
+  - CHAPITRE 2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE GENERALE (p.
+    12)
+  - '6 les changements de destination ou d’usage des constructions existantes (ex
+    : habitation (p. 32)'
+  - 8 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 32)
+  - '6 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 37)'
+  - 8 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 37)
+  - '7 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 42)'
+  - 9 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments dits (p. 42)
+  - '7 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 47)'
+  - 9 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments dits (p. 47)
+  - '6 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 53)'
+  - 8 les extensions de bâtiments existants quels qu’ils soient (extensions des aires
+    pour gens (p. 53)
+  - '6 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 58)'
+  - '7 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 62)'
+  - '5 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 65)'
+  - 7 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments (p. 65)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.847
+validation: null
+date_lecture: '2026-12-28T17:47:50+00:00'

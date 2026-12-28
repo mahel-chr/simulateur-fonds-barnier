@@ -1,0 +1,69 @@
+fiche:
+  id_gaspar: 74DDT20070008
+  code_zone: 92D
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: 'REGLEMENT X et Zt Type de zone : Torrentiel MESURES SUR LES BIENS ET
+        ACTIVITÉS EXISTANTS 1. Constructions, occupations et utilisations du sol Mesures
+        recommandées Installer des batardeaux (barrières anti-inondation) sur les
+        ouvertures exposées, afin de limiter ou de retarder au maximum la pénétration
+        de l’eau dans le bâtiment. En cas d’alerte, occulter les bouches d’aération
+        et de ventilation, les trappes d’accès au'
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 49
+      phrase: 'Contrôle des objets dangereux ou polluants : le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30 KPa.'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 51
+      phrase: 'Application des mesures définies par l’étude. 3. Camping / Caravanage
+        Pour chaque terrain aménagé, exposé à un risque naturel prévisible : respect
+        des prescriptions d’alerte, d’information et d’évacuation prescrites par le
+        maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de l’Urbanisme.)
+        REGLEMENTS I et L Type de zone : Torrentiel et inondation MESURES SUR LES
+        BIENS ET ACTIVITÉS EXISTANTS 1.'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20070008/document/9cfb5039-bccf-4a66-ac3d-7d4dd8e7d202
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 13)
+  - 2.6.2 Les constructions existantes (p. 15)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 43)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 55)
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 51'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''batardeaux'',
+    ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:54+00:00'

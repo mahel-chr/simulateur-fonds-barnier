@@ -1,0 +1,162 @@
+fiche:
+  id_gaspar: 11DDTM20120039
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 51
+      phrase: 'Concernant les biens locatifs : le propriétaire doit réaliser une information
+        spécifique du risque et des mesures auprès de ses locataires. Un affichage
+        permanent du caractère inondable du logement doit être Titremis en place :
+        mesures à prendre en cas d’inondation (pose des batardeaux par exemple), identification
+        de la zone refuge, numéros d’urgence… Concernant les résidences secondaires
+        : les mesures détaillées'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 51
+      phrase: 'Concernant les biens locatifs : le propriétaire doit réaliser une information
+        spécifique du risque et des mesures auprès de ses locataires. Un affichage
+        permanent du caractère inondable du logement doit être Titremis en place :
+        mesures à prendre en cas d’inondation (pose des batardeaux par exemple), identification
+        de la zone refuge, numéros d’urgence… Concernant les résidences secondaires
+        : les mesures détaillées'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 52
+      phrase: 'Priorité n°2 : REDUIRE LES ENTREES D’EAU DANS LE BIEN → Obturation
+        amovible ou définitive des ouvrants des constructions et, le cas échéant,
+        création d’ouvrants équivalents sur les façades non exposées.'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 52
+      phrase: 'Cette mesure concerne notamment l’installation de batardeaux, de portes
+        étanches, de volets étanches … La hauteur recommandée pour les batardeaux
+        est de 0,80 m afin de permettre leur franchissement par les secours et de
+        ne pas mettre en péril la stabilité de la construction. → Traitement imperméable
+        pérenne des voies d’eau provenant des fissures ou des réseaux : notamment
+        colmatage des fissures pénétrantes (fissures'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 52
+      phrase: 'Règlement PPRL de Leucate 52 Juillet 2021 Priorité n°3 : FACILITER
+        LE TRAVAIL DES SECOURS → Acquisition et installation de dispositifs de matérialisation
+        des emprises des piscines.'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 53
+      phrase: 'III→ Déplacement hors de la zone inondable ou mise hors d’eau (au moins
+        20 cm au-dessus de la cote 2,60m NGF correspondant à l’aléa 2100) des cuves
+        d’hydrocarbures et des cuves de stockage d’eau ou ancrage et étanchéification
+        des cuves d’hydrocarbures et des cuves destockage d’eau. Titre Priorité n°4
+        : LIMITER LES DEGATS → Déplacement hors de la zone inondable ou mise hors
+        d’eau (au moins 20 cm au-dessus de la cote'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 53
+      phrase: 'III→ Déplacement hors de la zone inondable ou mise hors d’eau (au moins
+        20 cm au-dessus de la cote 2,60m NGF correspondant à l’aléa 2100) des cuves
+        d’hydrocarbures et des cuves de stockage d’eau ou ancrage et étanchéification
+        des cuves d’hydrocarbures et des cuves destockage d’eau. Titre Priorité n°4
+        : LIMITER LES DEGATS → Déplacement hors de la zone inondable ou mise hors
+        d’eau (au moins 20 cm au-dessus de la cote'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 55
+      phrase: Le dimensionnement de l’espace-refuge est adapté aux nombres d’employés
+        de la structure et à la capacité d’accueil du public. III En complément, les
+        mesures spécifiques ci-dessous sont rendues obligatoires afin de limiter les
+        dégâts :→ Déplacement pérenne hors de la zone inondable Titre Pour les équipements
+        tels que compresseurs, groupes électrogènes, machines, citernes, cuves de
+        produits polluants ou dangereux,
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 55
+      phrase: Le dimensionnement de l’espace-refuge est adapté aux nombres d’employés
+        de la structure et à la capacité d’accueil du public. III En complément, les
+        mesures spécifiques ci-dessous sont rendues obligatoires afin de limiter les
+        dégâts :→ Déplacement pérenne hors de la zone inondable Titre Pour les équipements
+        tels que compresseurs, groupes électrogènes, machines, citernes, cuves de
+        produits polluants ou dangereux,
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+      page: 56
+      phrase: II .5 - Camping et parc résidentiel de loisirs (PRL) Les mesures suivantes
+        sont obligatoires. → Réaliser un diagnostic de vulnérabilité. → Identifier
+        et aménager un espace-refuge pour la capacité maximale d’accueil du camping.
+        → Acquisition et installation de dispositifs d’ancrage, de limitation des
+        déplacements par flottaison ou destinés à empêcher la flottaison, pour les
+        habitations légères de loisirs et les
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20120039/document/073cc99d-dca7-450b-879d-caf51d186fd4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article I Mesures de prévention, de protection et de sauvegarde (p. 49)
+  - Article II Mesures sur les activités et biens existants (p. 50)
+  - 2 Travaux obligatoires de réduction de la vulnérabilité (p. 51)
+  - 3 Travaux obligatoires de réduction de la vulnérabilité (p. 55)
+  - 3 Travaux obligatoires de réduction de la vulnérabilité (p. 55)
+  controles:
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 52'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.935
+validation: null
+date_lecture: '2026-12-28T17:48:05+00:00'

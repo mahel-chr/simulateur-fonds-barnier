@@ -1,0 +1,145 @@
+fiche:
+  id_gaspar: 11DDTM20050014
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: SUBMERSION EXTERIEURE SUBMERSION INTERIEURE Dispositions à prendre Hauteur
+        de submersion sur terrain Hauteur de submersion naturel (htn) sur le plancher
+        existant (hp) 0,50 m < htn < 1m hp < 0,40 Refuge ou batardeau 0,50 m < htn
+        <1m hp > 0,40 Refuge impératif* hm > ou = à 1 m hp < 0,30 Refuge ou batardeau
+        hm > ou = à 1 m hp > 0,30 Refuge impératif* * L’exigibilité des refuges est
+        dépendante à la fois du niveau d’eau
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: SUBMERSION EXTERIEURE SUBMERSION INTERIEURE Dispositions à prendre Hauteur
+        de submersion sur terrain Hauteur de submersion naturel (htn) sur le plancher
+        existant (hp) 0,50 m < htn < 1m hp < 0,40 Refuge ou batardeau 0,50 m < htn
+        <1m hp > 0,40 Refuge impératif* hm > ou = à 1 m hp < 0,30 Refuge ou batardeau
+        hm > ou = à 1 m hp > 0,30 Refuge impératif* * L’exigibilité des refuges est
+        dépendante à la fois du niveau d’eau
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: En cas d’impossibilité technique ou/et économique des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers). arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+        différencier les parties
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: En cas d’impossibilité technique ou/et économique des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers). arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+        différencier les parties
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: En cas d’impossibilité technique ou/et économique des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers). arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+        différencier les parties
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: En cas d’impossibilité technique ou/et économique des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers). arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+        différencier les parties
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: En cas d’impossibilité technique ou/et économique des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers). arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+        différencier les parties
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+        - REGLEMENT_PPR - Rouffiac (s.d.)
+      page: 17
+      phrase: En cas d’impossibilité technique ou/et économique des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers). arrimer les cuves et
+        bouteilles d’hydrocarbures à défaut de pouvoir les relocaliser hors zone inondable,
+        différencier les parties
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20050014
+    - REGLEMENT_PPR - Rouffiac (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20050014/document/9826a16d-992c-4262-af4b-8d3cf2d9b8b9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I Mesures de prévention, de protection et de sauvegarde qui doivent être prises
+    par les (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.931
+validation: null
+date_lecture: '2026-12-28T17:48:03+00:00'

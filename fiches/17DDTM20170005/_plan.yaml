@@ -1,0 +1,44 @@
+fiche:
+  id_gaspar: 17DDTM20170005
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 14/10/2024 Règlement du PPR 17DDTM20170005 - REGLEMENT_PPR - Port_des_Barques
+        (s.d.)
+      page: 120
+      phrase: DIRECTION DÉPARTEMENTALE DES TERRITOIRES ET DE LA MER DE CHARENTE-MARITIME
+        PPRN DE LA COMMUNE DE PORT-DES-BARQUES - RÈGLEMENT ➢les circuits électriques,
+        téléphoniques et informatiques de l’ensemble des établissements recevant du
+        public (ERP) situés en zones à caractère inconstructible sur la carte réglementaire
+        du PPRN (Rs1, Rs2, Rs3) devront être mis hors atteinte de l’eau au regard
+        de la cote de référence long
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 17DDTM20170005 - REGLEMENT_PPR - Port_des_Barques
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/17DDTM20170005/document/888c0281-b117-418d-b70d-8429c2aec1b6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 118)
+  - 5.1 Ces mesures obligatoires dans les délais indiqués visent à réduire l’impact
+    d’un phénomène sur les (p. 118)
+  - 5.2 Mesures de prévention (p. 118)
+  - 5.4 Mesures de protection (p. 120)
+  - 5.5 Mesures de sauvegarde (p. 121)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:49:28+00:00'

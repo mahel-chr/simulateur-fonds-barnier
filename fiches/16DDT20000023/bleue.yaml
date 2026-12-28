@@ -1,0 +1,56 @@
+fiche:
+  id_gaspar: 16DDT20000023
+  code_zone: bleue
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ' Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20000023
+        - REGLEMENT_PPR - PPRI Vallée de la Tardoire (s.d.)'
+      page: 58
+      phrase: − mise hors d’eau de tout stockage de produits dangereux. La liste de
+        ces produits est fixée par la nomenclature des installations classées et la
+        réglementation sanitaire départementale ; − installation de dispositifs (obturation
+        des ouvertures, relèvement des seuils...) destinés à assurer l’étanchéité
+        des parties de bâtiment situées sous la côte de référence. Cette mesure s’applique
+        aux bâtiments hébergeant un
+  - mesure: ouvrants_occultation
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ' Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20000023
+        - REGLEMENT_PPR - PPRI Vallée de la Tardoire (s.d.)'
+      page: 58
+      phrase: − mise hors d’eau de tout stockage de produits dangereux. La liste de
+        ces produits est fixée par la nomenclature des installations classées et la
+        réglementation sanitaire départementale ; − installation de dispositifs (obturation
+        des ouvertures, relèvement des seuils...) destinés à assurer l’étanchéité
+        des parties de bâtiment situées sous la côte de référence. Cette mesure s’applique
+        aux bâtiments hébergeant un
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20000023
+    - REGLEMENT_PPR - PPRI Vallée de la Tardoire (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/16DDT20000023/document/bdc059aa-1def-4648-9c0e-f75010bffee5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 13)
+  - 5 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 58)
+  - 1 Réduction de la vulnérabilité des biens et activités existants (p. 58)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.847
+validation: null
+date_lecture: '2026-12-28T17:42:07+00:00'

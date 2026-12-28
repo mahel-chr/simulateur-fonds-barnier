@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: PPRN-Mvt_2022_0004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR PPRN-Mvt_2022_0004 - REGLEMENT_PPR - bajamont
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Mvt_2022_0004/document/f2409a73-2b7d-4326-be18-3468b3f1f596
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 31)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.947
+validation: null
+date_lecture: '2026-12-28T18:02:30+00:00'

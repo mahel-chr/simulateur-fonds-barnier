@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 31DDT20150034
+  code_zone: Contrainte faible hors zone urbanisée
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20150034
+    - REGLEMENT_PPR - La_Magdelaine (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150034/document/6890409a-61bb-469a-97e1-aa97dd59101b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:00:28+00:00'

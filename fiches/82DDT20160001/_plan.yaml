@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 82DDT20160001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/82DDT20160001/document/ed8ab09d-2b97-4523-8a73-9ce272f31521
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 3-2 Dispositions applicables aux biens et activités existants (p. 0)
+  - Article 2-13-2 Prescriptions applicables aux biens et activités existants (p.
+    0)
+  - Article 3-2 Dispositions applicables aux biens et activités existants (p. 34)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:55:12+00:00'

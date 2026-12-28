@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: PPRN-Mvt_2024_0005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR PPRN-Mvt_2024_0005 - REGLEMENT_PPR - Agen Ermitage
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Mvt_2024_0005/document/8e0ee31d-3ac2-43f4-8723-2fe7b8cdcb8d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 32)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.974
+validation: null
+date_lecture: '2026-12-28T18:02:32+00:00'

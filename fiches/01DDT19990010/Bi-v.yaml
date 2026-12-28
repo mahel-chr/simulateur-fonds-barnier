@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT19990010
+  code_zone: Bi-v
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Toussieux - 26/01/2006 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT19990010/document/a8f6a1fb-a67b-476b-958d-e997f6602118
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5.2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 22)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:14+00:00'

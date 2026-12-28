@@ -1,7 +1,21 @@
 fiche:
   id_gaspar: 74DDT20110031
   code_zone: 30D I
-  prescriptions: []
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 74191D+I.pdf
+      page: 7
+      phrase: 'Les terrassements en déblai et en remblai générateurs d’instabilités
+        de terrain seront soutenus par des ouvrages calculés pour reprendre la poussée
+        des terres. 2. Camping / Caravanage Pour chaque terrain aménagé, exposé à
+        un risque naturel prévisible : respect des prescriptions d’alerte, d’information
+        et d’évacuation prescrites par le maire ou, le cas échéant, par le préfet.
+        (article L 443-2 du Code de l’Urbanisme.)'
   aucune_obligation: true
   citation_aucune: null
   statut: a_relire
@@ -9,14 +23,15 @@ fiche:
 source:
   fichier: 74191D+I.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110031_REG/74191D+I.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article 5 Réglementations des biens et activités existants (p. 6)
   controles: []
-  ecarts: []
-
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
   tri:
     nature: mixte
     part_lisible: 0.875
 validation: null
-date_lecture: '2026-12-28T15:51:00+00:00'
+date_lecture: '2026-12-28T17:39:21+00:00'

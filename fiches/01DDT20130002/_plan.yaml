@@ -1,0 +1,38 @@
+fiche:
+  id_gaspar: 01DDT20130002
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Reglement PPRI Nievroz - 10/02/2015 (s.d.)
+      page: 19
+      phrase: les installations comportant des dépôts de substances inflammables ou
+        toxiques susceptibles de créer par danger d’explosion ou d’émanation de produits
+        nocifs des risques pour la santé ou la sécurité des populations voisines et
+        pour l’environnement. Concernant les stations-services, il est considéré que
+        seules les cuves de stockage constituent un équipement sensible*,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Nievroz - 10/02/2015 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20130002/document/89b533ad-964a-4550-a835-eb9c6f42d4e9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2.1 Biens et activités existants (p. 11)
+  - 3.2.1 Biens et activités existants (p. 14)
+  - 6.2 Mesures de prévention, de protection et de sauvegarde (p. 18)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.95
+validation: null
+date_lecture: '2026-12-28T17:45:20+00:00'

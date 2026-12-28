@@ -1,7 +1,63 @@
 fiche:
   id_gaspar: 26DDT20050005
   code_zone: orange
-  prescriptions: []
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 26DDT20050005_reglement.pdf
+      page: 50
+      phrase: Aménagement ou création d'une aire de refuge, implantée au minimum à
+        0,20m au-dessus de la cote de référence, de structure et dimensions suffisantes,
+        facilement accessible de l'intérieur et présentant une issue de secours accessible
+        de l'extérieur par les services de secours, (hormis en zone Ra où cette règle
+        est une recommandation, voir titre 2, article 2.1), Les équipements et réseaux
+        sensibles à l'eau, notamment
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 26DDT20050005_reglement.pdf
+      page: 50
+      phrase: Aménagement ou création d'une aire de refuge, implantée au minimum à
+        0,20m au-dessus de la cote de référence, de structure et dimensions suffisantes,
+        facilement accessible de l'intérieur et présentant une issue de secours accessible
+        de l'extérieur par les services de secours, (hormis en zone Ra où cette règle
+        est une recommandation, voir titre 2, article 2.1), Les équipements et réseaux
+        sensibles à l'eau, notamment
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 26DDT20050005_reglement.pdf
+      page: 50
+      phrase: Aménagement ou création d'une aire de refuge, implantée au minimum à
+        0,20m au-dessus de la cote de référence, de structure et dimensions suffisantes,
+        facilement accessible de l'intérieur et présentant une issue de secours accessible
+        de l'extérieur par les services de secours, (hormis en zone Ra où cette règle
+        est une recommandation, voir titre 2, article 2.1), Les équipements et réseaux
+        sensibles à l'eau, notamment
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 26DDT20050005_reglement.pdf
+      page: 50
+      phrase: Aménagement ou création d'une aire de refuge, implantée au minimum à
+        0,20m au-dessus de la cote de référence, de structure et dimensions suffisantes,
+        facilement accessible de l'intérieur et présentant une issue de secours accessible
+        de l'extérieur par les services de secours, (hormis en zone Ra où cette règle
+        est une recommandation, voir titre 2, article 2.1), Les équipements et réseaux
+        sensibles à l'eau, notamment
   aucune_obligation: true
   citation_aucune: null
   statut: a_relire
@@ -9,7 +65,7 @@ fiche:
 source:
   fichier: 26DDT20050005_reglement.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT026A/PPRN/reglements/26DDT20050005_reglement.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
   - 8 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 28 (p. 0)
@@ -26,11 +82,18 @@ rapport_lecture:
   - 8 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 29)
   - 8.1 PRESCRIPTIONS (p. 29)
   - 8.2 RECOMMANDATIONS (p. 30)
+  - Chapitre 2 Réglementation applicable aux constructions existantes (y compris en
+    zone Ra) (p. 50)
+  - Chapitre 2 Réglementation applicable aux constructions existantes (p. 55)
+  - Chapitre 2 Réglementation applicable aux constructions existantes (p. 60)
+  - Chapitre 2 Réglementation applicable aux constructions existantes (p. 65)
+  - TITRE 6 Mesures de prévention, de protection et de sauvegarde (p. 67)
   controles: []
-  ecarts: []
-
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''batardeaux'',
+    ''ouvrants_occultation'', ''produits_polluants'']'
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T15:50:30+00:00'
+date_lecture: '2026-12-28T17:38:49+00:00'

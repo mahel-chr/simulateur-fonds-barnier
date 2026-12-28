@@ -1,0 +1,70 @@
+fiche:
+  id_gaspar: 32DDT20140473
+  code_zone: Rouge
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ' du document 14/10/2024 Règlement du PPR 32DDT20140473 - REGLEMENT_PPR
+        - reglement_modifie_PPRI_LASSEUBE_PROPRE_29072026 (s.d.)'
+      page: 58
+      phrase: 'Recommandations :  Les bâtiments partiellement ou totalement submersibles
+        en cas de crue doivent disposer d’une aire de refuge de structure et dimensions
+        suffisantes, facilement accessible de l’intérieur et présentant une issue
+        de secours accessible de l’extérieur par les services de secours, au-dessus
+        de la cote de référence, majorée d’au moins vingt centimètres (dans le cas
+        où cette zone de refuge ne préexiste'
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ' du document 14/10/2024 Règlement du PPR 32DDT20140473 - REGLEMENT_PPR
+        - reglement_modifie_PPRI_LASSEUBE_PROPRE_29072026 (s.d.)'
+      page: 58
+      phrase: 'Recommandations :  Les bâtiments partiellement ou totalement submersibles
+        en cas de crue doivent disposer d’une aire de refuge de structure et dimensions
+        suffisantes, facilement accessible de l’intérieur et présentant une issue
+        de secours accessible de l’extérieur par les services de secours, au-dessus
+        de la cote de référence, majorée d’au moins vingt centimètres (dans le cas
+        où cette zone de refuge ne préexiste'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ' du document 14/10/2024 Règlement du PPR 32DDT20140473 - REGLEMENT_PPR
+        - reglement_modifie_PPRI_LASSEUBE_PROPRE_29072026 (s.d.)'
+      page: 58
+      phrase: 'Recommandations :  Les bâtiments partiellement ou totalement submersibles
+        en cas de crue doivent disposer d’une aire de refuge de structure et dimensions
+        suffisantes, facilement accessible de l’intérieur et présentant une issue
+        de secours accessible de l’extérieur par les services de secours, au-dessus
+        de la cote de référence, majorée d’au moins vingt centimètres (dans le cas
+        où cette zone de refuge ne préexiste'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' du document 14/10/2024 Règlement du PPR 32DDT20140473 - REGLEMENT_PPR
+    - reglement_modifie_PPRI_LASSEUBE_PROPRE_29072026 (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/32DDT20140473/document/bcc5c47e-fe36-47d8-a61d-46e3dc76af80
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '2- MESURES APPLICABLES AUX BIENS EXISTANTS DANS LE CADRE D’EXTENSIONS, DE RÉFECTION
+    OU LORS D’UN CHANGEMENT DE DESTINATION : (p. 58)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.907
+validation: null
+date_lecture: '2026-12-28T17:50:58+00:00'

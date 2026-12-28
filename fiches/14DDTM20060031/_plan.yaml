@@ -1,0 +1,92 @@
+fiche:
+  id_gaspar: 14DDTM20060031
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: de document Nom du document 14/10/2024 Règlement du PPR 14DDTM20060031
+        - REGLEMENT_PPR - PPRN_I_Touques_moyenne_Orbiquet (s.d.)
+      page: 21
+      phrase: 'installations ouvrages existants à la date d’approbation du PPRI Les
+        travaux et les mesures définies aux 1°, 2° et 3° ci-après devront être réalisés
+        ou mises en œuvre sur les constructions, installations et ouvrages existants
+        à la date d''approbation du PPRI dans un délai de 5 ans à compter de cette
+        date et dans la limite de 10 % de la valeur vénale ou estimée du bien. 1°:
+        en zone rouge, identifier, ou aménager'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: de document Nom du document 14/10/2024 Règlement du PPR 14DDTM20060031
+        - REGLEMENT_PPR - PPRN_I_Touques_moyenne_Orbiquet (s.d.)
+      page: 21
+      phrase: 'installations ouvrages existants à la date d’approbation du PPRI Les
+        travaux et les mesures définies aux 1°, 2° et 3° ci-après devront être réalisés
+        ou mises en œuvre sur les constructions, installations et ouvrages existants
+        à la date d''approbation du PPRI dans un délai de 5 ans à compter de cette
+        date et dans la limite de 10 % de la valeur vénale ou estimée du bien. 1°:
+        en zone rouge, identifier, ou aménager'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: de document Nom du document 14/10/2024 Règlement du PPR 14DDTM20060031
+        - REGLEMENT_PPR - PPRN_I_Touques_moyenne_Orbiquet (s.d.)
+      page: 21
+      phrase: 'installations ouvrages existants à la date d’approbation du PPRI Les
+        travaux et les mesures définies aux 1°, 2° et 3° ci-après devront être réalisés
+        ou mises en œuvre sur les constructions, installations et ouvrages existants
+        à la date d''approbation du PPRI dans un délai de 5 ans à compter de cette
+        date et dans la limite de 10 % de la valeur vénale ou estimée du bien. 1°:
+        en zone rouge, identifier, ou aménager'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: de document Nom du document 14/10/2024 Règlement du PPR 14DDTM20060031
+        - REGLEMENT_PPR - PPRN_I_Touques_moyenne_Orbiquet (s.d.)
+      page: 23
+      phrase: 'En toutes zones, il est conseillé de : 1° Procéder à l’affichage des
+        consignes de sécurité, conformément aux articles 4, 5 et 6 du décret du 11
+        octobre 1990 modifié. 2° Organiser l’occupation des locaux de façon que les
+        matériels coûteux ou sensibles à l’eau et stratégiques pour l’entreprise soient
+        implantés à un niveau supérieur à celui des plus hautes eaux estimées*. 3°
+        Prévoir dès l’installation dans un local'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: de document Nom du document 14/10/2024 Règlement du PPR 14DDTM20060031
+    - REGLEMENT_PPR - PPRN_I_Touques_moyenne_Orbiquet (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/14DDTM20060031/document/a94a9c6e-c176-4ca2-9553-4f75447b750b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 3 MESURES OBLIGATOIRES ET RECOMMANDATIONS (p. 0)
+  - CHAPITRE I Mesures obligatoires sur les constructions et installations existants
+    (p. 2)
+  - CHAPITRE II Mesures obligatoires relatives à l'entretien des cours d'eau et des
+    ouvrages 22 (p. 0)
+  - TITRE 3 Mesures obligatoires et recommandations (p. 0)
+  - CHAPITRE  I Mesures obligatoires sur les constructions et (p. 21)
+  - CHAPITRE II Mesures obligatoires relatives à l'entretien des (p. 22)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''ouvrants_occultation'']'
+  tri:
+    nature: mixte
+    part_lisible: 0.857
+validation: null
+date_lecture: '2026-12-28T17:42:06+00:00'

@@ -1,0 +1,71 @@
+fiche:
+  id_gaspar: PPRN-I_2025_0045
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 6
+      phrase: les orifices de remplissage des citernes cuves et fosses devront être
+        situés au-dessus de la cote de référence. Les évents devront être situés au
+        moins un mètre au-dessus de la cote de référence ;
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: en cas d'extension d'une construction à usage d'habitation, il devra
+        être prévu l'aménagement d'un niveau refuge - si celui-ci fait défaut - accessible
+        de l'intérieur, placé au-dessus de la cote de référence, permettant d'attendre
+        l'arrivée des secours ;
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: les réseaux électriques situés au-dessous de la cote de référence (sauf
+        alimentation étanche de pompe submersible) devront être dotés de dispositifs
+        de mise hors circuit automatique permettant d'isoler les parties inondées,
+        de manière à assurer la continuité du service en période d'inondation ;
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: pour l'exploitation des carrières, toutes dispositions soient prises
+        pour pouvoir évacuer les engins et matériels mobiles, ainsi que les produits
+        dangereux ou polluants en cas de montée des eaux, y compris les jours fériés
+        ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2025_0045/document/795245b5-ef82-4138-b0fa-5c92b6202904
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '4.1 Prescriptions applicables aux biens existants et aux activités en zones rouge
+    et bleue : (p. 6)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.889
+validation: null
+date_lecture: '2026-12-28T17:42:05+00:00'

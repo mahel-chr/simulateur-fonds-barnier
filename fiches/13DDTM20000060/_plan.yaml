@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 13DDTM20000060
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20000060/document/b73a4b8e-0391-4cfe-9307-2c3afbd32574
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article III.1 Biens et activités existants (p. 7)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.75
+validation: null
+date_lecture: '2026-12-28T17:48:24+00:00'

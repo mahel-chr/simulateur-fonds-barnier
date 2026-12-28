@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 04DDT20060016
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20060016/document/2a4d1a81-e3c0-4372-946b-a7ee9d0bbe2b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 LES BIENS ET ACTIVITES EXISTANTS (p. 10)
+  - 2.6 LES MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 11)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.94
+validation: null
+date_lecture: '2026-12-28T17:45:24+00:00'

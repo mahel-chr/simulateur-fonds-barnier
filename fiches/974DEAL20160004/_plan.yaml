@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 974DEAL20160004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    du PPR de St-Benoit (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/974DEAL20160004/document/07f70dd7-d976-4e9a-9399-4b7569b22dfb
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 10 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 55)
+  - 10.1 MESURES DE PRÉVENTION (p. 55)
+  - 10.2 MESURES DE PROTECTION (p. 56)
+  - 10.3 MESURES DE SAUVEGARDE (p. 57)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:59:00+00:00'

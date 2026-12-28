@@ -13,11 +13,14 @@ source:
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - 2 Sont distinguées les mesures recommandées et les mesures obligatoires ; le délai
+    fixé pour la (p. 6)
   - TITRE V MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 48)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 50)'
   controles: []
   ecarts: []
   tri:
     nature: mixte
     part_lisible: 0.895
 validation: null
-date_lecture: '2026-12-28T16:44:14+00:00'
+date_lecture: '2026-12-28T17:40:14+00:00'

@@ -1,0 +1,134 @@
+fiche:
+  id_gaspar: 71DDT20030004
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Si la mise à la cote n’est pas envisageable, les constructions à usage
+        d'habitation devront comporter un niveau refuge, accessible facilement de
+        l'intérieur et de l'extérieur, permettant d'attendre l'arrivée des secours.
+        Des ouvrants (toiture, balcon, terrasse,…) de dimensions suffisantes seront
+        créés pour permettre l’évacuation des personnes.
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Si la mise à la cote n’est pas envisageable, les constructions à usage
+        d'habitation devront comporter un niveau refuge, accessible facilement de
+        l'intérieur et de l'extérieur, permettant d'attendre l'arrivée des secours.
+        Des ouvrants (toiture, balcon, terrasse,…) de dimensions suffisantes seront
+        créés pour permettre l’évacuation des personnes.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Assurer la résistance mécanique du bâtiment o Toutes les constructions
+        et installations seront fondées dans le sol de façon à résister à des affouillements,
+        tassements ou érosions localisés, o Les constructions et installations devront
+        résister aux forces exercées par les écoulements de la crue de référence,
+        o Tous les massifs de fondations devront être arasés au niveau du terrain
+        naturel, o Les fondations, murs, ou
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: Assurer la résistance mécanique du bâtiment o Toutes les constructions
+        et installations seront fondées dans le sol de façon à résister à des affouillements,
+        tassements ou érosions localisés, o Les constructions et installations devront
+        résister aux forces exercées par les écoulements de la crue de référence,
+        o Tous les massifs de fondations devront être arasés au niveau du terrain
+        naturel, o Les fondations, murs, ou
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: Limiter la pénétration d’eau polluée dans les bâtiments o Les citernes,
+        cuves et fosses devront être suffisamment enterrées ou lestées ou surélevées
+        pour résister à la crue de référence. L'orifice de remplissage devra être
+        situé au-dessus de la cote de référence ou être étanche. Les évents devront
+        être situés au moins un mètre au-dessus de la cote de référence. o Les produits
+        dangereux, polluants ou flottants seront
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: LIMITER LES DOMMAGES AUX BIENS Limiter la pénétration de l’eau dans
+        le bâtiment Les caves et sous-sols situés au-dessous de la cote de référence
+        ne pourront être utilisés que pour l'entreposage de biens aisément déplaçables
+        1 – Si la hauteur d’eau de la crue de référence est inférieure à 1m), des
+        mesures seront prises pour empêcher l’eau de pénétrer. o Les parties de constructions
+        ou installations situées au-dessous
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: Ces dispositifs devront être automatiques dans le cas où l'occupation
+        des locaux n'est pas permanente. o Installer un réseau électrique séparatif
+        pour les pièces inondées. Installer un tableau de distribution électrique
+        conçu de façon à pouvoir couper facilement l’électricité dans tout le niveau
+        inondable, sans la couper dans les niveaux supérieurs. o Placer les équipements
+        électriques au-dessus de la cote de
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: Ces dispositifs devront être automatiques dans le cas où l'occupation
+        des locaux n'est pas permanente. o Installer un réseau électrique séparatif
+        pour les pièces inondées. Installer un tableau de distribution électrique
+        conçu de façon à pouvoir couper facilement l’électricité dans tout le niveau
+        inondable, sans la couper dans les niveaux supérieurs. o Placer les équipements
+        électriques au-dessus de la cote de
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/71DDT20030004/document/1a62144c-c710-4f81-a9c1-07f6da577934
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'ANNEXE ANNEXE N°3 : LISTE DES MESURES CONCOURANT A LA LIMITATION ET A LA RÉDUCTION
+    DE LA VULNÉRABILITÉ DU BÂTI ET DES OCCUPANTS (p. 28)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:39+00:00'

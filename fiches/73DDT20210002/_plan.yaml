@@ -1,0 +1,133 @@
+fiche:
+  id_gaspar: 73DDT20210002
+  code_zone: '*'
+  prescriptions:
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: Modification n°1 approuvée par AP n°2026-0249 31 PPRn de Bourg-Saint-Maurice–
+        Règlement – Titre III – Zone RF-A Les ouvrants des façades exposées doivent
+        être maintenus fermés en période de fort risque d’avalanche.
+  - mesure: ouvrants_occultation
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 37
+      phrase: I.2.1.7 – Les pistes de ski, les remontées mécaniques (lignes et constructions
+        strictement nécessaires au fonctionnement et à l’usage exclusif des remontées
+        mécaniques), les hangars techniques associés, les dispositifs de déclenchement
+        préventif des avalanches (équipements et constructions associés), les dispositifs
+        de production et distribution de neige de culture (équipements et constructions
+        associés) sous
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 50
+      phrase: 'I.2.1.7 - Les aménagements d’espaces extérieurs et installations liés
+        à l’activité culturelle, touristique, sportive et de loisirs, sous réserve
+        du respect des prescriptions spécifiques supplémentaires suivantes :  Sécuriser
+        le site par des ouvrages de protection adaptés au phénomène ou dimensionner
+        l''équipement pour un niveau de protection déterminé par le porteur de projet
+        au regard des conditions'
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 218
+      phrase: PPRn de Bourg-Saint-Maurice – Règlement – Titre III – Zone RF-G  Les
+        constructions à usage d’habitation.  Les constructions et installations nécessaires
+        à la gestion de crise (établissements de secours, hôpitaux, héliports, hangars
+        d’équipements de déneigement, …).  Les campings, aires d’accueil des gens
+        du voyage et les aires de stationnement de camping-car.  L’implantation de
+        HLL, mobil-homes, y compris dans
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 218
+      phrase: 'I.2.1 – Projets autorisés et prescriptions assorties Les prescriptions
+        générales suivantes s’appliquent à tous les projets nouveaux autorisés listés
+        ci-dessous (I.2.1.1 à I.2.1.11) :  Ne pas aggraver les risques et ne pas
+        en provoquer de nouveaux.  Mettre en œuvre tous les dispositifs de protection
+        et d’adaptation demandés selon les règles de l’art et sous la responsabilité
+        du maître d’ouvrage.  Produire une'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 292
+      phrase: 'Les projets peuvent consister en des extensions, reconstructions, travaux
+        d’entretien et de gestion courante, aménagements intérieurs, dans le volume
+        existant… PPRn de Bourg-Saint-Maurice – Règlement – Titre III – Zone SE I.2.1
+        – Prescriptions Les prescriptions suivantes s’appliquent à tous les projets
+        autorisés en lien avec l’école :  Ne pas aggraver les risques et ne pas en
+        provoquer de nouveaux.  Dimensionner'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/73DDT20210002/document/e129cad6-4130-463e-83a9-263a027189db
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - III Mesures sur l’existant (p. 33)
+  - III Mesures sur l’existant (p. 46)
+  - III Mesures sur l’existant (p. 55)
+  - III Mesures sur l’existant (p. 66)
+  - III Mesures sur l’existant (p. 70)
+  - III Mesures sur l’existant (p. 79)
+  - III Mesures sur l’existant (p. 88)
+  - III Mesures sur l’existant (p. 98)
+  - III Mesures sur l’existant (p. 107)
+  - III Mesures sur l’existant (p. 120)
+  - III Mesures sur l’existant (p. 135)
+  - III Mesures sur l’existant (p. 148)
+  - III Mesures sur l’existant (p. 161)
+  - III Mesures sur l’existant (p. 174)
+  - III Mesures sur l’existant (p. 188)
+  - III Mesures sur l’existant (p. 201)
+  - III Mesures sur l’existant (p. 215)
+  - III Mesures sur l’existant (p. 224)
+  - III Mesures sur l’existant (p. 231)
+  - III Mesures sur l’existant (p. 238)
+  - III Mesures sur l’existant (p. 246)
+  - III Mesures sur l’existant (p. 253)
+  - III Mesures sur l’existant (p. 260)
+  - III Mesures sur l’existant (p. 269)
+  - III Mesures sur l’existant (p. 280)
+  - III Mesures sur l’existant (p. 290)
+  controles:
+  - 'ouvrants_occultation/obligatoire : citation introuvable mot pour mot à la page
+    33'
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    292'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.994
+validation: null
+date_lecture: '2026-12-28T17:54:45+00:00'

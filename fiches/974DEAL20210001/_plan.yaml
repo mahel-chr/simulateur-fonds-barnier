@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 974DEAL20210001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/974DEAL20210001/document/0bbf1876-ea7a-4437-9860-6c908ff3be4d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 12 12. MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 70)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.988
+validation: null
+date_lecture: '2026-12-28T17:59:03+00:00'

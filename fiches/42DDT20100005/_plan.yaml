@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 42DDT20100005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/42DDT20100005/document/be116273-88ae-4859-a3ec-9479debfaab6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'Article V 4: mesures de prévention, de protection et de sauvegarde REGLEMENT:
+    TITRE 4 - DISPOSITIONS APPLICABLES EN ZONE VERTE (p. 19)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:48+00:00'

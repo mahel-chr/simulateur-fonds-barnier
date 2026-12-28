@@ -1,0 +1,132 @@
+fiche:
+  id_gaspar: 31DDT20150051
+  code_zone: RHi
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 24
+      phrase: Situer le plancher au-dessus des PHEC (sauf impossibilité fonctionnelle
+        dûment justifiée). hors-service automatique. Sous les PHEC, utiliser des matériaux
+        de construction les moins vulnérables à l’eau possible. 3.1.5 Les constructions
+        et installations Limiter l’emprise au sol à 10 m² par parcelle directement
+        liées à la pratique du d’usage. Utiliser des matériaux de construction jardinage
+        à caractère familial ou
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Indiquer la position de l’ouvrage par un marquage visible au-dessus
+        des PHEC délimitant l'emprise au sol de la piscine. hors-service automatique.
+        Sous les PHEC, utiliser des matériaux de construction les moins vulnérables
+        à l’eau possibles. 3.1.8 Les constructions de bâtiments nou- Situer le premier
+        plancher au-dessus des PHEC. veaux d’habitation liés à l’exploitation Implanter
+        dans le sens d’écoulement des eaux ou
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Pour les stockages de produits polluants ou flot- tants, cf. chapitre
+        « utilisations du sol ». 3.1.10 Les cuves et les silos. Implanter dans le
+        sens d’écoulement des eaux.
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 25
+      phrase: Pour les stockages de produits polluants ou flot- tants, cf. chapitre
+        « utilisations du sol ». 3.1.10 Les cuves et les silos. Implanter dans le
+        sens d’écoulement des eaux.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: 'Un local commun à l''ensemble des parcelles pourra être construit à
+        la place des abris particu- liers sous réserve de : –L''emprise au sol ne
+        devra pas dépasser 50 m² (au-delà, le bâtiment devra respecter les prescrip-
+        tions de l’article 3.1.2 sus-visé). –Le local (hors local de rangement et
+        WC) devra rester un espace ouvert afin de ne pas créer un local pouvant servir
+        de lieu de stockage ou de réunion. 31/51 3.1.7'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: Implanter dans l’ombre hydraulique de la construction existante. hors
+        service automatique. Sous les PHEC, utili- ser des matériaux de construction
+        les moins vul- nérables à l’eau possible. 3.2.4 L’extension des constructions
+        annexes Implanter dans l’ombre hydraulique de la d’habitation (abris de jardins,
+        garages, construction existante. …). Placer les équipements sensibles au-dessus
+        des hors service automatique.
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 36
+      phrase: 'La création de sous-sols. 3. Prescriptions Toutes occupations et utilisations
+        du sol à l''exception de celles visées à l''article 2 sont autorisées sous
+        réserve du respect des prescriptions suivantes : 3.1 Les nouvelles constructions
+        et installations devront être fondées dans le bon sol de façon à résister
+        à des affouillements, à des tassements ou à des érosions localisées. 3.2 Rendre
+        les réseaux d’eau pluviale et'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150051/document/50f6bc07-aa11-436d-a615-50fe9d324984
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 18)
+  - 3.2.13 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (p. 21)
+  - 3.2 Constructions existantes (p. 25)
+  - 3.2.13 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (p. 28)
+  - 3.2 Constructions existantes (p. 32)
+  - 3.2.3 L’extension des habitations existantes. Situer le premier plancher au-dessus
+    des PHEC (p. 33)
+  - 3.2.10 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (p. 34)
+  controles:
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 24'
+  - 'mise_hors_eau_equipements/interdit : citation introuvable mot pour mot à la page
+    25'
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 31'
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 33'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:40+00:00'

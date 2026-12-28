@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: 01DDT20060018
+  code_zone: Rg
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20060018/document/b29bd1dc-efa7-4627-96cf-756ee4b2da79
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'Article 1.4.3 Recommandations sur les biens et activités existants 19 CHAPITRE
+    DEUXJEME : DISPOSITIONS APPLICABLES EN ZONE BLEUE 20 (p. 2)'
+  - Article 2.4.4 Recommandations sur les biens et activités existants 34 (p. 3)
+  - Article 2.4.4 Recommandations sur les biens et activités existants (p. 35)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:17+00:00'
