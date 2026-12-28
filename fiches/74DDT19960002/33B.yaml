@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 74DDT19960002
+  code_zone: 33B
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74002B.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT19960002_REG/74002B.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T15:50:50+00:00'

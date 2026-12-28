@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Éligibilité fonds Barnier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : une fiche administrative précise, sobre, lisible par un particulier comme par un instructeur
+   IDEA la fiche de renseignement d'une DDT agrafée à un extrait de la carte de zonage du PPR
+   PICTURE l'extrait de carte : zones rouge, bleue, jaune et enveloppes de crue, l'emprise du bâtiment au centre
+   COLOUR blanc, encre #14171f, couleurs réglementaires du zonage (rouge, bleu, jaune) ; bleu PPR en accent
+   TYPE Public Sans 800 pour titres et chiffre clé, Public Sans 400/600 pour le texte
+   LAYOUT titre et sélecteur d'adresse en bandeau ; carte à gauche, verdict et montant à droite ; conditions en 5 étapes ; extraits cités ; sources */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10131a);--ink:light-dark(#14171f,#e9ecf2);--mute:light-dark(#5a6170,#9aa3b5);--rule:light-dark(#dde1e8,#2a3040);--panel:light-dark(#f4f6f9,#171b25);--bleu:light-dark(#2457c5,#6d9bff);--rouge:#d23a3a;--jaune:#e9b929;--zb:#3b78e0;--ok:light-dark(#1d7a46,#4cc483);--ko:light-dark(#b42318,#ff7a6e);--inc:light-dark(#9a6700,#e8b34b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{border-bottom:1px solid var(--rule);padding-bottom:20px}
+h1{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+.sous{color:var(--mute);margin:0 0 18px;max-width:70ch}
+.choix{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.choix button{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.choix button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.choix button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+form.live{display:none;gap:8px;flex-wrap:wrap;margin-top:12px}
+form.live.on{display:flex}
+form.live input,form.live select{font:16px "Public Sans",sans-serif;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+form.live input[name=adresse]{flex:1 1 280px}
+form.live button{font:600 16px "Public Sans";min-height:44px;padding:8px 18px;border:0;border-radius:6px;background:var(--bleu);color:#fff;cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+.grille{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.carte{position:relative;aspect-ratio:1/1;background:var(--panel);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.carte svg{position:absolute;inset:0;width:100%;height:100%}
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:10px}
+.legende i{display:inline-block;width:14px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:6px}
+.adr{font-weight:600;font-size:18px;margin:0}
+.meta{color:var(--mute);font-size:14px;margin:2px 0 16px}
+.verdict{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:15px;padding:6px 12px;border-radius:999px;color:#fff}
+.v-probable{background:var(--ok)}.v-non_eligible{background:var(--ko)}.v-a_verifier,.v-orientation_papi{background:var(--inc)}
+.conf{font-size:14px;color:var(--mute);margin-left:10px}
+.montant{font-weight:800;font-size:clamp(44px,6vw,68px);line-height:1;letter-spacing:-.03em;margin:18px 0 4px;white-space:nowrap}
+.montant small{font-size:18px;font-weight:600;letter-spacing:0;color:var(--mute)}
+.barre{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--rule);margin:14px 0 6px}
+.barre span{display:block;height:100%}
+.chiffres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px;margin-top:10px}
+.chiffres div{border-top:1px solid var(--rule);padding-top:6px}
+.chiffres b{display:block;font-size:clamp(17px,2.4vw,20px);white-space:nowrap}
+.chiffres span{font-size:13px;color:var(--mute)}
+.encart{border-top:1px solid var(--rule);margin-top:18px;padding-top:12px;font-size:15px}
+.encart h3{font-size:15px;margin:0 0 4px}
+.encart p,.encart ul{margin:0;padding-left:0}
+.encart li{list-style:none;padding-left:14px;position:relative}
+.encart li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--inc)}
+h2{font-size:22px;line-height:1.2;margin:0 0 14px;font-weight:800}
+.etapes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:e}
+.etape{border:1px solid var(--rule);border-top:4px solid var(--c);border-radius:4px;padding:12px;background:var(--bg)}
+.etape h3{margin:0 0 4px;font-size:15px}
+.etape p{margin:0;font-size:14px}
+.etape .src{color:var(--mute);font-size:13px;margin-top:6px}
+.s-ok{--c:var(--ok)}.s-ko{--c:var(--ko)}.s-inconnu{--c:var(--inc)}
+blockquote{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--bleu);background:var(--panel);font-size:15px}
+blockquote cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+footer a{color:var(--bleu)}
+@media(max-width:900px){.etapes{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+@media(max-width:720px){.grille,.deux{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.barre span{transition:width .5s ease}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Les travaux imposés sur mon bâtiment sont-ils aidés par le fonds Barnier ?</h1>
+  <p class="sous">Pour une adresse, l'outil retrouve le bâtiment, les plans de prévention qui le couvrent, la zone réglementaire et ce que son règlement impose sur l'existant, puis applique les conditions de l'aide ETPPRN.</p>
+  <div class="choix" id="choix" role="group" aria-label="Adresses du pilote"></div>
+  <form class="live" id="live">
+    <input name="adresse" placeholder="Adresse complète" required aria-label="Adresse">
+    <select name="usage" aria-label="Usage"><option value="habitation">Habitation</option><option value="mixte">Mixte</option><option value="professionnel">Professionnel</option></select>
+    <select name="catnat" aria-label="Garantie CatNat"><option value="">CatNat ?</option><option value="true">Assuré CatNat</option><option value="false">Non assuré</option></select>
+    <input name="valeur_venale" type="number" min="0" step="1000" placeholder="Valeur vénale €" aria-label="Valeur vénale">
+    <input name="cout_travaux" type="number" min="0" step="100" placeholder="Coût travaux €" aria-label="Coût des travaux">
+    <button>Analyser</button>
+  </form>
+  <p class="note" id="mode">Résultats réels calculés le 9 décembre 2026 sur le plan pilote (PPRI de Laval, Changé, L'Huisserie). Usage, valeur et coût des travaux sont des saisies d'exemple.</p>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap grille">
+  <div>
+    <div class="carte" id="carte" role="img" aria-label="Extrait de la carte de zonage autour du bâtiment"></div>
+    <div class="legende" id="legende"></div>
+  </div>
+  <div>
+    <p class="adr" id="adr"></p>
+    <p class="meta" id="meta"></p>
+    <div><span class="verdict" id="verdict"></span><span class="conf" id="conf"></span></div>
+    <div class="montant" id="montant"></div>
+    <div id="lib-montant" class="meta"></div>
+    <div class="barre" id="barre" aria-hidden="true"></div>
+    <div class="chiffres" id="chiffres"></div>
+    <div class="encart" id="raisons"></div>
+    <div class="encart">
+      <h3>Démarche</h3>
+      <p>La demande se dépose auprès de la DDT(M) <b>avant</b> de commencer les travaux, avec les devis. Des travaux engagés sans demande de subvention ne sont pas remboursés (réponse ministérielle publiée au JO le 5 mai 2026).</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="t-cond">Les cinq conditions de l'ETPPRN</h2>
+  <div class="etapes" id="etapes"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap deux">
+  <div>
+    <h2>Ce que dit le règlement</h2>
+    <div id="extraits"></div>
+  </div>
+  <div>
+    <h2>Zones et plans relevés</h2>
+    <div class="scroll"><table><thead><tr><th>Plan</th><th>Zone</th><th>Type</th><th>Part du bâtiment</th><th>Limite</th></tr></thead><tbody id="zones"></tbody></table></div>
+    <p class="meta" id="plans" style="margin-top:12px"></p>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap" id="pied"></div></footer>
+
+<script type="application/json" id="donnees">/*DONNEES*/[]</script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const eur = v => v == null ? "—" : new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(v);
+const VERDICT = {probable:"ETPPRN probable", non_eligible:"Non éligible", a_verifier:"À vérifier", orientation_papi:"Orientation PAPI"};
+const CONF = {eleve:"Confiance élevée", moyen:"Confiance moyenne", a_verifier:"Confiance : à vérifier"};
+const NOMS = {plan:"Plan", zone:"Zone", mesure:"Mesure", bien:"Bien", assurance:"Assurance", papi:"PAPI"};
+const ZSTYLE = z => {
+  const c = z.code_zone.toLowerCase();
+  if (c === "q1000") return {f:"color-mix(in srgb,var(--zb) 12%,transparent)", s:"var(--zb)", d:"2 3", o:0};
+  if (c === "q100") return {f:"none", s:"var(--zb)", d:"6 4", o:1};
+  if (c.includes("rouge")) return {f:"color-mix(in srgb,var(--rouge) 45%,transparent)", s:"var(--rouge)", o:2, h:c.includes("hac")};
+  if (c.includes("jaune")) return {f:"color-mix(in srgb,var(--jaune) 50%,transparent)", s:"#b38a12", o:2};
+  if (c.includes("bleu")) return {f:"color-mix(in srgb,var(--zb) 40%,transparent)", s:"var(--zb)", o:2, h:c.includes("hac")};
+  return {f:"color-mix(in srgb,var(--mute) 20%,transparent)", s:"var(--mute)", o:1};
+};
+const LIB = c => ({q1000:"Crue exceptionnelle (Q1000)", q100:"Crue centennale (Q100)"}[c.toLowerCase()] || "Zone " + c);
+
+let cas = [];
+try { cas = JSON.parse($("donnees").textContent); } catch (e) { cas = []; }
+
+function carte(r) {
+  const k = r.carte; const el = $("carte");
+  if (!k) { el.innerHTML = ""; return; }
+  const T = k.taille_m;
+  const path = an => an.map(a => "M" + a.map(p => p.join(" ")).join("L") + "Z").join("");
+  const zs = [...k.zones].sort((a, b) => ZSTYLE(a).o - ZSTYLE(b).o);
+  let s = `<svg viewBox="0 0 ${T} ${T}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="hac" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="var(--ink)" stroke-width="0.8" opacity=".5"/></pattern></defs>`;
+  for (const z of zs) {
+    const st = ZSTYLE(z);
+    s += `<path d="${path(z.anneaux)}" fill="${st.f}" stroke="${st.s}" stroke-width="${st.d ? 0.9 : 0.6}" ${st.d ? `stroke-dasharray="${st.d}"` : ""}/>`;
+    if (st.h) s += `<path d="${path(z.anneaux)}" fill="url(#hac)"/>`;
+  }
+  s += `<path d="${path(k.batiment)}" fill="var(--ink)" stroke="var(--bg)" stroke-width="1.2"/>`;
+  s += `<g font-size="7" font-family="Public Sans" fill="var(--ink)"><line x1="8" y1="${T-10}" x2="58" y2="${T-10}" stroke="var(--ink)" stroke-width="1.2"/><text x="8" y="${T-14}">50 m</text></g></svg>`;
+  el.innerHTML = s;
+  const vus = [...new Map(zs.map(z => [z.code_zone, z])).values()];
+  $("legende").innerHTML = vus.map(z => { const st = ZSTYLE(z); return `<span><i style="background:${st.f === "none" ? "transparent" : st.f};border:1px ${st.d ? "dashed" : "solid"} ${st.s}"></i>${esc(LIB(z.code_zone))}</span>`; }).join("") + `<span><i style="background:var(--ink)"></i>Bâtiment analysé</span>`;
+}
+
+function afficher(r) {
+  carte(r);
+  const a = r.adresse || {};
+  $("adr").textContent = a.label || "";
+  const b = r.batiment || {};
+  $("meta").textContent = [b.rnb ? "Bâtiment RNB " + b.rnb : "Point adresse (emprise inconnue)", b.usage_bdtopo ? "usage BD TOPO : " + b.usage_bdtopo : "", r.saisie ? "usage déclaré : " + r.saisie.usage : ""].filter(Boolean).join(" · ");
+  const v = $("verdict"); v.className = "verdict v-" + r.verdict; v.textContent = VERDICT[r.verdict] || r.verdict;
+  $("conf").textContent = CONF[r.confiance] || "";
+  const rc = r.raisons_confiance || [];
+  $("raisons").innerHTML = rc.length ? `<h3>Pourquoi ce niveau de confiance</h3><ul>${rc.map(x => `<li>${esc(x[0].toUpperCase() + x.slice(1))}</li>`).join("")}</ul>` : "";
+  $("raisons").style.display = rc.length ? "" : "none";
+  const aide = r.aide_estimee, cout = r.saisie?.cout_travaux ?? null;
+  $("montant").innerHTML = aide != null && r.verdict !== "non_eligible" ? esc(eur(aide)) + ' <small>d’aide estimée</small>' : (r.verdict === "non_eligible" ? "0 €" : "—");
+  $("lib-montant").textContent = aide != null && r.verdict !== "non_eligible"
+    ? `${Math.round(r.taux * 100)} % de ${eur(cout)} de travaux` + (r.plafond_limitant ? `, limité à ${r.plafond_limitant}` : "")
+    : (r.verdict === "non_eligible" ? "Aucune mesure imposée n'ouvre l'aide pour ce bien." : "Indiquez le coût des travaux et la valeur du bien pour estimer l'aide.");
+  const pa = aide && cout && r.verdict !== "non_eligible" ? Math.min(100, aide / cout * 100) : 0;
+  $("barre").innerHTML = pa ? `<span style="width:${pa}%;background:var(--ok)"></span><span style="width:${100 - pa}%;background:var(--mute);opacity:.35"></span>` : "";
+  $("chiffres").innerHTML = [
+    ["Taux", r.taux != null ? Math.round(r.taux * 100) + " %" : "—"],
+    ["Plafond pour ce bien", eur(r.plafond_eur)],
+    ["Reste à charge", r.verdict !== "non_eligible" ? eur(r.reste_a_charge) : eur(cout)]
+  ].map(([l, x]) => `<div><b>${x}</b><span>${l}</span></div>`).join("");
+  $("t-cond").textContent = r.mesure === "RVPAPI" ? "Conditions examinées et orientation PAPI" : "Les cinq conditions de l'ETPPRN";
+  $("etapes").innerHTML = r.conditions.map((c, i) => `<div class="etape s-${esc(c.statut)}"><h3>${i + 1} · ${esc(NOMS[c.nom] || c.nom)} ${c.statut === "ok" ? "✓" : c.statut === "ko" ? "✕" : "?"}</h3><p>${esc(c.detail)}</p><p class="src">Source : ${esc(c.source)}</p></div>`).join("");
+  $("extraits").innerHTML = r.extraits.length ? r.extraits.map(e => `<blockquote>« ${esc(e.phrase)} »<cite>${esc(e.fichier)}, page ${esc(e.page)}</cite></blockquote>`).join("") : `<p class="meta">Aucun extrait : le règlement de cette zone n'a pas encore été lu.</p>`;
+  $("zones").innerHTML = r.zones.map(z => `<tr><td>${esc(z.plan)}</td><td>${esc(z.zone)}</td><td>${esc(z.type)}</td><td class="n">${Math.round(z.part_surface * 100)} %</td><td class="n">${z.distance_limite_m == null ? "—" : z.distance_limite_m === 0 ? "à cheval" : esc(z.distance_limite_m) + " m"}</td></tr>`).join("") || `<tr><td colspan="5">Aucune zone réglementaire sous le bâtiment.</td></tr>`;
+  $("plans").textContent = "Plans de la commune (GASPAR) : " + (r.plans_commune || []).map(p => `${p.libelle} (${({approuve:"approuvé",prescrit:"prescrit",anticipe:"appliqué par anticipation",abroge:"abrogé",inconnu:"statut inconnu"})[p.statut] || p.statut}${p.date_approbation ? ", " + p.date_approbation.split("-").reverse().join("/") : ""})`).join(" ; ");
+  $("pied").innerHTML = `<p>${esc(r.rappel)} Contact : ${esc(r.contact || "DDT(M)")}.</p>
+    <p>Barème : guide FPRNM 2025, fiches 7 (ETPPRN) et 8 (RVPAPI) ; <a href="https://www.ecologie.gouv.fr/politiques-publiques/financement-prevention-risques-naturels-hydrauliques">ecologie.gouv.fr</a>, mis à jour le 01/08/2025. Habitation : 80 %, dans la limite de 36 000 € par bien et de 50 % de la valeur vénale. Biens professionnels de moins de 20 salariés : 40 %, dans la limite de 10 % de la valeur vénale.</p>
+    <p>Données : BAN et BD TOPO (IGN, Géoplateforme), RNB, GASPAR (Géorisques), Géoportail de l'urbanisme, couche CNIG PPR de la DDT.</p>`;
+}
+
+function boutons() {
+  $("choix").innerHTML = cas.map((r, i) => `<button type="button" data-i="${i}" aria-pressed="${i === 0}">${esc((r.adresse?.label || "").replace(/ \d{5} /, ", "))}</button>`).join("");
+  $("choix").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    for (const x of $("choix").children) x.setAttribute("aria-pressed", x === b);
+    afficher(cas[+b.dataset.i]);
+    try { localStorage.setItem("barnier-cas", b.dataset.i); } catch (_) {}
+  });
+}
+
+boutons();
+let i0 = 0; try { i0 = +(localStorage.getItem("barnier-cas") || 0); } catch (_) {}
+if (cas.length) { i0 = Math.min(i0, cas.length - 1); $("choix").children[i0]?.click(); }
+
+// Mode connecté : servi par l'API (uvicorn barnier.web:app), toute adresse peut être analysée
+fetch("/api/sante").then(r => r.ok ? r.json() : null).then(ok => {
+  if (!ok) return;
+  $("live").classList.add("on");
+  $("mode").textContent = "Mode connecté : les sources publiques sont interrogées en direct.";
+}).catch(() => {});
+$("live").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = new FormData(e.target), q = new URLSearchParams();
+  for (const [k, v] of f) if (v !== "") q.set(k, v);
+  $("mode").textContent = "Analyse en cours…";
+  try {
+    const r = await (await fetch("/api/eligibilite?" + q)).json();
+    if (r.detail) throw new Error(r.detail);
+    r.saisie = {usage: f.get("usage"), cout_travaux: f.get("cout_travaux") ? +f.get("cout_travaux") : null};
+    afficher(r); $("mode").textContent = "Résultat en direct.";
+  } catch (err) { $("mode").textContent = "Échec de l'analyse : " + err.message; }
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+fiche:
+  id_gaspar: 74DDT20110041
+  code_zone: 152-E-O
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 74272E+O.pdf
+      page: 6
+      phrase: 'Règlements E Terrains hydromorphes risque faible MESURES SUR LES BIENS
+        ET ACTIVITÉS EXISTANTS 1. Constructions, occupations et utilisations du sol
+        Mesures recommandées Sous la cote TN + 0.5 mètres, le bâtiment, s’il accueille
+        une infrastructure essentielle à son fonctionnement normal (chaudière, ascenseur…),
+        sera pourvu d’une technique de mise hors d’eau (exemple : pompe…) Mise en
+        place de dispositifs de collecte'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 74272E+O.pdf
+      page: 6
+      phrase: 'A l’occasion d’une réfection ou d’un entretien lourd, installation
+        au dessus de la cote de référence de tous les appareillages fixes sensibles
+        à l’eau, et de tous les dispositifs de commande des réseaux électriques et
+        techniques. 2. Camping / Caravanage Pour chaque terrain aménagé, exposé à
+        un risque naturel prévisible : respect des prescriptions d’alerte, d’information
+        et d’évacuation prescrites par le maire ou, le'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74272E+O.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110041_REG/74272E+O.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 4)
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: mixte
+    part_lisible: 0.857
+validation: null
+date_lecture: '2026-12-28T15:51:02+00:00'

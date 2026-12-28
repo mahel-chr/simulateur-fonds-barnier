@@ -1,0 +1,38 @@
+fiche:
+  id_gaspar: 74DDT20110037
+  code_zone: 251_CI
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 74241C+I.pdf
+      page: 8
+      phrase: 'Règlements I, et K Type de zone : Crue torrentielle, ruissellement
+        et inondation Risque faible 1. Constructions, occupations et utilisations
+        du sol Mesures recommandées Contrôle des objets flottants, dangereux ou polluants
+        : dans un délai de 2 ans à compter de la date d’approbation du présent PPRN,
+        les citernes à l’air libre seront amarrées à un massif de béton servant de
+        lest.'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74241C+I.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110037_REG/74241C+I.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 6)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T15:51:01+00:00'

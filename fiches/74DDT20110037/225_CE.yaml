@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 74DDT20110037
+  code_zone: 225_CE
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 74241C+E.pdf
+      page: 8
+      phrase: 'Règlements E Terrains hydromorphes Risque faible 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires Dans un délai de 5
+        ans à compter de la date d’approbation du présent PPRN, sous la cote TN +
+        0,5 ms, le bâtiment, s’il accueille une infrastructure essentielle à son fonctionnement
+        normal (chaudière, ascenseur…), sera pourvu d’une technique de mise hors d’eau
+        (exemple : pompe…).'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 74241C+E.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110037_REG/74241C+E.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 6)
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T15:51:01+00:00'

@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 36DDT20110081
+  code_zone: B2
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: REGLEMENT_PPRN_INDRE_HORS_CAC.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT036A/PPRN/REGLEMENT_PPRN_INDRE_HORS_CAC.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 0.929
+validation: null
+date_lecture: '2026-12-28T15:50:40+00:00'

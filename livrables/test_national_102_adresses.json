@@ -1,0 +1,1712 @@
+[
+ {
+  "id_gaspar": "01DDT20160001",
+  "departement": "01",
+  "type": "PPRN-Multi",
+  "adresse": "1010 route des etournelles 01200 Valserhône",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "les sources publiques ne concordent pas"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.9
+ },
+ {
+  "id_gaspar": "02DDT20070042",
+  "departement": "02",
+  "type": "PPRN-I",
+  "adresse": "02340 Berlise",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.8
+ },
+ {
+  "id_gaspar": "03DDT20010002",
+  "departement": "03",
+  "type": "PPRN-I",
+  "adresse": "105 route de paray sous briailles 03260 Marcenat",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.5
+ },
+ {
+  "id_gaspar": "04DDT20090022",
+  "departement": "04",
+  "type": "PPRN-Multi",
+  "adresse": "04370 Villars-Colmars",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.7
+ },
+ {
+  "id_gaspar": "05DDT20050004",
+  "departement": "05",
+  "type": "PPRN-Multi",
+  "adresse": "233 Rue des Amouriers 05230 La Bâtie-Neuve",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.5
+ },
+ {
+  "id_gaspar": "06DDTM20060023",
+  "departement": "06",
+  "type": "PPRN-IF",
+  "adresse": "34 Avenue de Diane 06600 Antibes",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 3.1
+ },
+ {
+  "id_gaspar": "07DDT20010027",
+  "departement": "07",
+  "type": "PPRN-Mvt",
+  "adresse": "07800 Saint-Georges-les-Bains",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)",
+   "?"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ },
+ {
+  "id_gaspar": "PPRN-I_2022_0020",
+  "departement": "08",
+  "type": "PPRN-I",
+  "adresse": "08300 Sault-lès-Rethel",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "09DDT20080003",
+  "departement": "09",
+  "type": "PPRN-Multi",
+  "adresse": "09600 La Bastide-sur-l'Hers",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "10DDT20180030",
+  "departement": "10",
+  "type": "PPRN-Mvt",
+  "adresse": "10200 Bar-sur-Aube",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "11DDTM20050005",
+  "departement": "11",
+  "type": "PPRN-I",
+  "adresse": "1466 Route de Mirepeisset 11590 Sallèles-d'Aude",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 6.8
+ },
+ {
+  "id_gaspar": "12DDT20150161",
+  "departement": "12",
+  "type": "PPRN-I",
+  "adresse": "12490 Saint-Rome-de-Cernon",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.7
+ },
+ {
+  "id_gaspar": "13DDTM20110109",
+  "departement": "13",
+  "type": "PPRN-I",
+  "adresse": "13440 Cabannes",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "14DDTM20110006",
+  "departement": "14",
+  "type": "PPRN-Multi",
+  "adresse": "14970 Bénouville",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "15DDT20050003",
+  "departement": "15",
+  "type": "PPRN-I",
+  "adresse": "15170 Neussargues-Moissac",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "16DDT20190004",
+  "departement": "16",
+  "type": "PPRN-I",
+  "adresse": "26 Rue de Chevanon 16730 Linars",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "17DDTM20050014",
+  "departement": "17",
+  "type": "PPRN-I",
+  "adresse": "17100 Saint-Vaize",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "18DDT20150002",
+  "departement": "18",
+  "type": "PPRN-I",
+  "adresse": "6 Route de Chabrolles 18320 Beffes",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 5.1
+ },
+ {
+  "id_gaspar": "19DDT20100011",
+  "departement": "19",
+  "type": "PPRN-I",
+  "adresse": "19120 Liourdres",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "21DDT20100007",
+  "departement": "21",
+  "type": "PPRN-I",
+  "adresse": "9 Chemin des Solaires 21490 Saint-Julien",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "22DDTM20110002",
+  "departement": "22",
+  "type": "PPRN-Multi",
+  "adresse": "36 Rue de la Grange 22190 Plérin",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "23DDT19840014",
+  "departement": "23",
+  "type": "PPRN-I",
+  "adresse": "6 La Jarge 23270 Saint-Dizier-les-Domaines",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "24DDT20160008",
+  "departement": "24",
+  "type": "PPRN-I",
+  "adresse": "1 Place d’Armes 24290 Montignac-Lascaux",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.7
+ },
+ {
+  "id_gaspar": "25DDT20100001",
+  "departement": "25",
+  "type": "PPRN-Mvt",
+  "adresse": "25660 Morre",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.6
+ },
+ {
+  "id_gaspar": "26DDT20050004",
+  "departement": "26",
+  "type": "PPRN-I",
+  "adresse": "80 Impasse des Huppes 26770 Saint-Pantaléon-les-Vignes",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "27DDT20010005",
+  "departement": "27",
+  "type": "PPRN-I",
+  "adresse": "3 Rue de la Mairie 27170 Grosley-sur-Risle",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.6
+ },
+ {
+  "id_gaspar": "28DDT19900007",
+  "departement": "28",
+  "type": "PPRN-I",
+  "adresse": "28630 Fontenay-sur-Eure",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ },
+ {
+  "id_gaspar": "29DDTM20010024",
+  "departement": "29",
+  "type": "PPRN-I",
+  "adresse": "14 Rue de Coat Pin 29300 Tréméven",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "2BDDTM20000007",
+  "departement": "2A",
+  "type": "PPRN-I",
+  "adresse": "20145 Sari-Solenzara",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "2BDDTM20000002",
+  "departement": "2B",
+  "type": "PPRN-I",
+  "adresse": "20235 Castello-di-Rostino",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "30DDTM20200008",
+  "departement": "30",
+  "type": "PPRN-I",
+  "adresse": "30700 Serviers-et-Labaume",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "31DDT20060020",
+  "departement": "31",
+  "type": "PPRN-Multi",
+  "adresse": "31110 Billière",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "PPRN-RGA_2025_0235",
+  "departement": "32",
+  "type": "PPRN-RGA",
+  "adresse": "1010 Chemin d'Enguilloux 32390 Gavarret-sur-Aulouste",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.8
+ },
+ {
+  "id_gaspar": "33DDTM20110004",
+  "departement": "33",
+  "type": "PPRN-Mvt",
+  "adresse": "8 Chemin de Saint Andrieux 33710 Tauriac",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 2.0
+ },
+ {
+  "id_gaspar": "34DDTM20110020",
+  "departement": "34",
+  "type": "PPRN-I",
+  "adresse": "34540 Balaruc-les-Bains",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "35DREAL20100004",
+  "departement": "35",
+  "type": "PPRN-L",
+  "adresse": "38 Rue de la Moinerie 35111 La Fresnais",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "36DDT20110081",
+  "departement": "36",
+  "type": "PPRN-I",
+  "adresse": "37 Rue Flandres Dunkerque 1940 36700 Clion",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.1
+ },
+ {
+  "id_gaspar": "37DDT19880002",
+  "departement": "37",
+  "type": "PPRN-Mvt",
+  "adresse": "37210 Vouvray",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "38RTM19760010",
+  "departement": "38",
+  "type": "PPRN-Multi",
+  "adresse": "30 Route Saint-Pierre de Feyteny 38119 Pierre-Châtel",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "Pierre-Châtel",
+   "?",
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.2
+ },
+ {
+  "id_gaspar": "25DREAL20110001",
+  "departement": "39",
+  "type": "PPRN-I",
+  "adresse": "39570 Revigny",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "40DDTM19970005",
+  "departement": "40",
+  "type": "PPRN-I",
+  "adresse": "54 rue des Alouettes 40300 Peyrehorade",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "41DDT19990003",
+  "departement": "41",
+  "type": "PPRN-Mvt",
+  "adresse": "2 Chemin des Dames Marie 41400 Montrichard Val de Cher",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "r",
+   "r",
+   "(périmètre non publié)"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "42DDT20100003",
+  "departement": "42",
+  "type": "PPRN-I",
+  "adresse": "42130 Saint-Étienne-le-Molard",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.1
+ },
+ {
+  "id_gaspar": "43PREF20070027",
+  "departement": "43",
+  "type": "PPRN-Mvt",
+  "adresse": "24 Rue du Château 43350 Borne",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "44DDTM20140031",
+  "departement": "44",
+  "type": "PPRN-L",
+  "adresse": "44770 Préfailles",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "45DDT20100003",
+  "departement": "45",
+  "type": "PPRN-I",
+  "adresse": "4 Les Pentes de la Rougerie 45700 Conflans-sur-Loing",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.9
+ },
+ {
+  "id_gaspar": "46DDT20060008",
+  "departement": "46",
+  "type": "PPRN-I",
+  "adresse": "46310 Concorès",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "PPRN-Mvt_2022_0007",
+  "departement": "47",
+  "type": "PPRN-Mvt",
+  "adresse": "47510 Foulayronnes",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ },
+ {
+  "id_gaspar": "48DDT20050015",
+  "departement": "48",
+  "type": "PPRN-I",
+  "adresse": "8 Rue du Lac 48300 Langogne",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "49DDT20080011",
+  "departement": "49",
+  "type": "PPRN-Mvt",
+  "adresse": "93 Place Charles de Foucauld 49400 Saumur",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.3
+ },
+ {
+  "id_gaspar": "PPRN-I_2024_0057",
+  "departement": "50",
+  "type": "PPRN-I",
+  "adresse": "556 Avenue des Vendéens 50400 Granville",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "51DDT20090008",
+  "departement": "51",
+  "type": "PPRN-Mvt",
+  "adresse": "7 Rue de Fagnières 51510 Saint-Gibrien",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "52DDT20030002",
+  "departement": "52",
+  "type": "PPRN-I",
+  "adresse": "52410 Chamouilley",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "53DDT20070007",
+  "departement": "53",
+  "type": "PPRN-Mvt",
+  "adresse": "10 Quai Carnot 53100 Mayenne",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "54DDT19560033",
+  "departement": "54",
+  "type": "PPRN-I",
+  "adresse": "54290 Haussonville",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "PPRN-I_2023_0001",
+  "departement": "55",
+  "type": "PPRN-I",
+  "adresse": "55000 Bar-le-Duc",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(périmètre non publié)"
+  ],
+  "raisons": [
+   "plan approuvé sur la commune sans carte publiée : couverture du bâtiment inconnue",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "56DDTM20120003",
+  "departement": "56",
+  "type": "PPRN-L",
+  "adresse": "34c Route de Pen Palud 56730 Saint-Gildas-de-Rhuys",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 2.2
+ },
+ {
+  "id_gaspar": "57DDT20170006",
+  "departement": "57",
+  "type": "PPRN-Mvt",
+  "adresse": "1bis Rue Saint Mihiel 57120 Rombas",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "58DDT20020013",
+  "departement": "58",
+  "type": "PPRN-I",
+  "adresse": "23 Route de Saint Sauveur 58310 Saint-Amand-en-Puisaye",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "59DDTM19860026",
+  "departement": "59",
+  "type": "PPRN-Mvt",
+  "adresse": "59790 Ronchin",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.6
+ },
+ {
+  "id_gaspar": "60DDT20050004",
+  "departement": "60",
+  "type": "PPRN-I",
+  "adresse": "60400 Noyon",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "61DDT20100003",
+  "departement": "61",
+  "type": "PPRN-I",
+  "adresse": "61250 Hauterive",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "62DDTM20190004",
+  "departement": "62",
+  "type": "PPRN-I",
+  "adresse": "62920 Gonnehem",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "63DDT20180001",
+  "departement": "63",
+  "type": "PPRN-Mvt",
+  "adresse": "63111,63115 Mur-sur-Allier",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.8
+ },
+ {
+  "id_gaspar": "64DDTM20000005",
+  "departement": "64",
+  "type": "PPRN-I",
+  "adresse": "23 Rue du Bois 64510 Boeil-Bezing",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "65DDT20110005",
+  "departement": "65",
+  "type": "PPRN-I",
+  "adresse": "20 Chemin du Moulin 65500 Pujo",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "66DDTM19960006",
+  "departement": "66",
+  "type": "PPRN-Multi",
+  "adresse": "66300 Terrats",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "67DREAL20120003",
+  "departement": "67",
+  "type": "PPRN-I",
+  "adresse": "67113 Blaesheim",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.0
+ },
+ {
+  "id_gaspar": "68DDT20060002",
+  "departement": "68",
+  "type": "PPRN-Mvt",
+  "adresse": "68720 Saint-Bernard",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "69DDT20120004",
+  "departement": "69",
+  "type": "PPRN-I",
+  "adresse": "69480 Anse",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ },
+ {
+  "id_gaspar": "70DDT20060010",
+  "departement": "70",
+  "type": "PPRN-I",
+  "adresse": "70360 Pontcey",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "71DDT19970010",
+  "departement": "71",
+  "type": "PPRN-I",
+  "adresse": "71530 Fragnes-La Loyère",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "BA",
+   "R"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "bâtiment à cheval : une partie seulement est dans une zone soumise à obligations"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.9
+ },
+ {
+  "id_gaspar": "72DDT20070002",
+  "departement": "72",
+  "type": "PPRN-Mvt",
+  "adresse": "72800 Le Lude",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "73PREF19970065",
+  "departement": "73",
+  "type": "PPRN-Multi",
+  "adresse": "185 Chemin de la chollière 73710 Pralognan-la-Vanoise",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu",
+   "les sources publiques ne concordent pas"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "74DDT20070010",
+  "departement": "74",
+  "type": "PPRN-Multi",
+  "adresse": "74350 Cruseilles",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "?"
+  ],
+  "raisons": [
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "75DGPR19880002",
+  "departement": "75",
+  "type": "PPRN-Mvt",
+  "adresse": "75001,75002,75003,75004,75005,75006,75007,75008,75009,75010,75011,75012,75013,75014,75015,75016,75116,75017,75018,75019,75020 Paris",
+  "etat": "ok",
+  "mesure": null,
+  "verdict": null,
+  "confiance": null,
+  "zones": [],
+  "raisons": null,
+  "plan_teste_present": false,
+  "duree_s": 0.6
+ },
+ {
+  "id_gaspar": "76DDTM20040008",
+  "departement": "76",
+  "type": "PPRN-I",
+  "adresse": "76530 Grand-Couronne",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "77DDT20100002",
+  "departement": "77",
+  "type": "PPRN-I",
+  "adresse": "77860 Couilly-Pont-aux-Dames",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "PPRN-Mvt_2022_0003",
+  "departement": "78",
+  "type": "PPRN-Mvt",
+  "adresse": "78520 Follainville-Dennemont",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "79DDT20070002",
+  "departement": "79",
+  "type": "PPRN-I",
+  "adresse": "79100 Sainte-Verge",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "80DDTM20100002",
+  "departement": "80",
+  "type": "PPRN-L",
+  "adresse": "19 Lotissement du Mont Adam 80120 Rue",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 4.3
+ },
+ {
+  "id_gaspar": "81DDT20110005",
+  "departement": "81",
+  "type": "PPRN-I",
+  "adresse": "1 Impasse de Montplaisir le Haut 81270 Labastide-Rouairoux",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.6
+ },
+ {
+  "id_gaspar": "82DDT20110027",
+  "departement": "82",
+  "type": "PPRN-Mvt",
+  "adresse": "82200 Lizac",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.4
+ },
+ {
+  "id_gaspar": "83DDTM19790006",
+  "departement": "83",
+  "type": "PPRN-Mvt",
+  "adresse": "173 Chemin de la Baro Nuecho 83330 Le Beausset",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ },
+ {
+  "id_gaspar": "84DREAL20130004",
+  "departement": "84",
+  "type": "PPRN-I",
+  "adresse": "424 Chemin des Chênes Blancs 84430 Mondragon",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu",
+   "emprise du bâtiment inconnue : point adresse"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.0
+ },
+ {
+  "id_gaspar": "85DDTM20120007",
+  "departement": "85",
+  "type": "PPRN-Multi",
+  "adresse": "11 Rue du moulin neuf 85450 Sainte-Radégonde-des-Noyers",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "86DDT20160013",
+  "departement": "86",
+  "type": "PPRN-I",
+  "adresse": "50 Allée de la Morinière 86130 Dissay",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "87DDT20060005",
+  "departement": "87",
+  "type": "PPRN-I",
+  "adresse": "18 allée Murillo 87100 Limoges",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "88DDT20160030",
+  "departement": "88",
+  "type": "PPRN-I",
+  "adresse": "7 Rue Lutenbacher 88540 Bussang",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.2
+ },
+ {
+  "id_gaspar": "PPRN-I_2025_0034",
+  "departement": "89",
+  "type": "PPRN-I",
+  "adresse": "89700 Épineuil",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "PPRN-I_2023_0091",
+  "departement": "90",
+  "type": "PPRN-I",
+  "adresse": "90100 Faverois",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.1
+ },
+ {
+  "id_gaspar": "91DDT20130001",
+  "departement": "91",
+  "type": "PPRN-I",
+  "adresse": "91940 Gometz-le-Châtel",
+  "etat": "ok",
+  "mesure": "RVPAPI",
+  "verdict": "orientation_papi",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [],
+  "plan_teste_present": true,
+  "duree_s": 1.6
+ },
+ {
+  "id_gaspar": "75DRIEA IF19840007",
+  "departement": "92",
+  "type": "PPRN-Mvt",
+  "adresse": "92120 Montrouge",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ },
+ {
+  "id_gaspar": "93DDT20090002",
+  "departement": "93",
+  "type": "PPRN-I",
+  "adresse": "93400 Saint-Ouen-sur-Seine",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "94DDT20090002",
+  "departement": "94",
+  "type": "PPRN-I",
+  "adresse": "94290 Villeneuve-le-Roi",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 3.4
+ },
+ {
+  "id_gaspar": "95DDT20130014",
+  "departement": "95",
+  "type": "PPRN-Mvt",
+  "adresse": "95100 Argenteuil",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)",
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.4
+ },
+ {
+  "id_gaspar": "971DEAL20050011",
+  "departement": "971",
+  "type": "PPRN-Multi",
+  "adresse": "97129 Lamentin",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "972DEAL20150005",
+  "departement": "972",
+  "type": "PPRN-Multi",
+  "adresse": "7 Chemin des Pavillons 97221 Le Carbet",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.3
+ },
+ {
+  "id_gaspar": "973DEAL19990007",
+  "departement": "973",
+  "type": "PPRN-I",
+  "adresse": "97355 Macouria",
+  "etat": "ok",
+  "mesure": "aucune",
+  "verdict": "non_eligible",
+  "confiance": "moyen",
+  "zones": [],
+  "raisons": [
+   "aucune zone réglementaire publiée sous le bâtiment"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.7
+ },
+ {
+  "id_gaspar": "974DEAL20210001",
+  "departement": "974",
+  "type": "PPRN-Multi",
+  "adresse": "97413 Cilaos",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(zone inconnue)"
+  ],
+  "raisons": [
+   "seul le périmètre du plan est connu, pas la zone",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 2.4
+ },
+ {
+  "id_gaspar": "976DE20100009",
+  "departement": "976",
+  "type": "PPRN-Multi",
+  "adresse": "97660 Dembeni",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(périmètre non publié)"
+  ],
+  "raisons": [
+   "plan approuvé sur la commune sans carte publiée : couverture du bâtiment inconnue",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.2
+ },
+ {
+  "id_gaspar": "978PREF20180001",
+  "departement": "978",
+  "type": "PPRN-Multi",
+  "adresse": "9 Allée des Madras 97150 Saint-Martin",
+  "etat": "ok",
+  "mesure": "ETPPRN",
+  "verdict": "a_verifier",
+  "confiance": "a_verifier",
+  "zones": [
+   "(périmètre non publié)"
+  ],
+  "raisons": [
+   "plan approuvé sur la commune sans carte publiée : couverture du bâtiment inconnue",
+   "règlement de la zone pas encore lu"
+  ],
+  "plan_teste_present": true,
+  "duree_s": 1.5
+ }
+]

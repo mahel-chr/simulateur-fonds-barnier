@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 2BDDTM20140001
+  code_zone: zone bleu fonce-risque fort plaine
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 2BDDTM20140001_reglement_serrra-di-fiumorbu.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/Fiumorbo/2BDDTM20140001_reglement_serrra-di-fiumorbu.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 0.917
+validation: null
+date_lecture: '2026-12-28T15:50:35+00:00'

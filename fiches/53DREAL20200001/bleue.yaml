@@ -1,0 +1,195 @@
+fiche:
+  id_gaspar: 53DREAL20200001
+  code_zone: bleue
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: collectivites
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 37
+      phrase: Dans les cas de réfection, d’extension ou de création de réseau, mettre
+        en place des clapets anti- retour sur les réseaux d’assainissement afin d’empêcher
+        la remontée des eaux de crues via les réseaux. Les clapets anti-retours se
+        positionnent à l’exutoire du réseau pour le pluvial et aux sorties des déversoirs
+        d’orage pour les eaux usées.
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: activites
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De se doter d’un dispositif de mise hors circuit pour l’ensemble des
+        réseaux (gaz, téléphone, électricité) situés en dessous de la cote de référence
+        (sauf alimentation étanche de pompe submersible) ou d’être rétablis au-dessus
+        de la cote de référence ;
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: activites
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De fixer ou lester les citernes (cuves de gaz ou de fioul, …) afin qu’elles
+        ne soient pas déplacées ou renversées, au risque de générer une pollution
+        ;
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: activites
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De prendre les mesures nécessaires pour éviter la flottaison d’objets.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De matérialiser l’emprise des piscines et des bassins par un balisage
+        facilitant leur repérage afin d’éviter le risque de chute dans ces derniers
+        de toute personne, et notamment des services de secours. En effet, en cas
+        d’inondation, les bassins et les piscines ne sont plus visibles en raison
+        de la turbidité de l’eau.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De placer les produits polluants au-dessus de la cote de référence ou
+        dans des récipients étanches et fixés ou lestés afin de ne pas être renversés.
+  - mesure: diagnostic_vulnerabilite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De réaliser un diagnostic de vulnérabilité des bâtiments afin d’évaluer
+        les espaces inondables en fonction de l'altimétrie réelle des planchers, les
+        matériels ou stockages susceptibles d'être touchés par l'eau et de définir
+        les adaptations techniques et mesures à réaliser pour réduire la vulnérabilité
+        et améliorer la résilience de l’établissement en cas d’inondation. Le diagnostic
+        doit être effectué par des
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: De placer hors d’eau (surélever au-dessus de la cote de référence, déplacer
+        ou disposer une barrière permanente) tous les éléments de chauffage de climatisation
+        ou de ventilation sensibles (chaudières, pompe à chaleurs, radiateurs électriques,
+        ...) ;
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: De réaliser des circuits électriques distincts entre les parties du
+        bien inondable et les parties hors d’eau, réaliser un circuit descendant pour
+        les parties inondables et prévoir un système de coupure automatique pour la
+        partie des réseaux alimentant les espaces situés en dessous de la cote de
+        référence ;
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: D’équiper les ouvrants de batardeaux* à poser en cas de crue notamment
+        lors des crues fréquentes, et prévoir l’obturation temporaire des gaines de
+        réseaux, bouches d’aération, de ventilation, …
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: D’équiper les ouvrants de batardeaux* à poser en cas de crue notamment
+        lors des crues fréquentes, et prévoir l’obturation temporaire des gaines de
+        réseaux, bouches d’aération, de ventilation, …
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: De remplacer les matériaux sensibles à l'eau situés en dessous de la
+        cote de référence par des matériaux hydrofuges ou peu sensibles à l'eau (traiter,
+        si possible, les matériaux putrescibles ou sensibles à la corrosion avec des
+        produits hydrofuges ou anti-corrosifs) ;
+  - mesure: objets_flottants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: 'De prendre les mesures nécessaires pour éviter la flottaison d’objets
+        :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues:
+  - Q1000
+source:
+  fichier: 05_Règlement_IndC.pdf
+rapport_lecture:
+  sections_lues:
+  - 4.3 VIS-A-VIS DES CONSTRUCTIONS EXISTANTES A LA DATE D’APPROBATION DU PPRI (p.
+    13)
+  - 1 MESURES DE REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES EXISTANTS
+    (p. 37)
+  - 1.1 MESURES OBLIGATOIRES (p. 37)
+  - 1.1.1 POUR LES COLLECTIVITES TERRITORIALES (p. 37)
+  - 1.1.2 LES ETABLISSEMENTS SENSIBLES ET STRATEGIQUES, LES ADMINISTRATIONS, LES ACTIVITES
+    ECONOMIQUES, CULTURELLES ET SPORTIVES (p. 38)
+  - 1.1.3 POUR LES PARTICULIERS (p. 38)
+  - 1.2 MESURES RECOMMANDEES (p. 38)
+  - 1.2.1 A TOUS PROPRIETAIRES (p. 38)
+  - 1.2.2 AUX COLLECTIVITES ET GESTIONNAIRES DE RESEAUX (p. 39)
+  - 2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 40)
+  - 2.1 MESURES DE PREVENTION (p. 0)
+  - 2.1.1 INFORMATION DE LA POPULATION INCOMBANT A LA COMMUNE (p. 40)
+  - 2.1.2 AFFICHAGE DES CONSIGNES DE SECURITE (p. 40)
+  - 2.1.3 ENTRETIEN DES COURS D’EAU PAR LES RIVERAINS (p. 41)
+  - 2.1.4 ENTRETIEN ET GESTION OPTIMALE DES OUVRAGES PAR LEUR PROPRIETAIRE (p. 41)
+  - 2.1.5 RECOMMANDATIONS DE GESTION DES EAUX PLUVIALES (p. 42)
+  - 2.1.6 RECOMMANDATIONS QUANT A L’ACTIVITE AGRICOLE (p. 42)
+  - 2.2 MESURES DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 2.2.1 PLAN COMMUNAL DE SAUVEGARDE (p. 43)
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: texte
+    part_lisible: 1.0
+    pages_image: []
+validation: null
+date_lecture: '2026-12-09T13:16:41+00:00'

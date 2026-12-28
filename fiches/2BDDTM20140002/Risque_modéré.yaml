@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 2BDDTM20140002
+  code_zone: Risque modéré
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 2BDDTM20140002_reglement_talasani.pdf
+  url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/2BDDTM20140002_reglement_talasani.pdf
+  lecture: automatique (règles), sans seconde lecture
+rapport_lecture:
+  sections_lues:
+  - ARTICLE 5 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 32)
+  controles: []
+  ecarts: []
+
+  tri:
+    nature: mixte
+    part_lisible: 0.851
+validation: null
+date_lecture: '2026-12-28T15:50:39+00:00'
