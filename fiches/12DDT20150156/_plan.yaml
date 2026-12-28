@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 12DDT20150156
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 12DDT20150156
+    - REGLEMENT_PPR - PPRi_lotAmont3 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/12DDT20150156/document/77b6af51-257a-45b5-8b89-7b469f548fec
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.941
+validation: null
+date_lecture: '2026-12-28T17:48:21+00:00'

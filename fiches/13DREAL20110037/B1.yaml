@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 13DREAL20110037
+  code_zone: B1
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DREAL20110037/document/80c452cf-7a9a-415e-8cc9-0151386559e0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre III REGLES APPLICABLES AUX BIENS EXISTANTS (p. 0)
+  - Titre III REGLES APPLICABLES AUX BIENS EXISTANTS (p. 32)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.884
+validation: null
+date_lecture: '2026-12-28T17:48:42+00:00'

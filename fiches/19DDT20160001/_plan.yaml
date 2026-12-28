@@ -1,0 +1,104 @@
+fiche:
+  id_gaspar: 19DDT20160001
+  code_zone: '*'
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: 'dans les cas de réfection, d’extension ou de création de réseau : mettre
+        en place des clapets anti-retour sur les réseaux d’assainissement (à l’exutoire
+        pour le pluvial et aux sorties des déversoirs d’orage pour les eaux usées)
+        afin d’empêcher la remontée des eaux de crues via les réseaux. 1-2 Pour les
+        activités économiques'
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: réaliser un diagnostic de vulnérabilité définissant les mesures de réduction
+        de vulnérabilité à réaliser,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: fixer ou lester les citernes (cuves de gaz ou de fioul …) afin qu’elles
+        ne soient pas déplacées ou renversées et ne génèrent pas de pollutions et
+        placer ou prolonger par un moyen adéquat, les orifices et évents au-dessus
+        de la cote de référence,
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: prendre les mesures pour éviter la flottaison d’objets,
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: les réseaux (gaz, téléphone, électricité) situés au-dessous de la cote
+        de référence (sauf alimentation étanche de pompe submersible) devront être
+        dotés d’un dispositif de mise hors circuit ou rétablis au-dessus de la cote
+        de référence.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: matérialiser l’emprise des piscines et bassins par un balisage facilitant
+        leur repérage afin d’éviter le risque de chute dans le bassin de toute personne
+        et notamment des services de secours (en cas d’inondation, les bassins et
+        les piscines ne sont plus visibles en raison de la turbidité de l’eau),
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: placer les produits polluants au-dessus de la cote de référence ou dans
+        des récipients étanches et fixés ou lestés afin de ne pas être renversés,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/19DDT20160001/document/ab799400-9733-46e3-8cf5-1037980f3f30
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Chapitre 1 Mesures obligatoires (p. 38)
+  - Titre IV Mesures de prévention, de protection et de sauvegarde (p. 41)
+  - Titre III du règlement du PPRI «Mesures sur les biens et activités existants»
+    (p. 63)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.623
+validation: null
+date_lecture: '2026-12-28T17:44:21+00:00'

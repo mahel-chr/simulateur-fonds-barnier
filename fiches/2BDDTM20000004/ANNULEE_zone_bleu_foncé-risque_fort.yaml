@@ -1,0 +1,55 @@
+fiche:
+  id_gaspar: 2BDDTM20000004
+  code_zone: ANNULEE_zone bleu foncé-risque fort
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: de personnes (commerce ou artisanat, entrepôts commerciaux, locaux industriels,
+        bureaux, centres de soins, établissements d’enseignement,…) à condition qu'il
+        n'ait pas pour effet d'augmenter le nombre de personnes rassemblées, qu’il
+        n’y ait pas d’augmentation de l’em- prise au sol et qu'il n'y ait pas de changement
+        de destination autre que celui prévu dans l'ar- ticle 5-3. Les effectifs reçus
+        devront disposer d'un
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2BDDTM20000004/document/68f8c802-0c6f-4d30-b879-6752a1ecf337
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5 Dans un souci de mise en sécurité des constructions existantes, les surélévations
+    mesurées (p. 8)
+  - 'Article 4 Prescriptions relatives aux constructions existantes : (p. 0)'
+  - 2 Mesures recommandées aux particuliers possédant un bien existant avant l'approbation
+    du PPRI (p. 9)
+  - 5 L'aménagement des constructions existantes à usage d'hébergement (hébergements
+    hôte- (p. 11)
+  - 6 L'aménagement des constructions existantes qui sont de nature à favoriser un
+    rassemblement (p. 11)
+  - 9 L’augmentation de l’emprise au sol des bâtiments existants pour la création
+    de locaux sani- (p. 11)
+  - 4 L'aménagement et l’extension des constructions existantes à usage d'hébergement
+    (p. 12)
+  - 5 L'aménagement et l’extension des constructions existantes qui sont de nature
+    à favoriser un (p. 13)
+  - 8 L’augmentation de l’emprise au sol des bâtiments existants pour la création
+    de locaux (p. 13)
+  - 11 L’augmentation de l’emprise au sol des bâtiments existants pour la création
+    de locaux (p. 15)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:48+00:00'

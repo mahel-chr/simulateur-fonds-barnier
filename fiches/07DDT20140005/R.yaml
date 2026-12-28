@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 07DDT20140005
+  code_zone: R
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/07DDT20140005/document/d995d5ba-3466-4304-b9f3-88d76eb47114
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.929
+validation: null
+date_lecture: '2026-12-28T17:47:30+00:00'

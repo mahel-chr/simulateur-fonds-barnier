@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 26DDT20000007
+  code_zone: ZO
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/26DDT20000007/document/8708bdaa-d8e8-4c8c-b429-5a602c694d1a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2 Qu’en est-il des biens et activités existants antérieurement à la publication
+    (p. 10)
+  - Article 5 Les mesures prescrites aux bâtiments existants peuvent-elles bénéficier
+    (p. 10)
+  - TITRE 7 Mesures de prévention, de protection et de sauvegarde (p. 43)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.868
+validation: null
+date_lecture: '2026-12-28T17:50:02+00:00'

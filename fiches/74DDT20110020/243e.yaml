@@ -1,0 +1,151 @@
+fiche:
+  id_gaspar: 74DDT20110020
+  code_zone: 243e
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'X 2.3. La démolition et la reconstruction des bâtiments existants (y
+        compris après sinistre, si ce dernier n’est pas lié aux phénomènes torrentiels),
+        sans augmentation des enjeux, et sous réserve des prescriptions suivantes
+        :  Les redans ou angles rentrants sur les façades exposées à l''écoulement
+        initial sont à éviter ;  Aucune pièce d’habitation ne sera réalisée au rez-de-chaussée
+        (pièces destinées à l''occupation'
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'X 2.3. La démolition et la reconstruction des bâtiments existants (y
+        compris après sinistre, si ce dernier n’est pas lié aux phénomènes torrentiels),
+        sans augmentation des enjeux, et sous réserve des prescriptions suivantes
+        :  Les redans ou angles rentrants sur les façades exposées à l''écoulement
+        initial sont à éviter ;  Aucune pièce d’habitation ne sera réalisée au rez-de-chaussée
+        (pièces destinées à l''occupation'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'X 2.3. La démolition et la reconstruction des bâtiments existants (y
+        compris après sinistre, si ce dernier n’est pas lié aux phénomènes torrentiels),
+        sans augmentation des enjeux, et sous réserve des prescriptions suivantes
+        :  Les redans ou angles rentrants sur les façades exposées à l''écoulement
+        initial sont à éviter ;  Aucune pièce d’habitation ne sera réalisée au rez-de-chaussée
+        (pièces destinées à l''occupation'
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: X 2.12. Les abris légers directement liées à l’exploitation agricole,
+        forestière et piscicole, sans stockage de produits polluants, ni de matériaux
+        susceptibles de créer un sur-aléa, sous réserve qu’ils ne soient pas destinés
+        à l’occupation humaine et qu’ils ne soient pas des ouvrages structurants pour
+        l’exploitation. 3. Camping / Caravanage X 3.1. Interdit REGLEMENTATION DES
+        PROJETS NOUVEAUX Prescriptions Règlement
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: X 2.11. Les abris légers directement liées à l’exploitation agricole,
+        forestière et piscicole, sans stockage de produits polluants, ni de matériaux
+        susceptibles de créer un sur-aléa, sous réserve qu’ils ne soient pas destinés
+        à l’occupation humaine et qu’ils ne soient pas des ouvrages structurants pour
+        l’exploitation. 3. Camping / Caravanage X 3.1. Interdit REGLEMENTATION DES
+        PROJETS NOUVEAUX Prescriptions Règlement
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 54
+      phrase: 'Dans un délai de 5 ans à compter de la date d’approbation du présent
+        PPR, compensation des terrassements en déblai et en remblai générateurs d’instabilités
+        de terrain par des ouvrages de soutènement calculés pour reprendre la poussée
+        des terres. 2. Camping / Caravanage Pour chaque terrain aménagé, exposé à
+        un risque naturel prévisible : respect des prescriptions d’alerte, d’information
+        et d’évacuation prescrites par'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 58
+      phrase: 'Règlement I Type de zone : Torrentiel risque faible 1. Constructions,
+        occupations et utilisations du sol Mesures recommandées Contrôle des objets
+        flottants, dangereux ou polluants : dans un délai de 2 ans à compter de la
+        date d’approbation du présent PPR, les citernes à l’air libre seront amarrées
+        à un massif de béton servant de lest. Les citernes enterrées seront lestées
+        et ancrées. Dans le cas des citernes'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 58
+      phrase: 'Dans un délai de 5 ans : réalisation des protections définies par l’étude
+        et application des mesures définies par l’étude. 3. Camping / Caravanage Pour
+        chaque terrain aménagé, exposé à un risque naturel prévisible : respect des
+        prescriptions d’alerte, d’information et d’évacuation prescrites par le maire
+        ou, le cas échéant, par le préfet. (article L 443-2 du Code de l’Urbanisme.)
+        Règlement J Type de zone :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110020/document/130d78a1-523f-4005-a075-296b29475cef
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - X Les bâtiments existants dans ces zones, à la date d’approbation du PPR, peuvent
+    continuer à (p. 6)
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 16)
+  - 2.6.2 Les constructions existantes (p. 18)
+  - 'X 2.12. Les annexes de constructions existantes de type garage ne sont autorisées
+    que si : (p. 28)'
+  - X 2.2. L’aménagement de pièces habitables situées à l’étage des constructions
+    existantes. (p. 29)
+  - X 2.2. La démolition et la reconstruction des bâtiments existants (y compris après
+    sinistre, si (p. 31)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 48)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 63)
+  controles:
+  - 'produits_polluants/interdit : citation introuvable mot pour mot à la page 30'
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    31'
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 58'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.971
+validation: null
+date_lecture: '2026-12-28T17:55:01+00:00'

@@ -1,0 +1,161 @@
+fiche:
+  id_gaspar: 11DDTM20110010
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 48
+      phrase: Pour tous les autres biens situés en zone inondable Le propriétaire
+        du bien est dans l’obligation de mener un auto-diagnostic de vulnérabilité
+        de l'habitation, à l'aide de la fiche jointe en annexe au présent règlement,
+        afin d'identifier les critères de vulnérabilité puis de définir et de programmer
+        les mesures de réduction de vulnérabilité associées. ➢ Installations de batardeau
+        x, i dentification ou création d'un
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 48
+      phrase: Pour tous les autres biens situés en zone inondable Le propriétaire
+        du bien est dans l’obligation de mener un auto-diagnostic de vulnérabilité
+        de l'habitation, à l'aide de la fiche jointe en annexe au présent règlement,
+        afin d'identifier les critères de vulnérabilité puis de définir et de programmer
+        les mesures de réduction de vulnérabilité associées. ➢ Installations de batardeau
+        x, i dentification ou création d'un
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 48
+      phrase: Pour tous les autres biens situés en zone inondable Le propriétaire
+        du bien est dans l’obligation de mener un auto-diagnostic de vulnérabilité
+        de l'habitation, à l'aide de la fiche jointe en annexe au présent règlement,
+        afin d'identifier les critères de vulnérabilité puis de définir et de programmer
+        les mesures de réduction de vulnérabilité associées. ➢ Installations de batardeau
+        x, i dentification ou création d'un
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 49
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers) Ces travaux sont à réaliser
+        dans un délai de 5 ans à partir de l'approbation du présent PPR.  arrimer
+        les cuves et bouteilles
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 49
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers) Ces travaux sont à réaliser
+        dans un délai de 5 ans à partir de l'approbation du présent PPR.  arrimer
+        les cuves et bouteilles
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 49
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers) Ces travaux sont à réaliser
+        dans un délai de 5 ans à partir de l'approbation du présent PPR.  arrimer
+        les cuves et bouteilles
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 49
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers) Ces travaux sont à réaliser
+        dans un délai de 5 ans à partir de l'approbation du présent PPR.  arrimer
+        les cuves et bouteilles
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 49
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers) Ces travaux sont à réaliser
+        dans un délai de 5 ans à partir de l'approbation du présent PPR.  arrimer
+        les cuves et bouteilles
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+        - REGLEMENT_PPR - Carcassonne (s.d.)
+      page: 49
+      phrase: En cas d’impossibilité technique ou/et économique, des solutions alternatives
+        à caractère collectif pourront se substituer à cette disposition. Les propriétaires
+        ou exploitants apporteront les justificatifs nécessaires à l’application de
+        cette mesure (notamment l’altimétrie des planchers) Ces travaux sont à réaliser
+        dans un délai de 5 ans à partir de l'approbation du présent PPR.  arrimer
+        les cuves et bouteilles
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 11DDTM20110010
+    - REGLEMENT_PPR - Carcassonne (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20110010/document/f4462554-ec92-4432-8dff-680eef6e4463
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre III RÈGLES CONCERNANT LA RÉDUCTION DE LA VULNÉRABILITÉ (p. 46)
+  - Titre IV du règlement du PPRI « Mesures sur les biens et activités existants »
+    (p. 57)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.968
+validation: null
+date_lecture: '2026-12-28T17:48:05+00:00'

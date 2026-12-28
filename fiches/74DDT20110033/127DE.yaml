@@ -23,16 +23,15 @@ fiche:
 source:
   fichier: 74215D+E.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110033_REG/74215D+E.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
   - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 6)
   controles: []
   ecarts:
   - 'mots-clés d''obligation non retenus par la lecture : [''mise_hors_eau_equipements'']'
-
   tri:
     nature: mixte
     part_lisible: 0.857
 validation: null
-date_lecture: '2026-12-28T15:51:01+00:00'
+date_lecture: '2026-12-28T17:39:21+00:00'

@@ -1,0 +1,47 @@
+fiche:
+  id_gaspar: 971DEAL19990005
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 971DEAL19990005
+        - REGLEMENT_PPR - règlement de TerreDeBas (s.d.)
+      page: 51
+      phrase: Assurer la protection des dépôts existants d’objets ou de produits dangereux
+        ou polluants. * * * * * 51 / 51
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 971DEAL19990005
+    - REGLEMENT_PPR - règlement de TerreDeBas (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/971DEAL19990005/document/f35f077b-5d79-4981-b797-240d650f9a23
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 Les mesures de prévention, de protection et de sauvegarde. (p. 13)
+  - 8.4 Mesures relatives aux biens et activités existants (p. 14)
+  - 8.5 Mesures de prévention, de protection et de sauvegarde (p. 15)
+  - CHAPITRE II MESURES RELATIVES AUX BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - CHAPITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 28)
+  - Article 3.1 Mesures obligatoires (p. 29)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 37)
+  - Article 3.1 Mesures obligatoires. (p. 38)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 44)
+  - Article 3.1 Mesures obligatoires. (p. 45)
+  - CHAPITRE II MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 50)
+  - Article 3.1 Mesures obligatoires. (p. 51)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.98
+validation: null
+date_lecture: '2026-12-28T17:57:43+00:00'

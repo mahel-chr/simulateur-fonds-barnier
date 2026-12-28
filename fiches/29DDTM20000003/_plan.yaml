@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 29DDTM20000003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/29DDTM20000003/document/dd9939ee-038e-4116-86a7-3a8b960a75b9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE V MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 24)
+  - TITRE V Chapitre Unique - Mesures de prévention, de protection et de sauvegarde
+    CHAPITRE UNIQUE (p. 25)
+  - TITRE V Chapitre Unique - Mesures de prévention, de protection et de sauvegarde
+    (p. 26)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.906
+validation: null
+date_lecture: '2026-12-28T17:44:22+00:00'

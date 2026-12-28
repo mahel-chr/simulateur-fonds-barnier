@@ -1,0 +1,69 @@
+fiche:
+  id_gaspar: PPRN-Mvt_2025_0004
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 7
+      phrase: les orifices de remplissage des citernes cuves et fosses devront être
+        situés au-dessus de la cote de référence. Les évents devront être situés au
+        moins un mètre au-dessus de la cote de référence ;
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: en cas d'extension d'une construction à usage d'habitation, il devra
+        être prévu l'aménagement d'un niveau refuge
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: les réseaux électriques situés au-dessous de la cote de référence (sauf
+        alimentation étanche de pompe submersible) devront être dotés de dispositifs
+        de mise hors circuit automatique permettant d'isoler les parties inondées,
+        de manière à assurer la continuité du service en période d'inondation ;
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 10
+      phrase: pour l'exploitation des carrières, toutes dispositions soient prises
+        pour pouvoir évacuer les engins et matériels mobiles, ainsi que les produits
+        dangereux ou polluants en cas de montée des eaux, y compris les jours fériés
+        ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Mvt_2025_0004/document/f68a6db0-bd79-46e1-b43a-cc6c45e62f62
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '4.1 Prescriptions applicables aux biens existants et aux activités en zones rouge
+    et bleue : (p. 7)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T18:02:33+00:00'

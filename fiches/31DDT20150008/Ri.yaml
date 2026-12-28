@@ -1,0 +1,109 @@
+fiche:
+  id_gaspar: 31DDT20150008
+  code_zone: Ri
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possible. 3.2.7 Les travaux de
+        démolition de Ne pas augmenter la vulnérabilité d’autres sites ou bâti- rouge
+        Ri construction. ments (une étude d’ensemble devra
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 23
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possible. 3.1.5 Les constructions
+        et installations directement liées à la pratique du Limiter l’emprise au sol
+        à 10 m² par parcelle d’usage. jardinage à
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 24
+      phrase: Pour les stockages de produits polluants ou flottants, se référer au
+        chapitre « utilisation du sol » dans le règle- ment toutes zones). 3.1.9 Les
+        cuves et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 24
+      phrase: Pour les stockages de produits polluants ou flottants, se référer au
+        chapitre « utilisation du sol » dans le règle- ment toutes zones). 3.1.9 Les
+        cuves et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: Cette étude aura notamment pour objet le dimensionnement des fondations
+        qui devront résister à des affouillements, à des tassements ou à des érosions
+        localisées 3.2 Rendre les réseaux d’eau pluviale et d’assainissement étanches,
+        les équiper de clapets anti-retour, et verrouiller les tampons pour les parties
+        inférieures des réseaux d’assainissement et pluvial pouvant être mises en
+        charge. hachurée GHi grise Zone
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: 'Dans le cas d’une implantation de réseau d’eau, d’une construction
+        de piscine et de tous dispositifs de retenue d’eau : stabilité des parois
+        de la fouille en phase travaux, stabilité, étanchéité des canalisations à
+        long terme (favoriser les conduites souples), dispositif d’évacuation des
+        eaux en cas de fuite, tout rejet dans la pente est 3.1.1.3 interdit, impact
+        sur les conditions naturelles d’écoulements et sur'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues:
+  - BFg
+  - Bg
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150008/document/a1db10e6-4781-499e-81a6-d8394a8381bc
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 18)
+  - 3.2 Constructions existantes (p. 24)
+  - 3.2 Constructions existantes (p. 30)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    49)
+  - 4.5 Mesures imposées pour les biens et les activités existantes en zone de mouvements
+    (p. 50)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.985
+validation: null
+date_lecture: '2026-12-28T17:50:37+00:00'

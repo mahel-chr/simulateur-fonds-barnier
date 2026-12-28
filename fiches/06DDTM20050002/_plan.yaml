@@ -1,0 +1,43 @@
+fiche:
+  id_gaspar: 06DDTM20050002
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: Il peut arriver qu'un site soit concerné par plusieurs directions de
+        propagation ; il convient alors de retenir les dispositions les plus contraignantes
+        pour chacune α d’elle. α PPR mouvements de terrain Gorbio 12 Hauteur des renforcements
+        Les renforcements de façades permettant de résister aux dépressions et surpressions
+        font référence à la notion de hauteur par rapport au terrain naturel, qu’il
+        convient
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20050002/document/4ca3ad13-1769-4c42-83dd-65f8a41a84cf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE. (p. 0)
+  - Article III.1 Obligations pour les biens et activités existants (p. 0)
+  - Article III.2 Recommandations pour les biens et activités existants (p. 0)
+  - Article III.1 Obligations pour les biens et activités existants (p. 9)
+  - Article III.2 Recommandations pour les biens et activités existants (p. 9)
+  - Article III.5 Recommandations pour les biens et activités existants (p. 10)
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 11'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.923
+validation: null
+date_lecture: '2026-12-28T17:45:39+00:00'

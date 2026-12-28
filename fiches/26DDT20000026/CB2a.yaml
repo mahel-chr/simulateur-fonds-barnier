@@ -9,15 +9,17 @@ fiche:
 source:
   fichier: 26DDT20000026_reglement.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT026A/PPRN/reglements/26DDT20000026_reglement.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - TITRE V H - MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE. 36 (p. 0)
+  - 2 Sont distinguées les mesures recommandées et les mesures obligatoires ; le délai
+    fixé (p. 9)
   - TITRE VII MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 36)
   controles: []
   ecarts: []
-
   tri:
     nature: mixte
     part_lisible: 0.694
 validation: null
-date_lecture: '2026-12-28T15:50:25+00:00'
+date_lecture: '2026-12-28T17:38:46+00:00'

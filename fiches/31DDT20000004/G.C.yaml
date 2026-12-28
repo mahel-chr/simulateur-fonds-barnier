@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 31DDT20000004
+  code_zone: G.C
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: nt - - Document not available 14/10/2024 Règlement du PPR 31DDT20000004
+    - REGLEMENT_PPR - lacroix_falgarde (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20000004/document/99c7fc2a-e99a-45b7-806e-1eab9b4068f9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:39:06+00:00'

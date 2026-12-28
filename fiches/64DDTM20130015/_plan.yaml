@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 64DDTM20130015
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e de document Nom du document 14/10/2024 Règlement du PPR 64DDTM20130015
+    - REGLEMENT_PPR - Règlement Oloron Sainte Marie (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM20130015/document/9b0f0523-ae37-4a72-a3f0-cb68804b8c9a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 45 (p. 0)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITES EXISTANTS 54 (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.92
+validation: null
+date_lecture: '2026-12-28T17:54:15+00:00'

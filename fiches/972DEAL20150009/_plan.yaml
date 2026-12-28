@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 972DEAL20150009
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Plan de zonages réglementaires Carte règlementaire Fonds-Saint-Denis
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/972DEAL20150009/document/13be0e5c-da13-4e79-b33c-ed50483807d0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:57:59+00:00'

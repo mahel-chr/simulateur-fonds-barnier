@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 2ADDTM19960007
+  code_zone: ZONE D'ALEA FORT
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 15/10/2024 Plan de zonages réglementaires Zonage règlementaire (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2ADDTM19960007/document/b94de494-33fa-44d4-aaa5-a2da5a357cdf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:19:59+00:00'

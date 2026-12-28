@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: PPRN-Mvt_2022_0003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Mvt_2022_0003/document/f779b8fd-d7f7-4a7b-a8c7-576397f46454
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre 4 Mesures de prévention, de protection et de sauvegarde (p. 15)
+  - Titre 5 Mesures applicables aux biens et activités existants (p. 19)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.963
+validation: null
+date_lecture: '2026-12-28T18:02:30+00:00'

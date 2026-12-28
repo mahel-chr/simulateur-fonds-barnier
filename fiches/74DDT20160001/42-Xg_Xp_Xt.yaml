@@ -1,0 +1,70 @@
+fiche:
+  id_gaspar: 74DDT20160001
+  code_zone: 42/Xg Xp Xt
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: 'Les mesures recommandées, bien que non obligatoires, sont d’importance.
+        Elles n’ouvrent cependant pas droit au financement par le FPRNM. 44/60 août
+        2015 Dossier 14-222 I 1 b Règlement Xt, Zt et Y Type de zone : Torrentiel,
+        Inondation risque fort RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS 1.
+        Constructions, occupations et utilisations du sol Mesures obligatoires Dans
+        un délai de 5 ans à compter de la date'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 45
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public du premier groupe (catégories 1 à 4) Dans un délai de 2 ans à compter
+        de la date d’approbation du présent PPR, pour les bâtiments, leurs abords
+        et annexes, préexistants et recevant du public, une étude de danger définira
+        les conditions de mise en sécurité des occupants et usagers, et, s’il s’agit
+        d’un service public lié à la sécurité, les
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 52
+      phrase: A l’occasion d’une réfection, employer de matériaux insensibles à l’eau
+        dans les niveaux inférieurs. 2. Établissement recevant du public du premier
+        groupe (catégories 1 à 4) Dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPR, pour les bâtiments préexistants et recevant du public, y compris
+        leurs abords et annexes, une étude de danger définira les conditions de mise
+        en sécurité des occupants et
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20160001/document/aeb16c99-4daa-429b-b179-1ca5eb909926
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à l’approbation
+    du PPR ? (p. 12)
+  - 2.6.2 Les constructions existantes (p. 13)
+  - Article 5 Réglementations des biens et activités existants (p. 44)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 44'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 0.983
+validation: null
+date_lecture: '2026-12-28T17:55:08+00:00'

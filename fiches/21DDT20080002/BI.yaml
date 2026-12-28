@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 21DDT20080002
+  code_zone: BI
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 3.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 41
+      phrase: 'VI-1 : MESURES A CHARGE DES COMMUNES ET MAITRES D’OUVRAGES o Chaque
+        commune ou groupement de communes devra réaliser des travaux permettant d’assurer
+        l’alimentation en eau potable par temps de crue par l’une au moins des ressources
+        disponibles : mise hors d’eau et/ou étanchéification des têtes de puits, mise
+        hors d’eau des équipements sensibles (pompes, armoires électriques, systèmes
+        de traitement…). o Les communes'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/21DDT20080002/document/aa16c27e-520f-479f-b65c-bda661b16e72
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - VI MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 41)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:49:52+00:00'

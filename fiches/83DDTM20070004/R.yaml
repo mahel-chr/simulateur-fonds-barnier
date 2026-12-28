@@ -1,0 +1,48 @@
+fiche:
+  id_gaspar: 83DDTM20070004
+  code_zone: R
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 16
+      phrase: La réparation ou la reconstruction de bâtiments implantés antérieurement
+        à l’approbation du présent PPRIF, et régulièrement autorisés, qui seraient
+        endommagés ou détruits est admise. Les mesures permettant de réduire la vulnérabilité
+        des bâtiments par la mise en conformité avec les « Dispositions constructives
+        générales » (Titre 1 de la partie 3 du règlement « Dispositions applicables
+        aux nouveaux projets ») devront
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/83DDTM20070004/document/a9817c1c-f72b-439c-b34a-715aac534f73
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2.1.2 Travaux exécutés sur des constructions existantes (p. 13)
+  - ARTICLE 2.3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 14)
+  - Article 3.1.2 Travaux exécutés sur des constructions existantes (p. 16)
+  - ARTICLE 3.3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 17)
+  - Article 4.1.2 Travaux exécutés sur des constructions existantes (p. 18)
+  - Article 4.2.2 Travaux exécutés sur des constructions existantes (p. 0)
+  - ARTICLE 4.3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 20)
+  - Article 5.1.2 Travaux exécutés sur des constructions existantes (p. 21)
+  - Article 5.2.2 Travaux exécutés sur des constructions existantes (p. 22)
+  - ARTICLE 5.3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 22)
+  - ARTICLE 1.1 TRAVAUX OBLIGATOIRES (p. 0)
+  - ARTICLE 2.1 TRAVAUX OBLIGATOIRES (p. 40)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.857
+validation: null
+date_lecture: '2026-12-28T17:55:14+00:00'

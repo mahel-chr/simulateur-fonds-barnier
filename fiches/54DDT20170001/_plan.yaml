@@ -1,0 +1,55 @@
+fiche:
+  id_gaspar: 54DDT20170001
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: Afin de limiter la pollution du milieu et des bâtiments, les produits
+        dangereux ou polluants pour la santé et l’environnement nécessitant une classification,
+        un emballage et un étiquetage réglementé devront être stockés dans des récipients
+        étanches résistants aux effets de la crue ou au-dessus de la cote de référence.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: Afin de limiter la pénétration d’eau polluée dans le bâtiment et les
+        nuisances sur le milieu, les citernes et cuves d’hydrocarbures et de combustibles
+        liquides seront suffisamment ancrées et étanches pour résister aux effets
+        de la crue.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20170001/document/744e6e19-3858-4da9-b21f-13bfaeb619b8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'Article 1.4 Mesures spécifiques aux constructions existantes : (p. 8)'
+  - '1.4.2 Mesures obligatoires : (p. 8)'
+  - Article 1.5 Mesures de prévention, de protection et de sauvegarde (p. 9)
+  - 'Article 2.4 Mesures spécifiques aux constructions existantes : (p. 12)'
+  - '2.4.2 Mesures obligatoires : (p. 12)'
+  - 'Article 2.5 Mesures de prévention, de protection et de sauvegarde : (p. 12)'
+  - Article 3.4 Mesures spécifiques aux constructions existantes (p. 15)
+  - '3.4.2 Mesures obligatoires : (p. 15)'
+  - 'Article 3.5 Mesures de prévention, de protection et de sauvegarde : (p. 16)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:53:54+00:00'

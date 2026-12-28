@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 32DDT20140488
+  code_zone: Rouge
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 32DDT20140488 - REGLEMENT_PPR - règlement_PPRI_Crastes
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/32DDT20140488/document/b455378b-72b9-4c9e-aa87-63baf7b5fb8e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.86
+validation: null
+date_lecture: '2026-12-28T17:51:07+00:00'

@@ -1,0 +1,28 @@
+fiche:
+  id_gaspar: 86DDT20170001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 20230627-PPRN mvt règlement Chatellerault (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/86DDT20170001/document/83629806-2e96-4f96-ae5f-61e437ad41c7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.5.2 Constructions existantes (p. 8)
+  - 4 Mesures de prévention, de protection et de sauvegarde (p. 28)
+  - 4.1 Les mesures de prévention (p. 28)
+  - 4.2 Mesures de protection (p. 28)
+  - 4.3 Mesures de sauvegarde (p. 29)
+  - '3.2 mesure de prévention : (p. 37)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.949
+validation: null
+date_lecture: '2026-12-28T17:57:40+00:00'

@@ -1,0 +1,100 @@
+fiche:
+  id_gaspar: PPRN-I_2023_0069
+  code_zone: Rouge
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2023_0069
+        - REGLEMENT_PPR - règlement_PPRI_Condom (s.d.)
+      page: 84
+      phrase: 'Et les recommandations suivantes :  Les bâtiments partiellement ou
+        totalement submersibles en cas de crue doivent disposer d’une aire de refuge
+        de structure et dimensions suffisantes, facilement accessible de l’intérieur
+        et présentant une issue de secours accessible de l’extérieur par les services
+        de secours, au-dessus de la cote de référence, majorée d’au moins vingt centimètres
+        (dans le cas où cette zone de'
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2023_0069
+        - REGLEMENT_PPR - règlement_PPRI_Condom (s.d.)
+      page: 84
+      phrase: 'Et les recommandations suivantes :  Les bâtiments partiellement ou
+        totalement submersibles en cas de crue doivent disposer d’une aire de refuge
+        de structure et dimensions suffisantes, facilement accessible de l’intérieur
+        et présentant une issue de secours accessible de l’extérieur par les services
+        de secours, au-dessus de la cote de référence, majorée d’au moins vingt centimètres
+        (dans le cas où cette zone de'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2023_0069
+        - REGLEMENT_PPR - règlement_PPRI_Condom (s.d.)
+      page: 84
+      phrase: 'Et les recommandations suivantes :  Les bâtiments partiellement ou
+        totalement submersibles en cas de crue doivent disposer d’une aire de refuge
+        de structure et dimensions suffisantes, facilement accessible de l’intérieur
+        et présentant une issue de secours accessible de l’extérieur par les services
+        de secours, au-dessus de la cote de référence, majorée d’au moins vingt centimètres
+        (dans le cas où cette zone de'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2023_0069
+        - REGLEMENT_PPR - règlement_PPRI_Condom (s.d.)
+      page: 84
+      phrase: Le tableau de distribution électrique sera conçu de façon à pouvoir
+        couper facilement l’électricité dans le niveau inondable sans le couper dans
+        les niveaux supérieurs.  Réaliser les parties d’ouvrages situées au-dessous
+        de la cote de référence (fondations de bâtiments et d’ouvrages, menuiseries
+        et vantaux, revêtements de sols et murs, protections thermiques et phoniques...)
+        en matériaux insensibles à l’eau et les
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2023_0069
+        - REGLEMENT_PPR - règlement_PPRI_Condom (s.d.)
+      page: 84
+      phrase: Le tableau de distribution électrique sera conçu de façon à pouvoir
+        couper facilement l’électricité dans le niveau inondable sans le couper dans
+        les niveaux supérieurs.  Réaliser les parties d’ouvrages situées au-dessous
+        de la cote de référence (fondations de bâtiments et d’ouvrages, menuiseries
+        et vantaux, revêtements de sols et murs, protections thermiques et phoniques...)
+        en matériaux insensibles à l’eau et les
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2023_0069
+    - REGLEMENT_PPR - règlement_PPRI_Condom (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2023_0069/document/2b580e49-0d4c-4a22-a634-b7ed75c8f731
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '2- MESURES APPLICABLES AUX BIENS EXISTANTS, DANS LE CADRE DE REMISE EN ÉTAT OU
+    LORS D’UN CHANGEMENT DE DESTINATION : (p. 84)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.939
+validation: null
+date_lecture: '2026-12-28T17:59:10+00:00'

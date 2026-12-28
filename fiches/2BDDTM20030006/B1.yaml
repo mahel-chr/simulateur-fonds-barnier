@@ -1,8 +1,29 @@
 fiche:
   id_gaspar: 2BDDTM20030006
   code_zone: B1
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: reglement PPRIF Olmeta di Tuda aprouve aout 2010.pdf
+      page: 24
+      phrase: Installations d'hydrocarbures Les propriétaires, exploitants ou utilisateurs
+        de citernes ou de réserves aériennes d’hydrocarbures liquides ou liquéfiés
+        procèderont à l’enfouissement ou à la suppression de celles-ci.
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: reglement PPRIF Olmeta di Tuda aprouve aout 2010.pdf
+      page: 25
+      phrase: Ļ 5.2 Mesures recommandées Equiper les habitations disposant d’une réserve
+        d’eau (piscine, bassin, réservoir) d’une motopompe.
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -10,14 +31,15 @@ source:
   fichier: reglement PPRIF Olmeta di Tuda aprouve aout 2010.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRIF/OLMETA-DI-TUDA/reglement
     PPRIF Olmeta di Tuda aprouve aout 2010.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Titre 5 Mesures de prévention, de protection et de sauvegarde (p. 19)
   controles: []
-  ecarts: []
-
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'']'
   tri:
     nature: texte
     part_lisible: 0.935
 validation: null
-date_lecture: '2026-12-28T15:50:35+00:00'
+date_lecture: '2026-12-28T17:38:56+00:00'

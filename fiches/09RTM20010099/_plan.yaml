@@ -1,0 +1,114 @@
+fiche:
+  id_gaspar: 09RTM20010099
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 41
+      phrase: les citernes de toute nature ou cuves à mazout, à gaz…, devront êtres
+        lestées ou fixées, résister à la pression hydrostatique et leurs orifices
+        non étanches et branchements sensibles être situés au dessus de la hauteur
+        de référence. Les citernes à hydrocarbure ou équivalent devront être protégées
+        contre les éventuels transports solides (protection spécifique ou implantation
+        dans l'ombre hydraulique).
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 42
+      phrase: les locaux dont les planchers sont destinés à recevoir des matériels
+        coûteux ou à stocker des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières…) seront installés au dessus de la hauteur de
+        référence ou dans une enceinte étanche, fermée, lestée ou arrimée résistant
+        aux effets de la crue jusqu'à la
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 43
+      phrase: les piscines devront être matérialisées par des balises visibles pendant
+        l'inondation.
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 59
+      phrase: les accès doivent être reportés sur les façades non exposées, pas d'ouvertures
+        en dessous de la hauteur de référence mais possibilité entre le niveau du
+        terrain naturel et la hauteur de référence d'un cuvelage étanche ou d'un vide
+        sanitaire, ou d'une dérogation pour les ouvertures des bâtiments à usage professionnel
+        (commerces, ateliers, bureaux …) ou pour les accès des personnes à mobilité
+        réduite par
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 59
+      phrase: les accès doivent être reportés sur les façades non exposées, pas d'ouvertures
+        en dessous de la hauteur de référence mais possibilité entre le niveau du
+        terrain naturel et la hauteur de référence d'un cuvelage étanche ou d'un vide
+        sanitaire, ou d'une dérogation pour les ouvertures des bâtiments à usage professionnel
+        (commerces, ateliers, bureaux …) ou pour les accès des personnes à mobilité
+        réduite par
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/09RTM20010099/document/c3080d51-6862-4344-8f67-c4ddb723eaac
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE GENERALES (p.
+    11)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 39)'
+  - 8 les extensions sans sous sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 39)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 44)'
+  - 8 les extensions sans sous sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 44)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 61)'
+  - 8 les extensions de bâtiments existants quels qu’ils soient (extensions des aires
+    pour gens (p. 61)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 64)'
+  - '7 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 67)'
+  - '5 les changements de destination des constructions existantes (ex : habitation
+    (p. 70)'
+  - 7 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments (p. 70)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 73)'
+  - TITRE V MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 2 Dispositions applicables aux constructions existantes (p. 95)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.925
+validation: null
+date_lecture: '2026-12-28T17:48:01+00:00'

@@ -1,0 +1,124 @@
+fiche:
+  id_gaspar: 03DDT20190003
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 44
+      phrase: assurer la protection par tous les moyens appropriés des dépôts existants
+        d’objets, de matériaux ou de produits dangereux ou polluants,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 44
+      phrase: arrimer les serres, les citernes et les cuves enterrées ou non,
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 44
+      phrase: matérialiser l’emprise des piscines et bassins.
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 48
+      phrase: 'Équiper les ouvertures des bâtiments implantés au niveau du terrain
+        naturel de dispositif anti-intrusion de l’eau (ex : batardeaux).'
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 48
+      phrase: Prévoir un dispositif de verrouillage des tampons et des regards de
+        visite des nouveaux réseaux et intégrer des clapets anti-retour.
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 63
+      phrase: Vulnérabilité Désigne la vulnérabilité d’un bien (construction, installation,
+        ouvrage) structurelle ou d’un projet, liée à sa conception, sa construction
+        ou son organisation. Il est possible de la diminuer en mettant en place les
+        mesures de mitigation définies par le présent règlement ou les mesures définies
+        par un diagnostic de vulnérabilité propre au projet.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 63
+      phrase: Zone hors d’eau La zone hors d’eau (dite aussi zone refuge) est un espace
+        dont le plancher est situé au-dessus de la CMHE (le terme « CMHE » est défini
+        dans le glossaire), permettant en cas de sinistre d’attendre en sécurité l’intervention
+        des secours.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+        - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+      page: 63
+      phrase: Cette zone hors d’eau peut permettre également la mise hors d’eau de
+        certains équipements sensibles.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 03DDT20190003
+    - REGLEMENT_PPR - PPRi_Montluçon (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/03DDT20190003/document/e49347a3-a7f7-45e3-bf30-56cfc2c0846e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Chapitre I Mesures Obligatoires (p. 44)
+  - 3.1.1 Obligations imposées à tous les propriétaires et ayant-droits (p. 44)
+  - 3.1.2 Obligations imposées aux gestionnaires d’établissements recevant du (p.
+    44)
+  - 3.1.3 Obligations imposées aux gestionnaires de parkings souterrains (p. 45)
+  - 3.1.4 Obligations imposées à tous les propriétaires (p. 45)
+  - 3.2.1 Réalisation des travaux obligatoires au-delà du seuil de 10% de la valeur
+    (p. 48)
+  - 3.2.4 Réaménagement des bâtiments existants (p. 48)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''mise_hors_eau_electricite'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:36+00:00'

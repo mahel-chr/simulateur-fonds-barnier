@@ -1,0 +1,83 @@
+fiche:
+  id_gaspar: 17DDTM19970002
+  code_zone: '*'
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 23
+      phrase: 'Dans les zones de risque de submersion marine, il est recommandé :
+        ♦ de doter chaque construction d’un dispositif de coupure des réseaux techniques
+        (électricité, gaz, eau) placé au-dessus de la cote de référence, soit 4 m
+        NGF (IGN 69), dont il sera fait usage en cas de submersion et qui isolera
+        la partie de la construction située au-dessous de la cote de référence, ♦
+        de positionner au-dessus de la cote de référence,'
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 23
+      phrase: 'Dans les zones de risque de submersion marine, il est recommandé :
+        ♦ de doter chaque construction d’un dispositif de coupure des réseaux techniques
+        (électricité, gaz, eau) placé au-dessus de la cote de référence, soit 4 m
+        NGF (IGN 69), dont il sera fait usage en cas de submersion et qui isolera
+        la partie de la construction située au-dessous de la cote de référence, ♦
+        de positionner au-dessus de la cote de référence,'
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 23
+      phrase: 'Dans les zones de risque de submersion marine, il est recommandé :
+        ♦ de doter chaque construction d’un dispositif de coupure des réseaux techniques
+        (électricité, gaz, eau) placé au-dessus de la cote de référence, soit 4 m
+        NGF (IGN 69), dont il sera fait usage en cas de submersion et qui isolera
+        la partie de la construction située au-dessous de la cote de référence, ♦
+        de positionner au-dessus de la cote de référence,'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 23
+      phrase: 'Dans les zones de risque de feux de forêt il est recommandé : ♦ de
+        ne pas utiliser de clôtures en branchages morts ou en bois de section inférieure
+        à 10 mm, ♦ d’installer les barbecues au centre d’aires planes et incombustibles
+        de 80 m2, disposant à proximité, d’un moyen d’extinction et sur lesquelles
+        les arbres sont élagués, ♦ d’enfouir, ou d’installer à l’intérieur des constructions
+        ou des caravanes, les réserves'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/17DDTM19970002/document/d583605b-b025-4fa8-bab9-43a9797ff9ac
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 8 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 22)
+  - 8.1 MESURES OBLIGATOIRES DANS UN DÉLAI DE 5 ANS À LA CHARGE DES COMMUNES (p. 22)
+  - 8.2 MESURES RECOMMANDÉES (p. 23)
+  - 8.3 RAPPEL DES DISPOSITIONS APPLICABLES EN MATIÈRE DE DÉBROUSSAILLEMENT (p. 24)
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 23'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:48:45+00:00'

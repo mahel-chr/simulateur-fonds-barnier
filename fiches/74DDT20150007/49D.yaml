@@ -1,0 +1,71 @@
+fiche:
+  id_gaspar: 74DDT20150007
+  code_zone: 49D
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 28
+      phrase: '28 / 39 - PPRN – Commune de SAINT-SIGISMOND (74) MESURES SUR LES BIENS
+        ET ACTIVITÉS EXISTANTS Règlement X Type de zone : Torrentiel Zones à prescriptions
+        fortes 1. Constructions, occupations et utilisations du sol Mesures obligatoires
+        dans la limite de 10 % de la valeur vénale ou estimée des biens Installer
+        des batardeaux (barrières anti-inondation) sur les ouvertures exposées, afin
+        de limiter ou de retarder au'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public Mesures obligatoires Dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPR, les établissements sensibles devront être munis d’un accès
+        de sécurité extérieur établi au dessus de la cote de référence, limitant l’encombrement
+        par rapport à l’écoulement des eaux.
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: '33 / 39 - PPRN – Commune de SAINT-SIGISMOND (74) MESURES SUR LES BIENS
+        ET ACTIVITÉS EXISTANTS Règlement R Type de zone : Ruissellement Zones à prescriptions
+        faibles 1. Constructions, occupations et utilisations du sol Mesures recommandées
+        Contrôle des objets flottants, dangereux ou polluants : les citernes à l’air
+        libre seront amarrées à un massif de béton servant de lest. Les citernes enterrées
+        seront lestées ou'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20150007/document/32320541-8603-4edc-93d0-a6ad7b778214
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants implantés antérieurement à l’approbation
+    du PPR ? (p. 12)
+  - 2.6.2 Les constructions existantes (p. 13)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 28)
+  - IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 36)
+  controles:
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 28'
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 33'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: texte
+    part_lisible: 0.974
+validation: null
+date_lecture: '2026-12-28T17:55:06+00:00'

@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 69SNRS20050004
+  code_zone: R1
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Flaxieu - 15/09/2003 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/69SNRS20050004/document/85ae5a1e-b9ca-4c79-83e3-abfd67739600
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:39+00:00'

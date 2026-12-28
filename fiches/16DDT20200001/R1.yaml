@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 16DDT20200001
+  code_zone: R1
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 15/10/2024 Plan de zonages réglementaires 16DDT20200001 - PLAN_ZONAGES_REGL
+    - Zonage reglementaire (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/16DDT20200001/document/4f275898-6f76-488b-8b8c-97f0a892272c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:46+00:00'

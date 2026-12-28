@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT20060019
+  code_zone: Ri
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR Reglement PPRN-multi Neyron - 02/03/2011 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20060019/document/65c64414-79b0-41be-bfa6-4d4bf943f623
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.2 Mesures de prévention, de protection et de sauvegarde (p. 12)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:17+00:00'

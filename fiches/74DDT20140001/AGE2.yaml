@@ -1,0 +1,22 @@
+fiche:
+  id_gaspar: 74DDT20140001
+  code_zone: AGE2
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20140001/document/8da73190-e970-4175-8de1-904f2e768b43
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.966
+validation: null
+date_lecture: '2026-12-28T17:55:06+00:00'

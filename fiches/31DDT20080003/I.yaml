@@ -1,0 +1,79 @@
+fiche:
+  id_gaspar: 31DDT20080003
+  code_zone: I
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: Les piscines existantes devront être dotées dans un délai de deux ans
+        d’un système de balisage visible au-dessus de la cote! | de référence. | -
+        Le P plancher bas de la construction se situera au minimum au-dessus de la
+        crue de référence, sauf P pour les abris légers,8 les | garages et les annexes
+        des bâtiments d'habitation n’accueillant pas de population permanente. |-|
+        Les réseaux électriques et les matériels
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: F Les aires de stationnement privées ou publics doivent, dans un délais
+        de 6 mois après approbation du PPR, indiquer| l'inondabilité de façon visible
+        pour tout utilisateur, et prévoir un système d'interdiction de l'accès et
+        d'évacuation rapide | de tous les véhicules en cas d'annonce de crue. | E
+        Les voies d’accès, les parkings, les aires de stationnement de toute nature
+        doivent être arasées au niveau du terrain
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: 'hauteur de la crue de référence. | Le stockage des produits polluants
+        ou sensibles à l''eau devra être réalisé dans un récipient étanche et lesté
+        ou fixé pour qu’ilne soit pas emporté par la crue. A défaut, le stockage sera
+        effectué au minimum au-dessus de la crue de référence. || |Sont obligatoires
+        dans un délai de réalisation d''un an : 3.1 | Pour les établissements sensibles
+        (hôpitaux, cliniques, maisons de'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: Pour les établissements sensibles (hôpitaux, cliniques, maisons de retraite,
+        groupes scolaires, crèche, etc.) la | mise en œuvre des mesures définies dans
+        l’étude de vulnérabilité spécifique prescrite au 3.1. | [La mise hors d’eau
+        de tout stockage de produits dangereux. La liste de ces produits est fixée
+        par la 13.2 nomenclature des installations classées et la réglementation sanitaire
+        départementale. | | La mise en
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20080003/document/773b399c-9d0e-47b1-877d-d102c12b73b1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:52:33+00:00'

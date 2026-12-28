@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 06DDTM20060015
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/06DDTM20060015/document/be35f432-cf4a-4330-9bb5-46290aa75749
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE INCOMBANT A LA
+    COMMUNE III.1. POINTS D'EAU (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.917
+validation: null
+date_lecture: '2026-12-28T17:45:40+00:00'

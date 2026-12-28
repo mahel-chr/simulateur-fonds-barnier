@@ -1,22 +1,36 @@
 fiche:
   id_gaspar: 74DDT20140002
   code_zone: 71A
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 74014A.pdf
+      page: 5
+      phrase: 'Contrôle des objets dangereux ou polluants : dans un délai de 5 ans
+        à compter de la date d’approbation du présent PPR, le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        aux contraintes affichées pour les constructions neuves (30kPa ou 3 kPa).
+        2. Établissement recevant du public du premier groupe (catégories 1 à 4) Mesures
+        obligatoires Dans un délai de 2 ans à compter'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: 74014A.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20140002_REG/74014A.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article 5 Réglementations des biens et activités existants (p. 4)
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T15:51:03+00:00'
+date_lecture: '2026-12-28T17:39:23+00:00'

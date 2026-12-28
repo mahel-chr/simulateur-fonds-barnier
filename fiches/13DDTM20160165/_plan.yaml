@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 13DDTM20160165
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20160165/document/e227b67e-32da-4c25-b598-e4859c9359ae
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III BIENS ET ACTIVITES EXISTANTS P19 (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.75
+validation: null
+date_lecture: '2026-12-28T17:48:37+00:00'

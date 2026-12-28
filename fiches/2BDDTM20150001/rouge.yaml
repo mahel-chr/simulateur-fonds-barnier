@@ -1,23 +1,185 @@
 fiche:
   id_gaspar: 2BDDTM20150001
   code_zone: rouge
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 17
+      phrase: installer des clapets anti-retour ;
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 17
+      phrase: mettre hors d’eau le tableau électrique ;
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 33
+      phrase: De fait, la création d’une zone refuge est la première mesure à envisager.
+        Elle est rendue obligatoire par le présent document en zone rouge sous condition
+        que le coût de réalisation de cette mesure ne dépasse pas le seuil subventionnable
+        des 10 % de la valeur vénale du bien. Si son coût dépasse ce seuil, elle devient
+        une mesure recommandée mais très fortement conseillée.
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 33
+      phrase: Concernant les biens situés en zone orange, la mise en place de dispositifs
+        d’étanchéité (type batardeau) est rendue obligatoire par le présent document
+        sous condition que le coût de réalisation de cette mesure ne dépasse pas le
+        seuil subventionnable des 10 % de la valeur vénale du bien. Si son coût dépasse
+        ce seuil, elle devient une mesure recommandée mais très fortement conseillée.
+        3. Exemples de mesures
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 33
+      phrase: Mise en place de dispositifs d’étanchéité temporaires et amovibles Des
+        dispositifs amovibles d'obturation des ouvertures (portes et fenêtres), destinés
+        à assurer l'étanchéité des parties de bâtiments situées au-dessous de la cote
+        de référence augmentée d'une revanche de 0,30m seront installés.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 33
+      phrase: Matérialiser les emprises des piscines et des bassins enterrés En cas
+        d’inondation, les bassins enterrés et les piscines ne sont plus visibles en
+        raison de la turbidité de l’eau. Ils représentent donc un risque pour les
+        habitants et sauveteurs qui peuvent tomber dedans et se noyer. Il s’agit donc,
+        dans toutes les zones inondables par la crue de référence (zones rouges, orange
+        et bleue), de les matérialiser par un
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 33
+      phrase: Empêcher la flottaison d’objets Dans toutes les zones inondables par
+        la crue de référence (zones bleues et rouges), les cuves à fioul, les caravanes
+        et remorques, les bouteilles d’hydrocarbure, etc. devront être solidement
+        arrimées pour ne pas IV - Mesures de prévention, de protection, de sauvegarde
+        et de mitigation 33/44 être emportées par le courant. De même, on évitera
+        la flottaison d’objets de type bois de
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 33
+      phrase: Empêcher la flottaison d’objets Dans toutes les zones inondables par
+        la crue de référence (zones bleues et rouges), les cuves à fioul, les caravanes
+        et remorques, les bouteilles d’hydrocarbure, etc. devront être solidement
+        arrimées pour ne pas IV - Mesures de prévention, de protection, de sauvegarde
+        et de mitigation 33/44 être emportées par le courant. De même, on évitera
+        la flottaison d’objets de type bois de
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 34
+      phrase: Sécuriser les réseaux électriques Afin d’écarter les risques d'électrocution
+        des occupants du bâtiment et des sauveteurs, et de préserver le réseau électrique
+        dont le bon fonctionnement conditionne le retour à la normale après l'inondation
+        (résilience), les installations et réseaux électriques existants sous la cote
+        de référence augmentée d'une revanche de 0,30m seront munis d'un dispositif
+        de coupure automatique en
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 34
+      phrase: Les équipements sensibles (appareils de chauffage, matériels et installations
+        électroniques ...) seront installés au-dessus de la CPHE augmentée d’une revanche
+        de 0,30 m afin de permettre un retour à la normale plus rapide.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
+      page: 34
+      phrase: Système anti-refoulement Pour prévenir les dommages dus aux réseaux
+        d’eaux usées et pluviales avec la remontée des effluents dans les bâtiments
+        sous la pression de l’eau à l’extérieur, un système anti-refoulement – par
+        exemple un clapet anti-retour – régulièrement entretenu sera mis en place
+        sur tous les orifices d’écoulement situés sous la cote de référence augmentée
+        d’une revanche de 30cm.
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: 2BDDTM20150001_reglement_sorbo_ocagnano.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/2BDDTM20150001_reglement_sorbo_ocagnano.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - Article 1.4.2 Mesures incombant aux particuliers possédant un bien existant (p.
+    17)
+  - 1 Les propriétaires ou gestionnaires de constructions existantes à usage d’habitation
+    ou (p. 17)
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 18)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 18)
+  - '4 La surélévation et l’aménagement des constructions existantes est autorisée
+    sous réserve : (p. 19)'
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 22)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous réserve (p. 22)
+  - 4 La surélévation, l’extension et l’aménagement des constructions existantes est
+    autorisée sous (p. 23)
+  - 4 La création de structures annexes à des constructions existantes telles que
+    terrasses (couvertes ou (p. 26)
+  - 2 La surélévation, l’extension et l’aménagement des constructions existantes est
+    autorisée sous (p. 27)
+  - 4 La création de structures annexes à des constructions existantes telles que
+    terrasses (couvertes ou (p. 29)
   - ARTICLE 5 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 30)
-  controles: []
+  - 2 Mise en œuvre des mesures obligatoires imposées par le diagnostic (p. 32)
+  controles:
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 33'
+  - 'objets_flottants/obligatoire : citation introuvable mot pour mot à la page 33'
   ecarts: []
-
   tri:
     nature: mixte
     part_lisible: 0.886
 validation: null
-date_lecture: '2026-12-28T15:50:39+00:00'
+date_lecture: '2026-12-28T17:39:03+00:00'

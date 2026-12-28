@@ -1,0 +1,157 @@
+fiche:
+  id_gaspar: 25DREAL20110001
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: Chaque propriétaire d’un immeuble existant antérieurement à la date
+        de publication du PPR et situé en zone rouge ou bleue devra obligatoirement
+        faire réaliser un diagnostic de vulnérabilité dans un délai de deux ans à
+        compter la date d'approbation du plan de prévention des risques.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: ASSURER LA SECURITE DES PERSONNES Faciliter la mise hors de portée de
+        l’eau des personnes et l’attente des secours. o Le premier plancher habitable
+        sera rehaussé, ou créé, au-dessus de la cote de la crue de référence. o Lors
+        de la mise à la cote, la construction sera réalisée sur vide sanitaire inondable,
+        aéré, vidangeable et non transformable, ou sur pilotis, ou sur remblai limité
+        à l’emprise du bâtiment et à son
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: ASSURER LA SECURITE DES PERSONNES Faciliter la mise hors de portée de
+        l’eau des personnes et l’attente des secours. o Le premier plancher habitable
+        sera rehaussé, ou créé, au-dessus de la cote de la crue de référence. o Lors
+        de la mise à la cote, la construction sera réalisée sur vide sanitaire inondable,
+        aéré, vidangeable et non transformable, ou sur pilotis, ou sur remblai limité
+        à l’emprise du bâtiment et à son
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Assurer la résistance mécanique du bâtiment o Les constructeurs devront
+        prendre toutes les mesures nécessaires pour que les constructions et ouvrages
+        résistent aux forces exercées par les écoulements de la crue de référence.
+        o Toutes les constructions et installations seront fondées dans le sol de
+        façon à résister à des affouillements, tassements ou érosions localisés. o
+        Tous les massifs de fondations devront être
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Limiter la pénétration d’eau polluée dans les bâtiments et points de
+        captage o Les citernes, cuves et fosses devront être suffisamment enterrées
+        et lestées ou surélevées pour résister à la crue de référence. L'orifice de
+        remplissage devra être situé au-dessus de la cote de référence. Les évents
+        devront être situés au moins un mètre au-dessus de la cote de référence. o
+        Les produits dangereux, polluants ou flottants
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Limiter la pénétration d’eau polluée dans les bâtiments et points de
+        captage o Les citernes, cuves et fosses devront être suffisamment enterrées
+        et lestées ou surélevées pour résister à la crue de référence. L'orifice de
+        remplissage devra être situé au-dessus de la cote de référence. Les évents
+        devront être situés au moins un mètre au-dessus de la cote de référence. o
+        Les produits dangereux, polluants ou flottants
+  - mesure: batardeaux
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Direction départementale de l’Equipement du Jura 19 Janvier 2006 page
+        19/26 o Les parties de constructions ou installations situées au-dessous de
+        la cote de référence devront être étanches et disposer d'un accès situé au-dessus
+        de la cote de référence. Des batardeaux seront alors installés lors de la
+        montée des eaux. o Les ouvertures telles que bouches d'aération, d'évacuations,
+        drains, situées sous la cote de
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: FACILITER LE RETOUR A LA NORMALE Faciliter la remise en route des équipements
+        o Installer des dispositifs de coupure des réseaux techniques (électricité,
+        eau, gaz) et les équipements de chauffage électrique 50 cm au-dessus de la
+        cote de référence. Ces dispositifs devront être automatiques dans le cas où
+        l'occupation des locaux n'est pas permanente. o Installer un réseau électrique
+        séparatif pour les pièces inondées.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: FACILITER LE RETOUR A LA NORMALE Faciliter la remise en route des équipements
+        o Installer des dispositifs de coupure des réseaux techniques (électricité,
+        eau, gaz) et les équipements de chauffage électrique 50 cm au-dessus de la
+        cote de référence. Ces dispositifs devront être automatiques dans le cas où
+        l'occupation des locaux n'est pas permanente. o Installer un réseau électrique
+        séparatif pour les pièces inondées.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/25DREAL20110001/document/30531087-5d54-43e7-9414-0eb9fb154275
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.2 BIENS EXISTANTS (p. 11)
+  - 2.2.1 INTERDICTIONS (p. 11)
+  - 2.2.2 AUTORISATIONS (p. 11)
+  - 2.2.3 PRESCRIPTIONS (p. 12)
+  - 3.2 BIENS EXISTANTS (p. 15)
+  - 3.2.1 INTERDICTIONS (p. 15)
+  - 3.2.2 AUTORISATIONS (p. 15)
+  - 3.2.3 PRESCRIPTIONS (p. 15)
+  - 4.2.2 BIENS EXISTANTS (p. 17)
+  - 4.2.3 MESURES DE REDUCTION DE LA VULNERABILITE (p. 18)
+  controles:
+  - 'batardeaux/interdit : citation introuvable mot pour mot à la page 19'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.962
+validation: null
+date_lecture: '2026-12-28T17:42:24+00:00'

@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 01DDT20000006
+  code_zone: BL
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' de document Nom du document 14/10/2024 Règlement du PPR 01DDT20000006
+    - REGLEMENT_PPR - PPR St Jean de Niost_07/02/2001 (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20000006/document/df062a6a-a92f-4839-b807-4a1967246a0a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3.4 Réduction de la vulnérabilité des biens publics existants (p. 16)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:14+00:00'

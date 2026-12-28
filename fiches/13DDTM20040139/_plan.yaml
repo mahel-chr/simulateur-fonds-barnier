@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 13DDTM20040139
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20040139/document/9356b84d-46d7-47bc-97f0-8e5143879b37
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - II 2- Mesures sur les biens et activités existants (p. 0)
+  - III 2- Mesures sur les biens et activités existants (p. 0)
+  - TITRE IV - MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE P 9 (p. 4)
+  - II 2- Mesures sur les biens et activités existants (p. 0)
+  - III 2- Mesures sur les biens et activités existants (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.917
+validation: null
+date_lecture: '2026-12-28T17:48:25+00:00'

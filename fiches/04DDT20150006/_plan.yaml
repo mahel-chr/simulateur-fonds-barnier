@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 04DDT20150006
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20150006/document/c6f74840-0671-4fd9-a9a8-459fa919ff87
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - III Mesures applicables aux constructions existantes (p. 129)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.831
+validation: null
+date_lecture: '2026-12-28T17:45:28+00:00'

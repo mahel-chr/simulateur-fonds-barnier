@@ -1,0 +1,121 @@
+fiche:
+  id_gaspar: PPRN-I_2022_0018
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2022_0018/document/49c5015a-4364-48a9-b6a5-279891882d71
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.19 CAS DES CONSTRUCTIONS EXISTANTES EN SUR-EMPRISE (p. 19)
+  - 4.1.2 -Constructions existantes (p. 23)
+  - 4.1.2.2 Extension verticale des bâtiments • Ne pas augmenter l’emprise au sol
+    existante. (p. 23)
+  - 4.1.2.3 Extension verticale des bâtiments • Ne pas augmenter l’emprise au sol
+    existante. (p. 23)
+  - 4.1.2 -Constructions existantes (p. 24)
+  - 4.1.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 24)
+  - 4.1.2.8 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 24)
+  - 4.2.2 Constructions existantes (p. 27)
+  - 4.2.2 Constructions existantes (p. 28)
+  - 4.2.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 28)
+  - 4.2.2.8 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 28)
+  - 4.3.2 -Constructions existantes (p. 31)
+  - 4.3.2 -Constructions existantes (p. 32)
+  - 4.3.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 32)
+  - 4.3.2.8 Changement de destination en • Ne pas augmenter l’emprise au sol existante.
+    (p. 32)
+  - 4.4.2 Constructions existantes (p. 35)
+  - 4.4.2 Constructions existantes (p. 36)
+  - 4.4.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 36)
+  - 4.4.2.8 Changement de destination en • Ne pas augmenter l’emprise au sol existante.
+    (p. 36)
+  - 5.1.2 -Constructions existantes (p. 39)
+  - 5.1.2.2 Extension verticale des bâtiments • Ne pas augmenter l’emprise au sol
+    existante. (p. 39)
+  - 5.1.2.3 Extension verticale des bâtiments • Ne pas augmenter l’emprise au sol
+    existante. (p. 39)
+  - 5.1.2 -Constructions existantes (p. 40)
+  - 5.1.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 40)
+  - 5.1.2.8 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 40)
+  - 5.2.2 -Constructions existantes (p. 43)
+  - 5.2.2 -Constructions existantes (p. 44)
+  - 5.2.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 44)
+  - 5.2.2.8 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 44)
+  - 5.3.2 -Constructions existantes (p. 47)
+  - 5.3.2 -Constructions existantes (p. 48)
+  - 5.3.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 48)
+  - 5.3.2.8 Changement de destination en • Ne pas augmenter l’emprise au sol existante.
+    (p. 48)
+  - 5.3.2 -Constructions existantes (p. 49)
+  - 5.4.2 -Constructions existantes (p. 52)
+  - 5.4.2 -Constructions existantes (p. 53)
+  - 5.4.2.7 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 53)
+  - 5.4.2.8 Changement de destination en • Ne pas augmenter l’emprise au sol existante.
+    (p. 53)
+  - 6.1.1 Constructions existantes (p. 56)
+  - 6.1.2.2 Extension verticale des bâtiments à • Ne pas augmenter l’emprise au sol
+    existante. (p. 56)
+  - 6.1.2.3 Extension verticale des bâtiments à • Ne pas augmenter l’emprise au sol
+    existante. (p. 56)
+  - 6.1.1 Constructions existantes (p. 57)
+  - 6.1.2.8 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 57)
+  - 6.1.2.9 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 57)
+  - 6.2.1 Constructions existantes (p. 59)
+  - 6.2.2.1 Travaux d’entretien, • Ne pas augmenter le nombre de logement existant
+    (p. 59)
+  - 6.2.2.2 Extension verticale des bâtiments • Ne pas augmenter l’emprise au sol
+    existante. (p. 59)
+  - 6.2.2.3 Extension verticale des bâtiments • Ne pas augmenter l’emprise au sol
+    existante. (p. 59)
+  - 6.2.1 Constructions existantes (p. 60)
+  - 6.2.2.8 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 60)
+  - 6.2.2.9 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 60)
+  - 6.3.2 -Constructions existantes (p. 62)
+  - 6.3.2.1 Travaux d’entretien, • Ne pas augmenter le nombre de logement existant
+    (p. 62)
+  - 6.3.2.2 Extension des bâtiments à usage • Ne pas augmenter le nombre de logement
+    existant (p. 62)
+  - 6.3.2 -Constructions existantes (p. 63)
+  - 6.3.2.8 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 63)
+  - 6.3.2.9 Changement de destination d’une • Ne pas augmenter l’emprise au sol existante.
+    (p. 63)
+  - 6.4.2 -Constructions existantes (p. 65)
+  - 6.4.2.2 Extension des bâtiments à usage • Ne pas augmenter le nombre de logement
+    existant (p. 65)
+  - 6.4.2 -Constructions existantes (p. 66)
+  - 6.4.2.8 Changement de destination pour • Ne pas augmenter l’emprise au sol existante.
+    (p. 66)
+  - 6.4.2.9 Changement de destination • Ne pas augmenter l’emprise au sol existante.
+    (p. 66)
+  - Titre 4 RECOMMANDATIONS SUR LES BÂTIMENTS EXISTANTS (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:16+00:00'

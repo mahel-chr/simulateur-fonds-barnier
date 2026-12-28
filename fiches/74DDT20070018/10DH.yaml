@@ -1,0 +1,82 @@
+fiche:
+  id_gaspar: 74DDT20070018
+  code_zone: 10DH
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: 'Règlement du PPR de La Clusaz Modification n°1 35/52 Règlement Xt Type
+        de zone : Torrentiel risque fort RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS
+        1. Constructions, occupations et utilisations du sol Mesures obligatoires
+        Dans un délai de 5 ans à compter de la date d’approbation du présent PPR,
+        installer des batardeaux (barrières anti-inondation) fixes ou amovibles sur
+        les façades exposées, afin de limiter ou de'
+  - mesure: produits_polluants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'Contrôle des objets dangereux ou polluants : dans un délai de 5 ans
+        à compter de la date d’approbation du présent PPR, le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        aux contraintes affichées pour les constructions neuves pour le même règlement.'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: 'Pour chaque terrain aménagé, exposé à un risque naturel prévisible
+        : respect des prescriptions d’alerte, d’information et d’évacuation prescrites
+        par le maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de
+        l’Urbanisme.) Règlement du PPR de La Clusaz Modification n°1 44/52 Règlement
+        I Type de zone : Torrentiel, ruissellements risque faible RÉGLEMENTATION DES
+        BIENS ET ACTIVITES EXISTANTS 1.'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 45
+      phrase: Les citernes enterrées seront lestées et ancrées. Dans le cas des citernes
+        enterrées, les orifices hors d’eau seront protégés contre tous les chocs ou
+        fortes pressions.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20070018/document/77b9f46b-c1c0-4338-b799-290ca94bc448
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - X Les bâtiments existants dans ces zones, à la date d’approbation du PPR, peuvent
+    continuer à (p. 5)
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 8)
+  - 2.6.2 Les constructions existantes (p. 10)
+  - Article 5 Réglementations des biens et activités existants (p. 35)
+  controles:
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 35'
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 44'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:57+00:00'

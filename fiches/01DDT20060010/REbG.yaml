@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 01DDT20060010
+  code_zone: REbG
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20060010/document/87a9734d-57d4-4511-b6cb-eaee44a4fcb9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3-5- Réduction de la vulnérabilité des biens publics existants (p. 21)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:16+00:00'

@@ -1,0 +1,102 @@
+fiche:
+  id_gaspar: 71DDT20160002
+  code_zone: B
+  prescriptions:
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: les réseaux électriques situés au-dessous de la cote de référence (sauf
+        alimentation étanche de pompe submersible) devront être dotés de dispositifs
+        de mise hors circuit automatique ou rétablis au-dessus de la cote de référence.
+        Un dispositif manuel est également admis en cas 30/39 d'occupation permanente
+        des locaux. La mise hors circuit devra être effective en cas de montée des
+        eaux,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: les citernes, les cuves et les fosses devront être suffisamment enterrées
+        ou lestées ou surélevées pour résister à la crue de référence. L'orifice de
+        remplissage devra être situé au- dessus de la cote de référence. Les évents
+        devront être situés au moins un mètre au-dessus de la cote de référence. 2.
+        Mesures visant à faciliter la gestion de crise
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: afin qu'ils ne constituent pas des pièges lorsqu'ils sont submergés,
+        les bassins (piscine, agrément, etc.), les fossés ou les dénivellations marquées,
+        quelle qu'en soit la profondeur, doivent être signalés ou entourés de barrière
+        de manière efficace jusqu'à la cote de référence. 3. Mesures visant à réduire
+        la vulnérabilité des biens
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: afin d'éviter le refoulement des eaux d’égouts, les canalisations d'évacuation
+        des eaux usées devront être équipées de clapets anti-retour automatiques.
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: dans le cadre de travaux de rénovation, d'aménagement ou suite à un
+        sinistre, les menuiseries, portes, fenêtres ainsi que tous les vantaux situés
+        au-dessous de la cote de référence devront être constitués soit avec des matériaux
+        peu sensibles à l’eau, soit avec des matériaux convenablement traités,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: les locaux existants situés au niveau du terrain naturel ne pourront
+        être utilisés ou aménagés pour le garage des véhicules que dans la mesure
+        où leur accès permettra une évacuation rapide des véhicules en un lieu hors
+        d'eau dès la montée des eaux. c) Liste exhaustive des mesures de réduction
+        de la vulnérabilité des activités existantes à l’approbation du présent plan
+        rendues obligatoires 1. afin de minimiser les
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/71DDT20160002/document/64ed851c-33ce-4952-9158-090b6ec3dc9f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5.1.2 A LA CHARGE DES PROPRIÉTAIRES DANS LE CADRE D'UNE RÉDUCTION DE LA VULNÉRABILITÉ
+    DES CONSTRUCTIONS DE LEURS OCCUPANTS ET DES ACTIVITÉS (p. 30)
+  controles:
+  - 'mise_hors_eau_electricite/obligatoire : citation introuvable mot pour mot à la
+    page 30'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:26+00:00'

@@ -1,0 +1,78 @@
+fiche:
+  id_gaspar: 58DDT20020002
+  code_zone: '1'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 58DDT20020002
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 17
+      phrase: Les travaux d'entretien et de gestion courante des Les citernes qui
+        ne sont pas implantées au-dessus de bâtiments existants et les travaux destinés
+        à réduire les la cote de référence devront être amarrées à un massif risques
+        pour les occupants sont autorisés sous réserve du de béton servant de lest.
+        Les citernes enterrées seront respect des prescriptions ci-après. lestées
+        et ancrées. Les orifices non-étanches et
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 58DDT20020002
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 17
+      phrase: Les ouvertures dont tout ou partie se trouve située au- dessous de la
+        cote de référence devront être obturées en période de crue. Un système d'obturation
+        par « batardeau » est recommandé pour les hauteurs d'eau inférieures à 1 m
+        ;
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 58DDT20020002
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 17
+      phrase: Les ouvertures dont tout ou partie se trouve située au- dessous de la
+        cote de référence devront être obturées en période de crue. Un système d'obturation
+        par « batardeau » est recommandé pour les hauteurs d'eau inférieures à 1 m
+        ;
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 58DDT20020002
+        - REGLEMENT_PPR - Règlement (s.d.)
+      page: 17
+      phrase: Les produits polluants ou dangereux devront être stockés au-dessus de
+        la cote de référence majorée d'au moins 30 cm ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 58DDT20020002
+    - REGLEMENT_PPR - Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/58DDT20020002/document/d1a767cb-dba8-4d7c-9b1f-af7be23816b9
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'TITRE I ll: RÉGLEMENTATION DES BIENS EXISTANTS (p. 0)'
+  - CHAPITRE 1 AMÉNAGEMENT DES BIENS EXISTANTS (p. 0)
+  - CHAPITRE 1 AMÉNAGEMENT DES BIENS EXISTANTS (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.958
+validation: null
+date_lecture: '2026-12-28T17:44:49+00:00'

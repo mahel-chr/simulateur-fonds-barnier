@@ -1,0 +1,123 @@
+fiche:
+  id_gaspar: 09DDT20110010
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 36
+      phrase: III.1.1.1 Bâti existant (sans changement d’usage qui conduirait à la
+        création de surface habitable) ➢ Les planchers utilisables devront être situés
+        au-dessus de la cote de référence, sauf impossibilité fonctionnelle dûment
+        justifiée, ➢ pas de nouvelle ouverture en dessous de la hauteur de référence
+        mais possibilité entre le niveau du terrain naturel et la hauteur de référence
+        d'un cuvelage étanche ou vide sanitaire,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 36
+      phrase: III.1.1.1 Bâti existant (sans changement d’usage qui conduirait à la
+        création de surface habitable) ➢ Les planchers utilisables devront être situés
+        au-dessus de la cote de référence, sauf impossibilité fonctionnelle dûment
+        justifiée, ➢ pas de nouvelle ouverture en dessous de la hauteur de référence
+        mais possibilité entre le niveau du terrain naturel et la hauteur de référence
+        d'un cuvelage étanche ou vide sanitaire,
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 37
+      phrase: Dérogation pour les ouvertures des bâtiments à usage professionnel (commerces,
+        ateliers, bureaux, …) ou pour les accès des personnes à mobilité réduite par
+        étanchéification des ouvertures jusqu'à la hauteur de référence définie et
+        étanchéification des murs sous la hauteur de référence, ➢ les premiers planchers
+        utilisables devront être situés au-dessus de la hauteur de référence, (non
+        applicable aux abris de jardin
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 37
+      phrase: Dérogation pour les ouvertures des bâtiments à usage professionnel (commerces,
+        ateliers, bureaux, …) ou pour les accès des personnes à mobilité réduite par
+        étanchéification des ouvertures jusqu'à la hauteur de référence définie et
+        étanchéification des murs sous la hauteur de référence, ➢ les premiers planchers
+        utilisables devront être situés au-dessus de la hauteur de référence, (non
+        applicable aux abris de jardin
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: III.1.2. Autres Prescriptions applicables ➢ Entretien régulier des fossés
+        et des réseaux d’évacuation des eaux pluviales, ➢ perméabilité à au moins
+        80 % des clôtures s'opposant à l'écoulement des eaux et au retour des eaux
+        de débordement vers le cours d'eau, ➢ entretien et protection de la ripisylve
+        des berges du cours d'eau, ➢ maintien en état de propreté du lit du cours
+        d'eau, ➢ entretien des digues et
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/09DDT20110010/document/f0c1c518-aca1-4668-88b1-b8c49edda5cf
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE GENERALES (p.
+    14)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 35)'
+  - 8 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 35)
+  - '7 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 39)'
+  - 9 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 39)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 43)'
+  - 8 les extensions sans sous sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 43)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 48)'
+  - 8 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 48)
+  - '7 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 53)'
+  - 9 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments dits (p. 53)
+  - '7 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 57)'
+  - 9 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments dits (p. 57)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 62)'
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 69)'
+  - TITRE V MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.884
+validation: null
+date_lecture: '2026-12-28T17:47:45+00:00'

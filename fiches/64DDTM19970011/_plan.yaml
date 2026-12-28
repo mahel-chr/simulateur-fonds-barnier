@@ -1,0 +1,118 @@
+fiche:
+  id_gaspar: 64DDTM19970011
+  code_zone: '*'
+  prescriptions:
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 17
+      phrase: Le lestage des canalisations et des équipements (station de refoulement
+        par exemple) peut s'avérer indispensable pour s'opposer à la poussée d'Archimède.
+        4.2.2.3.Les stations d'épuration Dans le cas, fréquent, où la station d'épuration
+        est construite en zone inondable, elle devra être protégée de l'immersion
+        par des dispositifs techniques (endiguement, surélévation des ouvrages). Les
+        appareils électriques et les
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 18
+      phrase: 'Une étude d''impact hydraulique est nécessaire pour préciser les dispositifs
+        à mettre en œuvre assurant la stabilité de l''équipement (protection des berges
+        des cours d''eau par exemple) et autant que faire se peut la transparence
+        hydraulique ou la compensation de l''obstacle (maintien des écoulements sans
+        surcote). 4.2.2.4.Le réseau électrique Les postes moyenne tension seront:'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 19
+      phrase: Les orifices non étanches et évents des citernes extérieures doivent
+        être si possible situés au-dessus de la côte de référence., li est recommandé
+        d'en assurer, pendant la période où les crues peuvent se produire, le remplissage
+        maximum;
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 19
+      phrase: li est recommandé lorsque cela est possible de positionner les matériels
+        électriques ou électroniques, les tableaux électriques, les chaudières individuelles
+        et collectives, au-dessus de la cote de référence.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 19
+      phrase: Les citernes enterrées doivent être lestées ou fixées.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 19
+      phrase: Les piscines privées ou les cavités de terrain doivent être balisées
+        en hauteur.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+      page: 21
+      phrase: les matériels électriques, électroniques, les compteurs électriques,
+        les chaudières individuelles et collectives, doivent être positionnés au-dessus
+        de la cote de référence.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    64DDTM19970011 - REGLEMENT_PPR - Règlement Nousty (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM19970011/document/4f2f2605-5a64-4fff-8df4-3da0728350f1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.2.4 Recommandations applicables sur les biens existants 19 (p. 0)
+  - 4.2.5 Prescriptions applicables sur les biens existants 19 (p. 2)
+  - 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 15)
+  - 4.1 INFORMA TION DU PUBLIC (p. 15)
+  - 4.2 RECOMMANDATIONS ET PRESCRIPTIONS GENERALES (p. 16)
+  - 4.2.4 Recommandations applicables sur les biens existants (p. 19)
+  - 4.2.5 Prescriptions applicables sur les biens existants (p. 19)
+  - 4.3 QUE FAIRE EN CAS DE CRUE ?- PROTECTION DES PERSONNES (p. 22)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:03+00:00'

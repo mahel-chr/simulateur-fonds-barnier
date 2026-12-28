@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 60DDT20140003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 60DDT20140003 - REGLEMENT_PPR - Règlement PPR
+    RGA Frétoy_le_Château (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/60DDT20140003/document/0ac25013-4e42-4c9e-8144-d8a7c375a28b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre III MESURES APPLICABLES AUX BIENS ET ACTIVITÉS EXISTANTS (p. 7)
+  - Titre IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 8)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.786
+validation: null
+date_lecture: '2026-12-28T17:54:02+00:00'

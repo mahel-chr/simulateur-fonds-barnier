@@ -1,0 +1,145 @@
+fiche:
+  id_gaspar: 88DDT20130001
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 14
+      phrase: L’évacuation en dehors de la zone inondable ou la mise en place d’un
+        dispositif empêchant la dispersion de tous objets ou produits flottants volumineux
+        ou susceptibles d’être emportés par la crue, comme à titre d’exemple, les
+        citernes ou cuves ne répondant pas aux prescriptions ci-dessus, les bidons
+        divers, les grumes (sauf celles stockées en zone d’aléas faibles avec une
+        hauteur d’eau atteinte par la crue de
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 14
+      phrase: 'réseaux électriques : les postes moyenne et basse tension seront positionnés
+        à un mètre au- dessus de la cote de référence et seront accessibles en cas
+        d’inondation. Des systèmes de secours seront prévus pour assurer l’alimentation
+        des équipements sensibles,'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 14
+      phrase: Ils ne devront pas créer de pollution du milieu, notamment la pose des
+        canalisations et le remblaiement des tranchées devront éviter les dégradations
+        (affouillement, tassements, ruptures) et assurer l’étanchéité du réseau (joints,
+        regards, branchements), ils seront équipés de clapets anti-retour aux points
+        de rejet situés en dessous de la cote de référence, Ils ne devront pas mettre
+        en danger la population,
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 15
+      phrase: l’emprise des piscines et autres bassins devra être matérialisée afin
+        d’être visible en période DDT des Vosges – Service Environnement et Risques
+        – Bureau de la Prévention des Risques - page 14/33 de crue.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 24
+      phrase: 'réseaux électriques : les postes moyenne et basse tension seront positionnés
+        à un mètre au- dessus de la cote de référence et seront accessibles en cas
+        d’inondation. Des systèmes de secours seront prévus pour assurer l’alimentation
+        des équipements sensibles,'
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 25
+      phrase: 'réseaux d’eaux usées : ils devront résister aux effets de la crue de
+        façon à retrouver un fonctionnement le plus rapidement possible après la décrue
+        et à limiter les coûts de remise en fonction, notamment les postes de relèvement
+        ou de refoulement devront être mis hors d’eau par rapport à la cote de référence
+        augmentée de 50 cm, ils ne devront pas créer de pollution du milieu, notamment
+        la pose des canalisations et'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 26
+      phrase: afin d’assurer la sécurité des riverains, toutes dispositions devront
+        être prises pour éviter la formation d’embâcles et la dispersion de polluants
+        (hydrocarbures, gaz) causées par lesO cuves et les bouteilles. Des mesures
+        spécifiques visant à renforcer l’arrimage et l’étanchéité (raccordement au
+        réseau) s’imposent,N E • l’emprisede crue. des piscines et autres bassins
+        devra être matérialisée afin d’être visible en
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+        - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+      page: 26
+      phrase: afin d’assurer la sécurité des riverains, toutes dispositions devront
+        être prises pour éviter la formation d’embâcles et la dispersion de polluants
+        (hydrocarbures, gaz) causées par lesO cuves et les bouteilles. Des mesures
+        spécifiques visant à renforcer l’arrimage et l’étanchéité (raccordement au
+        réseau) s’imposent,N E • l’emprisede crue. des piscines et autres bassins
+        devra être matérialisée afin d’être visible en
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 88DDT20130001
+    - REGLEMENT_PPR - Ni_MORTAGNE (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/88DDT20130001/document/ed4487f9-68dd-40b7-9e35-afea529663e2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1.2.7 La surélévation, sans création de logement supplémentaire des constructions
+    existantes, à (p. 10)
+  - '2.1.5 Mesures applicables aux biens existants : (p. 13)'
+  - 2.2.2.2 La surélévation des constructions existantes dans le respect de la réglementation
+    en (p. 21)
+  - '2.2.5 Mesures applicables aux biens existants : (p. 0)'
+  - '2.2.5.1 Mesures obligatoires : (p. 23)'
+  controles:
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 15'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:42:28+00:00'

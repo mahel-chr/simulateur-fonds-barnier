@@ -12,11 +12,16 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Titre III Mesures applicables aux constructions existantes (p. 5)
+  - Article III-2 Mesures applicables aux constructions existantes en zone fortement
+    exposée (p. 6)
+  - Article  III-3 Mesures applicables aux constructions existantes en zone moyennement
+    (p. 6)
   controles: []
   ecarts: []
   tri:
     nature: mixte
     part_lisible: 0.833
 validation: null
-date_lecture: '2026-12-28T16:44:01+00:00'
+date_lecture: '2026-12-28T17:40:00+00:00'

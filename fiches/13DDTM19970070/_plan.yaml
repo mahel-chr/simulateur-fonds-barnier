@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 13DDTM19970070
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM19970070/document/00647058-d62d-47b9-8e61-edd96bf0469f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article II.1.1 Biens et activités existants (p. 7)
+  - Article II.2.1 Biens et activités existants (p. 9)
+  - Article II.3.1 Biens et activités existants (p. 11)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.889
+validation: null
+date_lecture: '2026-12-28T17:48:23+00:00'

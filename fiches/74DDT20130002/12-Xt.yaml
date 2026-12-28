@@ -1,0 +1,72 @@
+fiche:
+  id_gaspar: 74DDT20130002
+  code_zone: 12/Xt
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Les mesures recommandées, bien que non obligatoires, sont d’importance.
+        Elles n’ouvrent cependant pas droit au financement par le FPRNM. 11316 II
+        3 d Reglement Flaine.doc mai 2017 29/41 Règlement Xt Type de zone : Torrentiel
+        Risque fort RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires dans la limite de
+        10 % de la valeur vénale ou estimée des'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public du premier groupe (catégories 1 à 4) Dans un délai de 2 ans à compter
+        de la date d’approbation du présent PPR, les établissements sensibles devront
+        être munis d’un accès de sécurité extérieur établi au-dessus de la cote de
+        référence, limitant l’encombrement par rapport à l’écoulement des eaux.
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: Aménager un accès de secours sur les façades non exposées, ou à défaut
+        mettre en place une protection (filets, merlons). 2. Établissement recevant
+        du public du premier groupe (catégories 1 à 4) Mesures obligatoires Dans un
+        délai de 2 ans à compter de la date d’approbation du présent PPR, pour les
+        bâtiments, leurs abords et annexes, préexistants et recevant du public, une
+        étude de risque incluant une étude
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20130002/document/485eee63-bbd9-4dc6-afa2-5e60e5d79eb6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - X Les bâtiments existants dans ces zones, à la date d’approbation du PPR, peuvent
+    continuer à (p. 4)
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 9)
+  - 2.6.2 Les constructions existantes (p. 10)
+  - Article 5 Réglementations des biens et activités existants (p. 29)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 29'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'', ''batardeaux'',
+    ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:12+00:00'

@@ -112,6 +112,7 @@ rapport_lecture:
   sections_lues:
   - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE COMMUNES À TOUTES
     LES ZONES (p. 63)
+  - 2 Dispositions applicables aux constructions existantes (p. 76)
   controles: []
   ecarts:
   - 'mots-clés d''obligation non retenus par la lecture : [''clapets_anti_retour'',
@@ -120,4 +121,4 @@ rapport_lecture:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T16:44:03+00:00'
+date_lecture: '2026-12-28T17:40:02+00:00'

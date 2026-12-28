@@ -1,0 +1,118 @@
+fiche:
+  id_gaspar: 31DDT20060041
+  code_zone: Bi
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: Implanter au même endroit ou dans une zone de moindre risque tout en
+        n’augmentant pas la vulnérabilité d’autres bâtiments (une étude d’ensemble
+        et des justifications sur l’impossibilité de localiser le bâtiment hors zone
+        à risque devront être fournies pour le démontrer). 3.2.4 L’extension limitée
+        des habitations Limiter l’emprise au sol à 20m². existantes Situer le premier
+        plancher au-dessus des PHEC (si
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 17
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors- service automatique. Sous les PHEC, utiliser des matériaux de construction
+        les moins vulnérables à l’eau possible. 3.2.4 L’extension des constructions
+        Implanter dans l’ombre hydraulique de la annexes d’habitation (abris de construction
+        existante. jardins, garages,
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 34
+      phrase: La mise hors d’eau de tout stockage de produits dangereux. La liste
+        de ces produits est fixée par la nomenclature des installations classées et
+        la réglementation sanitaire départementale.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 34
+      phrase: La mise en place de dispositifs visant à empêcher la dispersion d’objets
+        ou de produits dangereux, polluants ou flottants, tels que cuve à gaz ou mazout
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: Installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: Pendant la période propice aux crues, il est recommandé d’assurer le
+        remplissage maximum des citernes enterrées afin de les lester.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: En outre, il est recommandé aux habitants des zones inondables, quel
+        que soit le niveau de l’aléa, d’examiner toutes les possibilités de mise hors
+        d’eau rapide des équipements sensibles.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20060041/document/40eea02f-a76e-4701-98f2-9ec44cf7ede7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 8)
+  - 3.2 Constructions existantes (p. 11)
+  - 3.2 Constructions existantes (p. 13)
+  - 3.2 Constructions existantes (p. 17)
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE ET RECOMMANDATIONS (p.
+    33)
+  - 4.1 Mesures de sauvegarde imposées à la commune (p. 33)
+  - 4.2 Mesures de prévention et de sauvegarde imposées aux (p. 33)
+  - 4.3 Mesures de prévention imposées pour les biens et pour les (p. 34)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en (p. 34)
+  - 4.5 Mesures imposées pour les biens et les activités existantes en (p. 35)
+  - 4.6 Recommandations pour les biens et les activités existantes en (p. 35)
+  - 4.8 Recommandations pour les biens et activités existantes en zone (p. 36)
+  - 4.9 Mesures d’information préventive imposées au maire de la (p. 37)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'']'
+  tri:
+    nature: texte
+    part_lisible: 0.978
+validation: null
+date_lecture: '2026-12-28T17:50:25+00:00'

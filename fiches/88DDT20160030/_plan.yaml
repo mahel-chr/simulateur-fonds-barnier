@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 88DDT20160030
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    88DDT20160030 - REGLEMENT_PPR - Ni_MOSELLE_AMONT (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/88DDT20160030/document/99fcfb04-eea4-4f19-91e1-e7dca9ef9825
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.97
+validation: null
+date_lecture: '2026-12-28T17:57:41+00:00'

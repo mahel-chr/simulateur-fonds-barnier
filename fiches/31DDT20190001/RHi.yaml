@@ -1,0 +1,147 @@
+fiche:
+  id_gaspar: 31DDT20190001
+  code_zone: RHi
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 18
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possible. 3.2.7 Les travaux de
+        démolition de Ne pas augmenter la vulnérabilité d’autres sites ou bâti- construction.
+        ments. (une étude d’ensemble devra être
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 26
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possibles. 3.1.3 La construction
+        de structures cou- Ne pas nuire à l’écoulement des eaux ni au stockage vertes
+        et ouvertes à usage exclu- des eaux. sif de
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 26
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automa- tique. Sous les PHEC, utiliser des matériaux de
+        construction les moins vulnérables à l’eau possible. 3.1.5 Les constructions
+        et installations Limiter l’emprise au sol à 10 m² par parcelle d’usage. directement
+        liées à la pratique du Utiliser des
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 27
+      phrase: Pour les stockages de produits polluants ou flottants, se référer au
+        chapitre « utilisation du sol » dans le règle- ment toutes zones). 3.1.9 Les
+        cuves et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 27
+      phrase: Pour les stockages de produits polluants ou flottants, se référer au
+        chapitre « utilisation du sol » dans le règle- ment toutes zones). 3.1.9 Les
+        cuves et les silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 31
+      phrase: 'NB : Dans les zones inondables d’affluents du Tarn, en l’absence de
+        cote PHEC on appliquera une cote : Règlement + 1 m par rapport au terrain
+        naturel pour les zones d’aléa moyen + 50 cm par rapport au terrain naturel
+        pour les zones d’aléa faible Direction Départementale des Territoires- Haute-Garonne
+        31/51 3.1. Constructions nouvelles Sont autorisées sous réserve du respect
+        des prescriptions suivantes 3.1.1 La'
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 33
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors- service automatique. Sous les PHEC, utiliser des ma- tériaux de
+        construction les moins vulnérables à l’eau possible. 3.1.8 Les cuves et les
+        silos. Implanter dans le sens d’écoulement des eaux.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+        - REGLEMENT_PPR - Villemur (s.d.)
+      page: 37
+      phrase: 'La création de sous-sols. 3. Prescriptions Toutes occupations et utilisations
+        du sol à l''exception de celles visées à l''article 2 sont autorisées sous
+        réserve du respect des prescriptions suivantes : 3.1 Les nouvelles constructions
+        et installations nécessitant des fondations, implantées sur les remblais hors
+        d''eau, devront faire l''objet d''une étude géotechnique de type G2 AVP. Cette
+        étude aura notamment pour objet'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20190001
+    - REGLEMENT_PPR - Villemur (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20190001/document/bc658baf-b302-4cea-920c-4ed72ba4503d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 17)
+  - 3.1 Constructions existantes (p. 22)
+  - 3.1 constructions existantes (p. 24)
+  - 3.1.1 La création de nouveaux logements par Ne pas augmenter les surfaces existantes
+    (p. 24)
+  - 3.2 Constructions existantes (p. 27)
+  - 3.2 Constructions existantes (p. 33)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    40)
+  controles:
+  - 'mise_hors_eau_equipements/interdit : citation introuvable mot pour mot à la page
+    31'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:52+00:00'

@@ -1,0 +1,130 @@
+fiche:
+  id_gaspar: 09DDT20160007
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: 'Définition de la hauteur de référence : 1,00 m au-dessus du terrain
+        naturel III.1.1. Bâti existant (sans changement d''usage qui conduirait à
+        la création de surface habitable)  Les planchers des surfaces utilisables
+        devront être situés au-dessus de la côte de référence sauf impossibilité fonctionnelle
+        dûment justifiée.  pas de nouvelle ouverture en dessous de la hauteur de
+        référence mais possibilité entre le niveau'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: 'Définition de la hauteur de référence : 1,00 m au-dessus du terrain
+        naturel III.1.1. Bâti existant (sans changement d''usage qui conduirait à
+        la création de surface habitable)  Les planchers des surfaces utilisables
+        devront être situés au-dessus de la côte de référence sauf impossibilité fonctionnelle
+        dûment justifiée.  pas de nouvelle ouverture en dessous de la hauteur de
+        référence mais possibilité entre le niveau'
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'III.1.2. Bâti futur (nouvelle construction, extension et changement
+        d’usage entraînant la création de surface habitable)  le RESI, tel que défini
+        à l’article 4 du paragraphe I.2.2, devra être :  inférieur ou égal à 0,30
+        pour les constructions individuelles et leurs annexes sauf lorsqu’un RESI
+        inférieur à 0,50 à été autorisé ultérieurement (exemple : lotissement), 
+        inférieur à 0,50  pour les lotissements soumis à'
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 40
+      phrase: 'III.1.2. Bâti futur (nouvelle construction, extension et changement
+        d’usage entraînant la création de surface habitable)  le RESI, tel que défini
+        à l’article 4 du paragraphe I.2.2, devra être :  inférieur ou égal à 0,30
+        pour les constructions individuelles et leurs annexes sauf lorsqu’un RESI
+        inférieur à 0,50 à été autorisé ultérieurement (exemple : lotissement), 
+        inférieur à 0,50  pour les lotissements soumis à'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 41
+      phrase: III.1.3. Autres Prescriptions applicables  entretien régulier des fossés
+        et des réseaux d’évacuation des eaux pluviales,  perméabilité à au moins
+        80 % des clôtures s'opposant à l'écoulement des eaux et/ou au retour des eaux
+        de débordement vers le cours d'eau,  entretien et protection de la ripisylve
+        des berges du cours d'eau,  maintien en état de propreté du lit du cours
+        d'eau,  entretien des digues et
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 71
+      phrase: 'PRESCRIPTIONS CONCERNANT LES PROJETS AUTORISES Rappel : Dépôts et remblais
+        interdits III.10.1. Bâti existant (sans changement d''usage qui conduirait
+        à la création de surface habitable)  Les accès seront reportés sur les façades
+        abritées,  Limitation des ouvertures en nombre et en surface vitrée limitée
+        à 20 cm de large pouvant s’envisager sous forme de grille ou de barreaudage
+        sur les façades exposées à la'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/09DDT20160007/document/22f91376-6be0-48b4-9f79-f419690b45d5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE GENERALES (p.
+    12)
+  - 6 les changements de destination ou d'usage des constructions existantes à l’exception
+    des (p. 38)
+  - '6 les changements de destination ou d''usage ou d''usage des constructions existantes
+    (ex : habitation (p. 42)'
+  - '7 les changements de destination ou d''usage ou d''usage des constructions existantes
+    (ex : habitation (p. 47)'
+  - '7 les changements de destination ou d''usage ou d''usage des constructions existantes
+    (ex : habitation (p. 52)'
+  - '6 les changements de destination ou d''usage ou d''usage des constructions existantes
+    (ex : habitation (p. 58)'
+  - '6 les changements de destination ou d''usage ou d''usage des constructions existantes
+    (ex : habitation (p. 61)'
+  - '7 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation transformée (p. 64)'
+  - '6 les changements de destination ou d''usage des constructions existantes (ex
+    : habitation (p. 67)'
+  - 5 les changements de destination ou d'usage des constructions existantes conduisant
+    à une (p. 70)
+  - 7 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments dits (p. 70)
+  - 7 les extensions de bâtiments existants quels qu’ils soient, à l’exception des
+    bâtiments dits (p. 73)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.92
+validation: null
+date_lecture: '2026-12-28T17:47:51+00:00'

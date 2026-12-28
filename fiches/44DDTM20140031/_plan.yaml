@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 44DDTM20140031
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/44DDTM20140031/document/f04a2dd1-ce2c-45be-8590-fb7af05acac1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 4 Mesures imposées aux gestionnaires des réseaux publics ou collectifs
+    (p. 62)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.883
+validation: null
+date_lecture: '2026-12-28T17:44:53+00:00'

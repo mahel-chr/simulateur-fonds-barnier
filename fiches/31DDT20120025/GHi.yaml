@@ -1,0 +1,201 @@
+fiche:
+  id_gaspar: 31DDT20120025
+  code_zone: GHi
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 20
+      phrase: Pour les ERP du premier groupe, mettre en œuvre un plan de secours adapté.
+        3.1.3 La construction d’abris légers annexes Ne pas faire l’objet d’une habitation.
+        de bâtiments d’habitation existants (abri Placer les équipements sensibles
+        au-dessus des PHEC ou les de jardin, etc.) ou de garage particulier protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automatique.
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 20
+      phrase: Pour les stockages de produits polluants ou flottants, cf. chapitre
+        « utilisations du sol ». 3.1.8 Les serres tunnels (parois en film Permettre
+        la transparence hydraulique (côtés relevables). plastique) ou toutes serres
+        à structure Placer les équipements sensibles au-dessus des PHEC ou les démontable.
+        protéger par tout dispositif assurant l’étanchéité et les munir d’un dispositif
+        de mise hors-service automatique.
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 20
+      phrase: Pour les stockages de produits polluants ou flottants, cf. chapitre
+        « utilisations du sol ». 3.1.8 Les serres tunnels (parois en film Permettre
+        la transparence hydraulique (côtés relevables). plastique) ou toutes serres
+        à structure Placer les équipements sensibles au-dessus des PHEC ou les démontable.
+        protéger par tout dispositif assurant l’étanchéité et les munir d’un dispositif
+        de mise hors-service automatique.
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 20
+      phrase: Disposer un cuvelage étanche jusqu’aux PHEC, pour les matières polluantes.
+        20/32 3.1.10 La construction de piscines de plein air. Positionner les margelles
+        au niveau du terrain naturel.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 24
+      phrase: 'Sont obligatoires dans un délai de réalisation de cinq ans : ✔la mise
+        hors d’eau de tout stockage de produits dangereux. La liste de ces produits
+        est fixée par la nomenclature des installations classées et la réglementation
+        sanitaire départementale. ✔la mise en place de dispositifs visant à empêcher
+        la dispersion d’objets ou de produits dangereux, polluants ou flottants, tels
+        que cuve à gaz ou mazout ✔la mise hors'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 24
+      phrase: 'Sont obligatoires dans un délai de réalisation de cinq ans : ✔la mise
+        hors d’eau de tout stockage de produits dangereux. La liste de ces produits
+        est fixée par la nomenclature des installations classées et la réglementation
+        sanitaire départementale. ✔la mise en place de dispositifs visant à empêcher
+        la dispersion d’objets ou de produits dangereux, polluants ou flottants, tels
+        que cuve à gaz ou mazout ✔la mise hors'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 24
+      phrase: 'Est obligatoire dans un délai de deux ans à compter de l’approbation
+        du PPR initial : ✔la mise en place d’un système de balisage visible au-dessus
+        de la cote de référence pour les piscines existantes de particulier Est obligatoire
+        dans un délai de six mois à compter de l’approbation du PPR initial : ✔les
+        aires de stationnement privé ou public doivent indiquer l’inondabilité de
+        façon visible pour tout utilisateur, et'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 25
+      phrase: Dans un délai de 2 ans à compter de l’approbation du PPR, les équipements
+        sensibles de télécommunication seront mis hors d’eau ou protégés contre les
+        crues et facilement accessibles en cas d’inondation par le gestionnaire. En
+        cas d’impossibilité à surélever ou protéger les équipements correspondants
+        vu les contraintes techniques, le gestionnaire devra réduire au maximum la
+        vulnérabilité de ses équipements et
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 25
+      phrase: 'Les travaux ou dispositifs de protection suivants sont recommandés
+        : ✔installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ✔installation
+        d’une ouverture « fusible » en RDC si les niveaux d’eau PHEC sont supérieurs
+        à 1 mètre ✔il est recommandé de doter'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 25
+      phrase: 'Les travaux ou dispositifs de protection suivants sont recommandés
+        : ✔installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ✔installation
+        d’une ouverture « fusible » en RDC si les niveaux d’eau PHEC sont supérieurs
+        à 1 mètre ✔il est recommandé de doter'
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+        - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+      page: 25
+      phrase: 'Les travaux ou dispositifs de protection suivants sont recommandés
+        : ✔installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...) si les niveaux d’eau PHEC sont inférieurs à 1 mètre ✔installation
+        d’une ouverture « fusible » en RDC si les niveaux d’eau PHEC sont supérieurs
+        à 1 mètre ✔il est recommandé de doter'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ate Type de document Nom du document 14/10/2024 Règlement du PPR 31DDT20120025
+    - REGLEMENT_PPR - Sainte Foy d'Aigreville (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20120025/document/6fbc4609-6869-46c5-abb0-689fa8d2ac4d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 12)
+  - 3.2 Constructions existantes (p. 17)
+  - 3.2 Constructions existantes (p. 21)
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE ET RECOMMANDATIONS (p.
+    23)
+  - 4.1 Mesures de sauvegarde imposées à la commune (p. 23)
+  - 4.2 Mesures de prévention et de sauvegarde imposées aux gestionnaires des établissements
+    (p. 24)
+  - 4.3 Mesures de prévention imposées pour les biens et pour les activités existantes
+    en zone inondable (p. 24)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    25)
+  - 4.5 Recommandations pour les biens et les activités existantes en zone inondable
+    (p. 25)
+  - 4.7 Mesures d’information préventive imposées au maire de la commune (p. 26)
+  controles:
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 20'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:50:31+00:00'

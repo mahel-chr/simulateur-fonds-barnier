@@ -1,22 +1,51 @@
 fiche:
   id_gaspar: 36DDT20110081
   code_zone: A1
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REGLEMENT_PPRN_INDRE_HORS_CAC.pdf
+      page: 40
+      phrase: et sous réserve de la mise en place par le pétitionnaire, préalablement
+        à l’autorisation de construire, des consignes de gestion de l’établissement
+        pour assurer la sécurité des personnes et des biens.  Les reconstructions
+        de bâtiments dont l'emprise dépasserait les limites fixées en II.2.1.2. éventuellement
+        majorées en fonction des possibilités d'extension de l'alinéa précédent sont
+        admises sous réserve d'en
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: REGLEMENT_PPRN_INDRE_HORS_CAC.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT036A/PPRN/REGLEMENT_PPRN_INDRE_HORS_CAC.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article I.3 Prescriptions applicables aux travaux sur les biens et activités existants
+    (p. 0)
+  - Article I.3 Prescriptions applicables aux travaux sur les biens et activités existants
+    (p. 0)
+  - Article I.3 Prescriptions applicables aux travaux sur les biens et activités existants
+    (p. 0)
+  - Article II.3 Prescriptions applicables aux travaux sur les biens et activités
+    existants (p. 0)
+  - Article I.3 Prescriptions applicables aux travaux sur les biens et activités existants
+    (p. 16)
+  - Article I.3 Prescriptions applicables aux travaux sur les biens et activités existants
+    (p. 24)
+  - Article I.3 Prescriptions applicables aux travaux sur les biens et activités existants
+    (p. 32)
+  - Article II.3 Prescriptions applicables aux travaux sur les biens et activités
+    existants (p. 40)
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.929
 validation: null
-date_lecture: '2026-12-28T15:50:40+00:00'
+date_lecture: '2026-12-28T17:39:03+00:00'

@@ -1,22 +1,209 @@
 fiche:
   id_gaspar: PPRN-I_2026_0002
   code_zone: violet fonce
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 21
+      phrase: installer des clapets anti-retour ;
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 21
+      phrase: mettre hors d’eau le tableau électrique ;
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 55
+      phrase: La priorité doit être donnée aux mesures permettant la mise en sécurité
+        des personnes (création de zone refuge, limiter la circulation d’objets flottants,
+        réduire la pénétration de l’eau à l’intérieur des bâtiments…).
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 56
+      phrase: Obturation amovible ou définitive des ouvrants des constructions Des
+        dispositifs amovibles d'obturation des ouvertures (portes et fenêtres), destinés
+        à assurer l'étanchéité des parties de bâtiments situées au-dessous de la cote
+        de référence augmentée d'une revanche de 0,20 m seront installés.
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 56
+      phrase: Ces dispositifs seront mis en place sous réserve que la structure des
+        bâtiments puisse les supporter. Les systèmes de protection type batardeaux
+        sont à prévoir dans les zones inondables dont la hauteur d’eau n’excédera
+        pas un mètre.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 56
+      phrase: Les batardeaux seuls sont souvent inefficaces pour empêcher les pénétrations
+        d’eau. Il faut les associer à des clapets anti-retour et/ou dispositifs d’obturation
+        des systèmes d’aération.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 56
+      phrase: Acquisition et installation de dispositifs de matérialisation des emprises
+        des piscines En cas d’inondation, les bassins enterrés et les piscines ne
+        sont plus visibles en raison de la turbidité de l’eau. Ils représentent donc
+        un risque pour les habitants et sauveteurs qui peuvent tomber dedans et se
+        noyer. Il s’agit donc, dans toutes les zones inondables par la crue de référence,
+        de les matérialiser par un IV -
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 57
+      phrase: Acquisition et installation de dispositifs d'ancrage, de limitation
+        des déplacements par flottaison Dans toutes les zones inondables par la crue
+        de référence, les cuves à fioul, les caravanes et remorques, les bouteilles
+        d’hydrocarbure, etc. seront solidement arrimées pour ne pas être emportées
+        par le courant. De même, on évitera la flottaison d’objets de type bois de
+        chauffage, constructions légères… En effet, ces
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 57
+      phrase: Acquisition et installation de dispositifs d'ancrage, de limitation
+        des déplacements par flottaison Dans toutes les zones inondables par la crue
+        de référence, les cuves à fioul, les caravanes et remorques, les bouteilles
+        d’hydrocarbure, etc. seront solidement arrimées pour ne pas être emportées
+        par le courant. De même, on évitera la flottaison d’objets de type bois de
+        chauffage, constructions légères… En effet, ces
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 57
+      phrase: Acquisition et mise hors d'eau d'un dispositif de coupure des réseaux
+        de gaz et de courant électrique faible Afin d’écarter les risques d'électrocution
+        des occupants du bâtiment et des sauveteurs, et de préserver le réseau électrique
+        dont le bon fonctionnement conditionne le retour à la normale après l'inondation
+        (résilience), les installations et réseaux électriques existants sous la cote
+        de référence augmentée
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
+      page: 57
+      phrase: Mise hors d'eau des tableaux et transformateurs électriques, équipements
+        de génie climatique, de production de chaleur, d'eau chaude sanitaire et de
+        ventilation (dont évents) Les équipements sensibles (appareils de chauffage,
+        transformateurs électriques…) seront installés au- dessus de la CPHE augmentée
+        d’une revanche de 0,20 m ou déplacés en dehors de la zone inondable afin de
+        permettre un retour à la normale plus
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/PPRN-I_2026_0002_reglement_PPRI_Golo_Bastia_Sud_BASTIA.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article 1.4.2 Mesures incombant aux particuliers possédant un bien existant (p.
+    21)
+  - 1 Les propriétaires ou gestionnaires de constructions existantes à usage d’habitation
+    ou (p. 21)
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 22)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 22)
+  - '4 La surélévation et l’aménagement des constructions existantes est autorisée
+    sous réserve : (p. 22)'
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 24)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 24)
+  - '4 La surélévation et l’aménagement des constructions existantes est autorisée
+    sous réserve : (p. 25)'
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 28)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 28)
+  - '4 La surélévation et l’aménagement des constructions existantes est autorisée
+    sous réserve : (p. 29)'
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 32)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 32)
+  - 4 La surélévation, l’extension et l’aménagement des constructions existantes est
+    autorisée sous (p. 32)
+  - 4 La création de structures annexes à des constructions existantes telles que
+    terrasses (couvertes ou (p. 36)
+  - 1 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 37)
+  - 3 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 37)
+  - 4 La surélévation, l’extension et l’aménagement des constructions existantes est
+    autorisée sous (p. 37)
+  - 4 La création de structures annexes à des constructions existantes telles que
+    terrasses (couvertes ou (p. 41)
+  - 2 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 43)
+  - 4 Le changement de destination (partiel ou non) des constructions existantes est
+    autorisé sous (p. 44)
+  - 5 La surélévation, l’extension et l’aménagement des constructions existantes est
+    autorisée sous (p. 44)
+  - 4 La création de structures annexes à des constructions existantes telles que
+    terrasses (couvertes ou (p. 46)
+  - 2 Les mesures de prévention, de protection et de sauvegarde ainsi que les mesures
+    de mitigation au (p. 48)
+  - 4 La surélévation, l’extension et l’aménagement des constructions existantes est
+    autorisée sous (p. 48)
+  - 4 La création de structures annexes à des constructions existantes telles que
+    terrasses (couvertes ou (p. 51)
+  - ARTICLE 9 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 53)
+  - 3 Mise en œuvre des mesures obligatoires imposées par le diagnostic (p. 55)
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.941
 validation: null
-date_lecture: '2026-12-28T15:51:05+00:00'
+date_lecture: '2026-12-28T17:39:26+00:00'

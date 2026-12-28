@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 2ADDTM20020002
+  code_zone: ZONE ROUGE
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 4.0
+    plafond_part_vv: null
+    citation:
+      fichier: r> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+        Règlement 2011 (s.d.)
+      page: 24
+      phrase: En cas de travaux de rénovation sur immeubles existants, des aménagements
+        permettant l'accès de chaque occupant à un niveau refuge devront être prévus.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: r> Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    2011 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2ADDTM20020002/document/fd059e58-e91f-4d10-8860-91cc1f782326
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE III PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITES EXISTANTS
+    (p. 12)
+  - ARTICLE I MESURES OBLIGATOIRES (p. 23)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:34:31+00:00'

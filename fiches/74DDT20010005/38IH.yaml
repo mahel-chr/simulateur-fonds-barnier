@@ -1,0 +1,101 @@
+fiche:
+  id_gaspar: 74DDT20010005
+  code_zone: 38IH
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: X 2.2. Le stockage de produits toxiques ou dangereux ou de flottants
+        n’est autorisé sous la cote TN + 0.5 m qu’à l’abri d’enceintes résistant à
+        des surpressions égales à 1.5 fois la pression hydrostatique (les citernes
+        de toutes natures ou cuves devront être lestées ou fixées, résister à la pression
+        hydrostatique et leurs orifices non étanches et branchements sensibles situés
+        au-dessus de la cote TN+0.5m).
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 32
+      phrase: 'Application des mesures définies par l’étude. 3. Camping / Caravanage
+        Pour chaque terrain aménagé, exposé à un risque naturel prévisible : respect
+        des prescriptions d’alerte, d’information et d’évacuation prescrites par le
+        maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de l’Urbanisme.)
+        MESURES SUR LES BIENS ET ACTIVITES EXISTANTS Règlement Zt Type de zone : Torrentiel
+        Zones à prescriptions fortes'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 33
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public Mesures obligatoires Dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPR, les établissements sensibles devront être munis d’un accès
+        de sécurité extérieur établi au dessus de la cote de référence, limitant l’encombrement
+        par rapport à l’écoulement des eaux.
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: 'A l’occasion d’une réfection ou d’un entretien lourd, installation
+        au-dessus de la cote TN +0,5m de tous les appareillages fixes sensibles à
+        l’eau, et de tous les dispositifs de commande des réseaux électriques et techniques.
+        2. Camping / Caravanage Pour chaque terrain aménagé, exposé à un risque naturel
+        prévisible : respect des prescriptions d’alerte, d’information et d’évacuation
+        prescrites par le maire ou, le cas'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20010005/document/c98e4ff6-7b51-4190-8e6e-c08b7bd7f53a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants implantés antérieurement à l’approbation
+    du PPR ? (p. 10)
+  - 2.6.2 Les constructions existantes (p. 11)
+  - X 1.8. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 22)
+  - X 1.6. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 23)
+  - X 1.7. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 24)
+  - X 1.4. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 25)
+  - X 1.4. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 26)
+  - X 1.9. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol, non (p. 27)
+  - X 1.10. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 28)
+  - X 1.7. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol, non (p. 29)
+  - X 1.6. Les abris légers annexes de bâtiments existants, ne dépassant pas 20 m²
+    d'emprise au sol et (p. 30)
+  - III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 31)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 38)
+  controles:
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 32'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.951
+validation: null
+date_lecture: '2026-12-28T17:54:50+00:00'

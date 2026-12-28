@@ -1,0 +1,69 @@
+fiche:
+  id_gaspar: 74DDT20010003
+  code_zone: 56I
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 26
+      phrase: 'REGLEMENT X Type de zone : phénomènes torrentiel risque fort 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires Dans un délai de 5
+        ans à compter de la date d’approbation du présent PPR, installer des batardeaux
+        (barrières anti- inondation) afin de limiter ou de retarder au maximum la
+        pénétration de l’eau dans le bâtiment. En cas d’alerte, occulter les bouches
+        d’aération et de ventilation, les'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: 'Règlements E Terrains hydromorphes risque faible 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires Dans un délai de 5
+        ans à compter de la date d’approbation du présent PPR, sous la cote TN + 0.2
+        mètres, le bâtiment, s’il accueille une infrastructure essentielle à son fonctionnement
+        normal (chaudière, ascenseur…), sera pourvu d’une technique de mise hors d’eau
+        (exemple : pompe…) Dans un délai'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 31
+      phrase: 'Règlements F Montée des eaux du lac d’Annecy risque faible 1. Constructions,
+        occupations et utilisations du sol Mesures obligatoires Dans un délai de 5
+        ans à compter de la date d’approbation du présent PPR, sous la cote 448,1m
+        NGF, le bâtiment, s’il accueille une infrastructure essentielle à son fonctionnement
+        normal (chaudière, ascenseur…), sera pourvu d’une technique de mise hors d’eau
+        (exemple : batardeau,'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20010003/document/fe6550b4-e999-4fff-b790-a681e3b3d32e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 9)
+  - 2.6.2 Les constructions existantes (p. 10)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 25)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 33)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:50+00:00'

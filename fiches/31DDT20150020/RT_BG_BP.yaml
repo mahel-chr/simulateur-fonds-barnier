@@ -1,0 +1,102 @@
+fiche:
+  id_gaspar: 31DDT20150020
+  code_zone: RT BG BP
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 13
+      phrase: Les accès doivent être reportés sur les façades abritées. Les ouvertures
+        seront situées au minimum 1 mètre au-dessus du terrain naturel, mais possibilité
+        sur cette hauteur d'un cuvelage étanche ou vide sanitaire.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 13
+      phrase: Les locaux dont les planchers destinés à recevoir des matériels coûteux
+        ou à stocker des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières.) seront installés 1 mètre au-dessus du terrain
+        naturel ou dans une enceinte étanche, fermée, lestée ou arrimée résistant
+        aux effets de la crue jusqu'à la
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Autoriser l'extension une seule fois. j Direction Départementale de
+        L'Equipement de CELT.E du Sud-Ouest Laboratoire des Ponts et'chaussées Haute-Garonne
+        de Bordeaux et de Toulouse Plan de Prévention des risques Inondation ét Mouvements
+        de Terrain de Garoune Supérieure 20 Réglemer Commuee-de Arlo RS+ —— 3.3.6
+        Les travaux de démolition de construction Ne pas augmenter la vulnérabilité
+        d’autres sites ou bâtiments (une
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 30
+      phrase: 'Haute-Garônne de Bordeaux et de Touloise Plan de Prévention des risques
+        Inondation et Mouvements de Terrain de Garonne Supérieure 31 Reglement— Commune
+        de Arlos ER————————————_—_—_—_—______ ——_—_—_]______—_— ZONEn n ROUGE (RG,RP)
+        REGLEMENT Type de zone : Chutes de masses rocheuses et glissement- aléa fort
+        Dans cette zone à caractère instable ou fortement exposée, tous les travaux
+        de construction ou d''aménagements'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 34
+      phrase: 'Dans le cas d''une implantation de réseau d''eau et d''une construction
+        de piscine :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues:
+  - RI
+  - RP
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150020/document/1efb6779-eea9-4b81-b4ff-5d02c8eb85ed
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 33.10 |L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 10)
+  - 33.12 |La surélévation des constructions existantes Ne pas augmenter la population
+    exposée (p. 10)
+  - 3.3 Constructions existantes (p. 15)
+  - 3.3.4 L'extension limitée des habitations existantes |Limiter l'emprise au sol
+    à 20m°. (p. 19)
+  - 3.3.2 L'extension des habitations existantes Situer le premier plancher habitable
+    au- (p. 26)
+  - 3.3.8 L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 26)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 19'
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 30'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''zone_refuge'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:55:24+00:00'

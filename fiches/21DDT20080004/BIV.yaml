@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 21DDT20080004
+  code_zone: BIV
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 3.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20080004 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 40
+      phrase: 'VI.1. MESURES A CHARGE DES COMMUNES ET MAITRES D''OUVRAGES + Chaque
+        commune ou groupement de communes devra réaliser des travaux permettant d’assurer
+        l’alimentation en eau potable par temps de crue par l’une au moins des ressources
+        disponibles : mise hors d’eau et/ou étanchéification des têtes de puits, mise
+        hors d’eau des équipements sensibles (pompes, armoires électriques, systèmes
+        de traitement). + Les communes'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    21DDT20080004 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/21DDT20080004/document/f00eaea3-8652-423f-a5f4-06071af897b5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 113.2 BIENS EXISTANTS (p. 19)
+  - VI MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 40)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:24:40+00:00'

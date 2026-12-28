@@ -1,0 +1,158 @@
+fiche:
+  id_gaspar: 59DDTM20180001
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 65
+      phrase: Règlement version approuvée 65 Version 17 ●Dans les zones vert foncé
+        et rouge, pour tous les biens (bâtiments, installations ou équipements) quel
+        que soit leur usage ou destination, les volets et stores des ouvrants (au
+        moins un) et portes du premier niveau de tout bâtiment, qu’il soit de plain-pied
+        ou qu’il comporte des étages, sont pourvus d’un dispositif d’ouverture manuel
+        (mécanisme électrique débrayable, le cas
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 65
+      phrase: Règlement version approuvée 65 Version 17 ●Dans les zones vert foncé
+        et rouge, pour tous les biens (bâtiments, installations ou équipements) quel
+        que soit leur usage ou destination, les volets et stores des ouvrants (au
+        moins un) et portes du premier niveau de tout bâtiment, qu’il soit de plain-pied
+        ou qu’il comporte des étages, sont pourvus d’un dispositif d’ouverture manuel
+        (mécanisme électrique débrayable, le cas
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 65
+      phrase: Règlement version approuvée 65 Version 17 ●Dans les zones vert foncé
+        et rouge, pour tous les biens (bâtiments, installations ou équipements) quel
+        que soit leur usage ou destination, les volets et stores des ouvrants (au
+        moins un) et portes du premier niveau de tout bâtiment, qu’il soit de plain-pied
+        ou qu’il comporte des étages, sont pourvus d’un dispositif d’ouverture manuel
+        (mécanisme électrique débrayable, le cas
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 65
+      phrase: Règlement version approuvée 65 Version 17 ●Dans les zones vert foncé
+        et rouge, pour tous les biens (bâtiments, installations ou équipements) quel
+        que soit leur usage ou destination, les volets et stores des ouvrants (au
+        moins un) et portes du premier niveau de tout bâtiment, qu’il soit de plain-pied
+        ou qu’il comporte des étages, sont pourvus d’un dispositif d’ouverture manuel
+        (mécanisme électrique débrayable, le cas
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 67
+      phrase: Règlement version approuvée 67 Version 17 IV.3.D Mesures obligatoires
+        spécifiques aux gestionnaires de réseaux ou d’équipements sensibles Les gestionnaires
+        de réseaux ou d’équipements sensibles réalisent, dans un délai de 2 ans à
+        compter de l’approbation du présent PPRL, un diagnostic vis-à-vis du risque,
+        concernant les équipements sensibles situés en zones de submersion marine
+        par le phénomène de référence et cités
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 69
+      phrase: Les circuits électriques au sein du bâtiment peuvent être individualisés,
+        entre parties inondables et parties hors d’eau, afin d’isoler les parties
+        du réseau intérieur vulnérables lors de la submersion tout en ménageant l’alimentation
+        électrique dans les pièces hors d’eau ;
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 69
+      phrase: En complément aux obturations qui pourraient être réalisées sur les
+        ouvertures de bâtiments (portes, fenêtres, portes-fenêtres, situés sous la
+        cote de référence) afin de limiter temporairement la pénétration des eaux,
+        ou pour les locaux qui ne seraient pas protégés, il est possible de prévoir
+        un dispositif permettant l’évacuation des eaux d’infiltration résiduelles
+        (au moyen d’une pompe d’épuisement ou d’un
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 69
+      phrase: IV.4.C Pour les gestionnaires de réseaux ou d’équipements sensibles
+        IV.4.C.1 Assainissement L’ensemble du réseau d’assainissement des eaux usées
+        peut être rendu étanche (tampons de regards notamment) de manière à limiter
+        l’intrusion d’eaux parasites dans le réseau et en tête de station d’épuration.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: collectivites
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 76
+      phrase: Règlement version approuvée 76 Version 17 V.3 Mesures obligatoires à
+        mettre en œuvre par les Établissements Recevant du Public (ERP) et au sein
+        des bâtiments collectifs Le risque encouru par les personnes fréquentant ou
+        séjournant dans les établissements recevant du public (entreprises, établissements
+        publics, piscines, campings, musées, hôpitaux, écoles, crèches, etc.) et les
+        bâtiments collectifs quel que soit leur
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59DDTM20180001/document/f4f75c86-d130-4f0d-b564-038457be2e64
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE V pour les mesures de prévention, de protection et de sauvegarde. (p. 13)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 65)
+  - TITRE V MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE COMMUNES À TOUTES
+    LES ZONES (p. 72)
+  controles:
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 65'
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    65'
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 65'
+  - 'ouvrants_occultation/obligatoire : citation introuvable mot pour mot à la page
+    65'
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 67'
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 76'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''mise_hors_eau_electricite'']'
+  tri:
+    nature: mixte
+    part_lisible: 0.771
+validation: null
+date_lecture: '2026-12-28T17:45:12+00:00'

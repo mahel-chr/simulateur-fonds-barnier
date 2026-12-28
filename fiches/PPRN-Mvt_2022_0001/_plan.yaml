@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: PPRN-Mvt_2022_0001
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: th scope="col"> Nom du document - - Document not available 01/01/2020 Règlement
+    du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-Mvt_2022_0001/document/0b9452c1-6508-441d-b7a3-2d5b7586f156
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.944
+validation: null
+date_lecture: '2026-12-28T17:42:26+00:00'

@@ -1,0 +1,34 @@
+fiche:
+  id_gaspar: 59PREF20070032
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/59PREF20070032/document/09b76390-f2da-44fa-8173-bd3e38fee219
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 Prescriptions à appliquer aux biens existants. 11 (p. 0)
+  - 5 Prescriptions à appliquer aux biens existants. 22 (p. 0)
+  - 5 Prescriptions à appliquer aux biens existants. 30 (p. 0)
+  - 4 Prescriptions à appliquer aux biens existants. 41 (p. 0)
+  - 4 Prescriptions à appliquer aux biens existants. 51 (p. 0)
+  - 5 Prescriptions a appliquer aux biens existants 61 (p. 0)
+  - 4 PRESCRIPTIONS A APPLIQUER AUX BIENS EXISTANTS. (p. 15)
+  - 5 PRESCRIPTIONS A APPLIQUER AUX BIENS EXISTANTS. (p. 26)
+  - 5 PRESCRIPTIONS A APPLIQUER AUX BIENS EXISTANTS. (p. 34)
+  - 4 PRESCRIPTIONS A APPLIQUER AUX BIENS EXISTANTS. (p. 45)
+  - 4 PRESCRIPTIONS A APPLIQUER AUX BIENS EXISTANTS. (p. 55)
+  - 5 PRESCRIPTIONS A APPLIQUER AUX BIENS EXISTANTS (p. 65)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.899
+validation: null
+date_lecture: '2026-12-28T17:44:42+00:00'

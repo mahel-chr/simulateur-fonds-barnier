@@ -1,0 +1,60 @@
+fiche:
+  id_gaspar: 2BDDTM19980010
+  code_zone: B1a
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 24
+      phrase: Installations d'hydrocarbures Les propriétaires, exploitants ou utilisateurs
+        de citernes ou de réserves aériennes d’hydrocarbures liquides ou liquéfiés
+        procèderont à l’enfouissement ou à la suppression de celles-ci.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 24
+      phrase: Toutefois, si l’enfouissement des citernes et des canalisations s’avère
+        techniquement difficilement réalisable (sols rocheux...), celles-ci devront
+        être ceinturées par un mur de protection en maçonnerie pleine de 0,1 m d’épaisseur
+        au moins (ou par tout autre élément incombustible présentant une résistance
+        mécanique équivalente), et dont la partie supérieure dépassera de 0,5 m au
+        moins celles des orifices des
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 24
+      phrase: Ces travaux sont à la charge du propriétaire occupant ou du locataire.
+        ➢5.2 Mesures recommandées Équiper les habitations disposant d’une réserve
+        d’eau (piscine, bassin, réservoir) d’une motopompe.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2BDDTM19980010/document/2c099552-b6e8-4830-988b-ea847537686b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre 5 Mesures de prévention, de protection et de sauvegarde (p. 19)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'']'
+  tri:
+    nature: mixte
+    part_lisible: 0.861
+validation: null
+date_lecture: '2026-12-28T17:50:19+00:00'

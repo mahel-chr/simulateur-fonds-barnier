@@ -1,0 +1,37 @@
+fiche:
+  id_gaspar: 31DDT20150001
+  code_zone: Bg
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune:
+    fichier: Règlement du PPR (14/10/2024)
+    page: 21
+    phrase: 'Cette disposition n''est valable que pour les zones situées en crête
+      de berge des rives de la Garonne (précisées sur les plans de zonage) et ne peut
+      remettre en question que le zonage lié à l''aléa effondrement. 2. Occupations
+      et utilisations du sol interdites Sont interdits :  Dans les zones exposées
+      au recul des berges, les voies nouvelles sauf en cas d''impossibilité technique
+      pour d''autre itinéraire ou la'
+  statut: a_relire
+  zones_exclues:
+  - BFg
+  - Bg
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150001/document/bbd7eaaf-989c-4153-b3a3-49c61326f7ac
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 17)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    35)
+  - 4.5 Mesures imposées pour les biens et les activités existantes en zone de mouvements
+    (p. 36)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.98
+validation: null
+date_lecture: '2026-12-28T17:50:33+00:00'

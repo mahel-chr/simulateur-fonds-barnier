@@ -1,0 +1,131 @@
+fiche:
+  id_gaspar: 66DDTM20000004
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 10
+      phrase: 'changement de destination Pour les bâtiments existants, quelle que
+        soit la nature de leur occupation actuelle, sont admis : − Les travaux d''entretien
+        et de gestion courants des bâtiments implantés antérieurement à l''approbation
+        du PPR, notamment les aménagements internes, les traitements de façade et
+        la réfection des toitures, sauf s''ils augmentent les risques ou en créent
+        de nouveaux, ou conduisent à une'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 11
+      phrase: 'dans la limite de la surface obtenue par la formule suivante : 130
+        m² X (nombre d’emplacements autorisés à la date d’approbation du PPR) + 1,05
+        X (superficie de la partie affectée aux dessertes intérieures, services communs,
+        espaces libres, jeux, etc. autorisée à la date d’approbation du PPR). b Les
+        équipements permettant de pérenniser ou sécuriser l’exploitation de l’établissement
+        (aire de jeux, piscines, solarium,'
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 14
+      phrase: Les équipements sensibles seront placés à une cote supérieure ou égale
+        à la cote de référence et au moins à l’altitude 1,50m NGF (IGN 69) s’ils sont
+        situés dans la zone soumise à la surélévation du niveau de l’étang. b Les
+        dépôts de matériels agricoles et les produits dangereux, polluants ou flottants
+        entreposés sur la zone sous réserve d'être munis de dispositif évitant leur
+        dispersion en cas de crue et réalisé
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 14
+      phrase: Les équipements sensibles seront placés à une cote supérieure ou égale
+        à la cote de référence et au moins à l’altitude 1,50m NGF (IGN 69) s’ils sont
+        situés dans la zone soumise à la surélévation du niveau de l’étang. b Les
+        dépôts de matériels agricoles et les produits dangereux, polluants ou flottants
+        entreposés sur la zone sous réserve d'être munis de dispositif évitant leur
+        dispersion en cas de crue et réalisé
+  - mesure: zone_refuge
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 14
+      phrase: sous réserve que soit réalisé, s’il est inexistant ou insuffisant, un
+        espace refuge situé à au moins +2,20m au-dessus du terrain naturel accessible
+        de l’intérieur et donnant accès vers l’extérieur (fenêtre en façade ou en
+        toit, balcon, …) d’une superficie au moins égale à 15 m2 de surface habitable,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 21
+      phrase: Les surfaces de plancher destinés à l’activité artisanale ou industrielle
+        pourront être placés en dessous de la cote de référence, à condition d’être
+        situés au minimum à TN + 0,70m avec un espace refuge au dessus de la cote
+        de référence conforme aux spécifications énoncées ci-dessous. Tous les équipements
+        sensibles devront être placés au dessus de la cote de référence.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+        - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+      page: 21
+      phrase: 'Sous les réserves ci-dessus sont ainsi admis : a. Les aménagements
+        de bâtiments existants précédemment affectés ou non à des activités . b. Les
+        extensions des constructions implantées antérieurement à la date d''approbation
+        du PPR et dans la limite autorisée pour les constructions neuves ; si ces
+        limites sont déjà atteintes, une extension unique peut être admise dans la
+        limite de 50 m² d’emprise au sol'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: pe de document Nom du document 14/10/2024 Règlement du PPR 66DDTM20000004
+    - REGLEMENT_PPR - Saint_Laurent_de_la_Salanque (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/66DDTM20000004/document/390c71f5-94df-48d2-ab96-f7a4ada70676
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 10)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres II (p.
+    18)
+  - 2.1 Entretien des bâtiments existants et reconstructions après sinistres sans
+    (p. 24)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.978
+validation: null
+date_lecture: '2026-12-28T17:54:28+00:00'

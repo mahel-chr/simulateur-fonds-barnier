@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 01DDT20070006
+  code_zone: BL
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Groissiat - 20/09/2006 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20070006/document/8eb6603e-74bb-436a-8d37-dc483b4db26c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 3.2 Mesures de prévention, de protection et de sauvegarde (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:18+00:00'

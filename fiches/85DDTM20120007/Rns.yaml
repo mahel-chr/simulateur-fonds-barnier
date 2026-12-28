@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 85DDTM20120007
+  code_zone: Rns
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/85DDTM20120007/document/0a173139-7752-43ad-bb3d-3aefff137c68
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1.5 Prescriptions de travaux et mesures sur les biens et activités existants
+    (p. 11)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 33)
+  - TITRE V TRAVAUX ET MESURES PRESCRITS SUR LES BIENS ET ACTIVITES EXISTANTS (p.
+    35)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:20:52+00:00'

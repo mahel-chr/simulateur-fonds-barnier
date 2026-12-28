@@ -1,8 +1,84 @@
 fiche:
   id_gaspar: 76DDTM20120001
   code_zone: '*'
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 23
+      phrase: l'ensemble des équipements sensibles et dispositifs de gestion (mécaniques
+        ou électro- mécaniques) doit être situé au minimum à 30 cm au-dessus de la
+        cote de référence définie au chapitre 1.3.4 ;
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 23
+      phrase: que tout stockage permanent ou temporaire de produits dangereux, toxiques
+        ou organiques soit placé à 30 cm au-dessus de la cote de référence définie
+        au chapitre 1.3.4, afin qu'il n'entraîne pas de risque de nuisance ou de pollution
+        en cas de crue,
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 24
+      phrase: que les cuves enterrées soient lestées pour résister à la pression hydrostatique.
+        Les cuves non enterrées seront implantées en zone protégée des plus fortes
+        vitesses et ancrées au sol. 2.1.3 Les projets nouveaux
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 35
+      phrase: 'le risque de submersion doit être pris en compte pour l’évacuation
+        des eaux : aux points bas (clapet anti-retour…), dans la conception des déversoirs
+        d’orage et des postes de refoulement (pompes…). Des dispositions doivent être
+        prises pour empêcher les risques de pollution par submersion sur l''ensemble
+        du système d''assainissement. 2.2.3.5 Les constructions* annexes*, clôtures,
+        plantations, aménagements de berges… ◼'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 35
+      phrase: 'le risque de submersion doit être pris en compte pour l’évacuation
+        des eaux : aux points bas (clapet anti-retour…), dans la conception des déversoirs
+        d’orage et des postes de refoulement (pompes…). Des dispositions doivent être
+        prises pour empêcher les risques de pollution par submersion sur l''ensemble
+        du système d''assainissement. 2.2.3.5 Les constructions* annexes*, clôtures,
+        plantations, aménagements de berges… ◼'
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 57
+      phrase: les ERP* de 5éme catégorie de type L (salle d’auditions, de conférences,
+        de réunions, de spectacles ou à usage multiple), P (salle de danse et salles
+        de jeux), M (Magasins de vente, centres commerciaux), X (établissement sportif
+        clos et couvert, salle omnisports, patinoire, manège, piscine couverte, transformable
+        ou mixte, salle polyvalente sportive de moins de 1 200 m² ou d'une hauteur
+        sous plafond de plus de 6,50
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
@@ -12,11 +88,23 @@ source:
   origine: Géorisques, fiche PPR
   lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
+  sections_lues:
+  - 2.1.1 Les biens et activités existants* (p. 21)
+  - 2.2.1 Les biens et activités existants* (p. 0)
+  - '2.2.1.1 Les constructions* existantes : (p. 25)'
+  - 2.3.1 Les biens et activités existants* (p. 0)
+  - '2.3.1.1 Les constructions* existantes : (p. 38)'
+  - 2.4.1 Les biens et activités existants* (p. 0)
+  - 2.4.1.1 Les constructions* existantes (p. 51)
+  - 2.5.1 Les biens et activités existants* (p. 0)
+  - '2.5.1.1 Les constructions* existantes : (p. 64)'
+  controles:
+  - 'clapets_anti_retour/obligatoire : citation introuvable mot pour mot à la page
+    35'
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 35'
   ecarts: []
   tri:
     nature: texte
     part_lisible: 0.99
 validation: null
-date_lecture: '2026-12-28T16:41:05+00:00'
+date_lecture: '2026-12-28T17:39:35+00:00'

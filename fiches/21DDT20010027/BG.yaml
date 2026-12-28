@@ -1,0 +1,192 @@
+fiche:
+  id_gaspar: 21DDT20010027
+  code_zone: BG
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 29
+      phrase: '27 - VII-2.2 : BIENS EXISTANTS Chaque propriétaire d’un immeuble existant
+        antérieurement à la date de publication du PPR et situé en zone rouge devra
+        obligatoirement faire réaliser un diagnostic de vulnérabilité dans un délai
+        de deux ans (décret n°2005-29 du 12 février 2005- circulaire n° 2005-01 du
+        23 février 2005) à compter de la date d''approbation du plan de prévention
+        des risques.'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 30
+      phrase: 28 - o En cas de réhabilitation ou d’extension et dans la limite des
+        autorisations énoncées dans l’article II-1-2, si la mise à la cote n’est pas
+        envisageable, les constructions à usage d'habitation devront comporter un
+        niveau refuge, accessible facilement de l'intérieur et de l'extérieur, permettant
+        d'attendre l'arrivée des secours. Des ouvrants (toiture, balcon, terrasse,…)
+        de dimensions suffisantes seront créés
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 30
+      phrase: 28 - o En cas de réhabilitation ou d’extension et dans la limite des
+        autorisations énoncées dans l’article II-1-2, si la mise à la cote n’est pas
+        envisageable, les constructions à usage d'habitation devront comporter un
+        niveau refuge, accessible facilement de l'intérieur et de l'extérieur, permettant
+        d'attendre l'arrivée des secours. Des ouvrants (toiture, balcon, terrasse,…)
+        de dimensions suffisantes seront créés
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 31
+      phrase: Assurer la résistance mécanique du bâtiment. o Toutes les constructions
+        et installations seront fondées dans le sol de façon à résister à des affouillements,
+        tassements ou érosions localisés. o Les constructeurs devront prendre toutes
+        les mesures nécessaires pour que les constructions et ouvrages résistent aux
+        forces exercées par les écoulements de la crue de référence. o Tous les massifs
+        de fondations devront être
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 31
+      phrase: Assurer la sécurité des occupants et des riverains en cas de non-évacuation
+        et de maintien dans les locaux. o Des dispositions seront prises pour empêcher
+        la flottaison d’objets et limiter la formation d’embâcles (notamment les bois
+        de chauffage).
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 31
+      phrase: 29 - o Les emprises des piscines et des bassins extérieurs seront matérialisées.
+        o Des tampons d’assainissement sécurisés, pour les parties de réseaux pouvant
+        être mises en charge lors des inondations, seront installés.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 32
+      phrase: Limiter la pénétration d’eau polluée dans les bâtiments. o Les citernes,
+        cuves et fosses devront être suffisamment enterrées et lestées ou surélevées
+        pour résister à la crue de référence. L'orifice de remplissage devra être
+        situé au-dessus de la cote de référence. Les évents devront être situés au
+        moins un mètre au-dessus de la cote de référence. o Les produits dangereux,
+        polluants ou flottants seront stockés
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 32
+      phrase: Limiter la pénétration d’eau polluée dans les bâtiments. o Les citernes,
+        cuves et fosses devront être suffisamment enterrées et lestées ou surélevées
+        pour résister à la crue de référence. L'orifice de remplissage devra être
+        situé au-dessus de la cote de référence. Les évents devront être situés au
+        moins un mètre au-dessus de la cote de référence. o Les produits dangereux,
+        polluants ou flottants seront stockés
+  - mesure: batardeaux
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 32
+      phrase: Limiter les dommages aux biens Limiter la pénétration de l’eau dans
+        le bâtiment. 1 – Si la hauteur d’eau de la crue de référence est faible (inférieure
+        à 1m), des mesures seront prises pour empêcher l’eau de pénétrer. o Les parties
+        de constructions ou installations situées au-dessous de la cote de référence
+        devront être étanches et disposer d'un accès situé au-dessus de la cote de
+        référence. Des batardeaux seront
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 33
+      phrase: Faciliter le retour à la normale Faciliter la remise en route des équipements.
+        o Installer des dispositifs de coupure des réseaux techniques (électricité,
+        eau, gaz) et les équipements de chauffage électrique 50 cm au-dessus de la
+        cote de référence. Ces dispositifs devront être automatiques dans le cas où
+        l'occupation des locaux n'est pas permanente. o Installer un réseau électrique
+        séparatif pour les pièces
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+      page: 33
+      phrase: 31 - o Les équipements de chauffage de type chaudière, et ballon d’eau
+        chaude, seront mis en place à 50cm au-dessus de la cote de référence. o Les
+        centrales de ventilation et de climatisation seront placées à 50 cm au dessus
+        de la côte de référence. o Les réseaux de toute nature situés au-dessous de
+        la cote de référence devront être étanches ou déconnectables, et les réseaux
+        de chaleur devront être équipés d'une
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    21DDT20010027 - REGLEMENT_PPR - Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/21DDT20010027/document/c7769f69-aa7d-42b2-bca2-ab6f1973fcb4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - VII MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 28)
+  controles:
+  - 'diagnostic_vulnerabilite/obligatoire : citation introuvable mot pour mot à la
+    page 29'
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 30'
+  - 'ouvrants_occultation/obligatoire : citation introuvable mot pour mot à la page
+    30'
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 31'
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 33'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:49:50+00:00'

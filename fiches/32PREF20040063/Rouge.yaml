@@ -1,0 +1,85 @@
+fiche:
+  id_gaspar: 32PREF20040063
+  code_zone: Rouge
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 32PREF20040063
+        - REGLEMENT_PPR - règlement_PPRI_Vic_fezensac (s.d.)
+      page: 30
+      phrase: '3-2-1 Mesures à réaliser lors de modification majeures. de la première
+        réfection ou de la première indemnisation suite à un sinistre : e Les bâtiments
+        partiellement ou totalement submersibles en cas de crue disposeront d''un
+        espace refuge au-dessus de la cote de la crue de référence, qu''il s''agisse
+        d''un étage existant, d''un espace à créer à l''intérieur (combles...) ou
+        à l''extérieur (baicon,.…), permettant l''abri des'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 32PREF20040063
+        - REGLEMENT_PPR - règlement_PPRI_Vic_fezensac (s.d.)
+      page: 30
+      phrase: '3-2-1 Mesures à réaliser lors de modification majeures. de la première
+        réfection ou de la première indemnisation suite à un sinistre : e Les bâtiments
+        partiellement ou totalement submersibles en cas de crue disposeront d''un
+        espace refuge au-dessus de la cote de la crue de référence, qu''il s''agisse
+        d''un étage existant, d''un espace à créer à l''intérieur (combles...) ou
+        à l''extérieur (baicon,.…), permettant l''abri des'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 32PREF20040063
+        - REGLEMENT_PPR - règlement_PPRI_Vic_fezensac (s.d.)
+      page: 30
+      phrase: '3-2-1 Mesures à réaliser lors de modification majeures. de la première
+        réfection ou de la première indemnisation suite à un sinistre : e Les bâtiments
+        partiellement ou totalement submersibles en cas de crue disposeront d''un
+        espace refuge au-dessus de la cote de la crue de référence, qu''il s''agisse
+        d''un étage existant, d''un espace à créer à l''intérieur (combles...) ou
+        à l''extérieur (baicon,.…), permettant l''abri des'
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 32PREF20040063
+        - REGLEMENT_PPR - règlement_PPRI_Vic_fezensac (s.d.)
+      page: 33
+      phrase: 'Article 5.2 : Mesures recommandées de prévention, de protection et
+        de sauvegarde. 5 Sous réserve de ne pas aggraver les risques (y compris les
+        risques de nuisance et de | pollution) en amont et en aval, et sous réserve
+        du respect des prescriptions du présent | règlement, des mesures diverses
+        de prévention, de protection et de sauvegarde pourront être | prises, en tant
+        que de besoin par État, les collectivités'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 32PREF20040063
+    - REGLEMENT_PPR - règlement_PPRI_Vic_fezensac (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/32PREF20040063/document/8de869ed-58cb-4d73-8696-e0a332d12ef4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 3-2 Dispositions applicables aux biens et activités existants (p. 30)
+  - Article 5-3 Mesures obligatoires (p. 34)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:14:59+00:00'

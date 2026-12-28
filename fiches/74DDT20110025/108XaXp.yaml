@@ -1,0 +1,84 @@
+fiche:
+  id_gaspar: 74DDT20110025
+  code_zone: 108XaXp
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: 'Les mesures recommandées, et non obligatoires, n’ouvrent pas droit
+        au financement par le FPRNM. 38/53 septembre 2016 11316 II 2 e Reglement Magland.doc
+        Règlements Xi, Xt, Zi et Zt Type de zone : Inondation, Torrentiel et érosions
+        Zone à prescriptions fortes RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS
+        1. Constructions, occupations et utilisations du sol Mesures obligatoires
+        dans la limite de 10% de la valeur'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 44
+      phrase: Dans un délai de 5 ans à compter de la date d’approbation du présent
+        PPR, les bâtiments existants devront être protégés contre tout impact. 2.
+        Établissement recevant du public du premier groupe (catégories 1 à 4) Dans
+        un délai de 2 ans à compter de la date d’approbation du présent PPR, pour
+        les bâtiments, leurs abords et annexes, préexistants et recevant du public,
+        une étude de risque incluant une étude
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 45
+      phrase: A l’occasion d’une réfection, employer de matériaux insensibles à l’eau
+        dans les niveaux inférieurs. 2. Établissement recevant du public du premier
+        groupe (catégories 1 à 4) Dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPR, pour les bâtiments, leurs abords et annexes, préexistants
+        et recevant du public, une étude de risque définira les conditions de mise
+        en sécurité des occupants et usagers,
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 46
+      phrase: Mesures recommandées Aménagement d’une zone refuge en étage. 2. Établissement
+        recevant du public du premier groupe (catégories 1 à 4) Dans un délai de 2
+        ans à compter de la date d’approbation du présent PPR, pour les bâtiments
+        préexistants et recevant du public, y compris leurs abords et annexes, une
+        étude de risque définira les conditions de mise en sécurité des occupants
+        et usagers, et, s’il s’agit d’un service
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110025/document/65bd870d-0aa0-4688-bbe9-df8c536e0b67
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 11)
+  - Article 5 Réglementations des biens et activités existants (p. 38)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 38'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''produits_polluants'',
+    ''zone_refuge'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:55:01+00:00'

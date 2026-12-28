@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: PPRN-I_2024_0026
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR PPRN-I_2024_0026
+    - REGLEMENT_PPR - LE SOLER (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2024_0026/document/4192fdbe-e543-4757-92a7-1304bae332bd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.803
+validation: null
+date_lecture: '2026-12-28T18:15:29+00:00'

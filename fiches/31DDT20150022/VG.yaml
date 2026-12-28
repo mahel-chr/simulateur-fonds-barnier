@@ -1,0 +1,103 @@
+fiche:
+  id_gaspar: 31DDT20150022
+  code_zone: VG
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 13
+      phrase: Les accès doivent être reportés sur les façades abritées. Les ouvertures
+        seront situées au minimum | mètre au-dessus du terrain naturel, mais possibilité
+        sur cette hauteur d'un cuvelage étanche ou vide sanitaire.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 13
+      phrase: Les locaux dont les planchers destinés à recevoir des matériels coûteux
+        ou à stocker des produits sensibles à l'humidité (équipements électroniques,
+        micromécaniques et appareils électroménagers vulnérables à l'eau et difficilement
+        déplaçables, les chaudières.) seront installés 1 mètre au-dessus du terrain
+        naturel ou dans une enceinte étanche, fermée, lestée ou arrimée résistant
+        aux effets de la crue jusqu'à la
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 19
+      phrase: Haur-Garome de Bordeaux et de Toulouse Plan de Prévention des risques
+        Inondation et Moüvements de Terrain de Garonne Supérieure 20 Réglement - Commune
+        de Cicip-Gaud EE 3.3.6 Les travaux de démolition de construction Ne pas augmenter
+        la vulnérabilité d’autres sites ou bâtiments (une étude d'ensemble devra être
+        fournie pour le démontrer). 3.3.7 L'extension mesurée et attenante des bâtiments
+        |Limiter l'augmentation de
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 29
+      phrase: 'Pour les clôtures assurant un rôle de protection, leur conception et
+        leur implantation ne devront pas aggraver le niveau d’aléa et n’engendreront
+        qu’un impact restreint sur les parcelles voisines. ] 2 Direction Départementale
+        de L''Equipement de CET.E du Sud-Ouest Laboratoire dés Ponts #t chaussées
+        Haurc-Guronne de Bordeaux et de Toulouse Plan de Prévention des risques Inondation
+        er Mouvements. de Téiniin-de Garonne'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: 'Dans le cas d''une implantation de réseau d’eau et d''une construction
+        de piscine :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues:
+  - RI
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150022/document/04e7cbf9-df4f-48e2-91ae-af0a426ff1a6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 33.10 |L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 10)
+  - 33.12 |La surélévation des constructions existantes Ne pas augmenter la population
+    exposée (p. 10)
+  - 3.3 Constructions existantes (p. 15)
+  - 3.3.4 L'extension limitée des habitations existantes | Limiter l'emprise au soi
+    à 20m°. (p. 19)
+  - 3.3.11 L’extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 21)
+  - 3.3.2 L'extension des habitations existantes Situer le premier plancher habitable
+    au- (p. 26)
+  - 3.3.8 L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 26)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 19'
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 29'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''zone_refuge'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:55:38+00:00'

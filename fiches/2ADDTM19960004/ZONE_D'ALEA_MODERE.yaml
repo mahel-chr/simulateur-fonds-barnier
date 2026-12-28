@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 2ADDTM19960004
+  code_zone: ZONE D'ALEA MODERE
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR Règlement
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/2ADDTM19960004/document/d8877b05-defe-47c6-a971-1a326c26b1cd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - ARTICLE 3 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITES EXISTANTS
+    - (p. 5)
+  - ARTICLE 3 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITES EXISTANTS
+    (p. 7)
+  - ARTICLE 3 PRESCRIPTIONS APPLICABLES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 10)
+  - 'ARTICLE 1 MESURES OBLIGATOIRES : (p. 12)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:19:29+00:00'

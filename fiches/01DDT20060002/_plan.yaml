@@ -1,0 +1,38 @@
+fiche:
+  id_gaspar: 01DDT20060002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ument Nom du document 14/10/2024 Règlement du PPR Reglement PPRN-multi
+        Ambérieu-en-Bugey après modification - 20/01/2014 (s.d.)
+      page: 10
+      phrase: Le stockage des produits dangereux, polluants, périssables doit être
+        réalisé de manière à ce qu’aucun polluant ne puisse être entraîné ou infiltré
+        lors de ruissellements. 4.3 Recommandations Ιl est souhaitable de protéger
+        les ouvertures amont et latérales et les niveaux enterrés (muret, butte, terrasse);
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ument Nom du document 14/10/2024 Règlement du PPR Reglement PPRN-multi
+    Ambérieu-en-Bugey après modification - 20/01/2014 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20060002/document/a9c37e05-1934-4bad-8b46-aa80de20a7d3
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.2.2 Biens et activités existants (p. 10)
+  - 9.5 Réduction de la vulnérabilité des biens publics existants (p. 14)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.933
+validation: null
+date_lecture: '2026-12-28T17:45:15+00:00'

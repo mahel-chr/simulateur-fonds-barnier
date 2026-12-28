@@ -1,0 +1,132 @@
+fiche:
+  id_gaspar: 88DDT20060002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+      page: 12
+      phrase: Dans un délai de 5 ans à compter de la publication du présent PPRi,
+        et dès la première indemnisation ainsi que pour tout remplacement et nouvel
+        aménagement les mesures de prévention prévues par ce PPRi concernant des biens
+        construits ou aménagés conformément aux dispositions du Code de l’Urbanisme
+        avant l’approbation du plan devront être réalisées, dans la mesure où leur
+        coût est inférieur à 10 % de la valeur vénale
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+      page: 12
+      phrase: suppression immédiate, sans tenir compte du délai de 5 ans, du stockage
+        de produits dangereux ou polluants (hydrocarbures, engrais, désherbants, pesticides,
+        etc.) en dessous de la cote de référence, quelle qu’en soit la quantité (hors
+        citernes et cuves domestiques). toutes mesures et dispositifs visant à empêcher
+        la dispersion d’objets ou de produits flottants volumineux. les citernes et
+        cuves devront être
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+      page: 13
+      phrase: 'Pour les réseaux collectifs existants, les mesures suivantes sont recommandées
+        (en cas d’extension, de renforcement, de création ou d’entretien lourd, voir
+        article 4) : réseaux électriques : positionner les postes moyennes et basses
+        tension à un mètre au-dessus de la cote de référence et les rendre accessibles
+        en cas d’inondation. Prévoir des groupes électrogènes de secours pour assurer
+        l’alimentation des'
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+      page: 13
+      phrase: 'Pour les réseaux collectifs existants, les mesures suivantes sont recommandées
+        (en cas d’extension, de renforcement, de création ou d’entretien lourd, voir
+        article 4) : réseaux électriques : positionner les postes moyennes et basses
+        tension à un mètre au-dessus de la cote de référence et les rendre accessibles
+        en cas d’inondation. Prévoir des groupes électrogènes de secours pour assurer
+        l’alimentation des'
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+      page: 13
+      phrase: 'Pour les constructions et ouvrages, les mesures suivantes sont recommandées
+        : utiliser des techniques et des matériaux résistants aux pressions et vitesses
+        d’écoulement locales et à une période d’immersion de manière à réduire la
+        vulnérabilité du bâti et de ses aménagements sous la cote de référence augmentée
+        de 50 cm. équiper les réseaux électriques situés au-dessous de la cote de
+        référence (sauf alimentation'
+  - mesure: objets_flottants
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+      page: 19
+      phrase: 'Pour les réseaux collectifs existants, les mesures suivantes sont recommandées
+        (en cas d’extension, de renforcement, de création ou d’entretien lourd, voir
+        article 4) : réseaux électriques : positionner les postes moyennes et basses
+        tension à un mètre au-dessus de la cote de référence et les rendre accessibles
+        en cas d’inondation. Prévoir des groupes électrogènes de secours pour assurer
+        l’alimentation des'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    88DDT20060002 - REGLEMENT_PPR - Ni_MOSELLE_CENTRE (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/88DDT20060002/document/1f7bd0b1-b99a-464e-9e55-7857b80e78e3
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.1 POUR LES BIENS ET ACTIVITES EXISTANTS 11 (p. 0)
+  - 'ARTICLE 3 MESURES APPLICABLES AUX BIENS EXISTANTS : 13 (p. 0)'
+  - '3.1 CONDITIONS D’APPLICATION : (p. 0)'
+  - 3.2 MESURES OBLIGATOIRES (p. 0)
+  - 3.3 MESURES RECOMMANDEES 14 (p. 0)
+  - 'ARTICLE 4 MESURES APPLICABLES AUX BIENS EXISTANTS : (p. 0)'
+  - '4.1 CONDITIONS D’APPLICATION : (p. 0)'
+  - 4.2 MESURES OBLIGATOIRES 20 (p. 0)
+  - 4.3 MESURES RECOMMANDEES (p. 0)
+  - TITRE 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 24 (p. 0)
+  - '2.1 POUR LES BIENS ET ACTIVITES EXISTANTS : (p. 10)'
+  - 'Article 3 MESURES APPLICABLES AUX BIENS EXISTANTS : (p. 0)'
+  - '3.1 CONDITIONS D’APPLICATION : (p. 12)'
+  - '3.2 MESURES OBLIGATOIRES : (p. 12)'
+  - '3.3 MESURES RECOMMANDEES : (p. 13)'
+  - 'Article 4 MESURES APPLICABLES AUX BIENS EXISTANTS : (p. 0)'
+  - '4.1 CONDITIONS D’APPLICATION : (p. 18)'
+  - '4.2 MESURES OBLIGATOIRES : (p. 19)'
+  - '4.3 MESURES RECOMMANDEES : (p. 19)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:04+00:00'

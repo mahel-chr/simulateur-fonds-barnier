@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 84DREAL20130080
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement du PPRi du Rhône de la commune du
+    Pontet (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/84DREAL20130080/document/9c7294c7-5aab-4d77-b419-db45f929b133
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 7 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 71)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:55:20+00:00'

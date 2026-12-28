@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 11DDTM20130004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 11DDTM20130004 - REGLEMENT_PPR - HVA_Cougaing_DigneAval
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20130004/document/df8fa67d-d6a2-4e82-9aab-d5f545ff22a8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.931
+validation: null
+date_lecture: '2026-12-28T17:44:56+00:00'

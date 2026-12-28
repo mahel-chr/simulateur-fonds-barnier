@@ -1,22 +1,36 @@
 fiche:
   id_gaspar: 74DDT20110031
   code_zone: 202B D
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: 74191B+D.pdf
+      page: 7
+      phrase: 'Contrôle des objets dangereux ou polluants : dans un délai de 5 ans
+        à compter de la date d’approbation du présent PPR, le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30kPa. 2. Établissement recevant du public du premier groupe (catégories
+        1 à 4) Dans un délai de 2 ans à compter de la date d’approbation du présent
+        PPR, pour les bâtiments, leurs abords et annexes,'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: 74191B+D.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110031_REG/74191B+D.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
+  sections_lues:
+  - Article 5 Réglementations des biens et activités existants (p. 6)
   controles: []
   ecarts: []
-
   tri:
     nature: mixte
     part_lisible: 0.778
 validation: null
-date_lecture: '2026-12-28T15:51:00+00:00'
+date_lecture: '2026-12-28T17:39:21+00:00'

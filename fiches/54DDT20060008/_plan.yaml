@@ -1,0 +1,53 @@
+fiche:
+  id_gaspar: 54DDT20060008
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 3.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 8
+      phrase: Les piscines et bassins existants devront être munis d'un système de
+        drainage raccordé à un collecteur pluvial dans un délai de cinq ans à compter
+        de la date d'approbation du présent PPR
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 11
+      phrase: L'installation d'un assainissement autonome assurant l'épuration par
+        le sol en place est interdite. Seuls sont autorisés les dispositifs d'assainissement
+        autonome où l'épuration se fait sur un lit filtrant drainé posé sur une géomembrane
+        étanche (article 3, 2° de l'arrêté du 6 mai 1996), le rejet des effluents
+        épurés se faisant vers le milieu hydraulique superficiel par l'intermédiaire
+        d'un collecteur pluvial,
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/54DDT20060008/document/521361bf-a702-400b-955c-a8a4484064ca
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2 Les mesures de prévention, de protection et de sauvegarde (p. 5)
+  - Article 4 Mesures de prévention, de protection et de sauvegarde (p. 7)
+  - Article 4 Mesures de prévention, de protection et de sauvegarde prescrites (p.
+    11)
+  - Article 4 Mesures de prévention, de protection et de sauvegarde prescrites (p.
+    13)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:53:51+00:00'

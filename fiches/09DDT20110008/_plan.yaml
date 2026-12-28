@@ -1,0 +1,114 @@
+fiche:
+  id_gaspar: 09DDT20110008
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 34
+      phrase: III.1.1. Bâti existant (sans changement d’usage qui conduirait à la
+        création de surface habitable)  Les planchers des surfaces utilisables devront
+        être situés au-dessus de la côte de référence sauf impossibilité fonctionnelle
+        dûment justifiée ;  pas de nouvelle ouverture en dessous de la hauteur de
+        référence mais possibilité entre le niveau du terrain naturel et la hauteur
+        de référence d'un cuvelage étanche ou
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 34
+      phrase: Règlement 32 Document approuvé  toutes les structures ou matériaux
+        putrescibles ou sensibles à la corrosion (menuiseries, portes, fenêtres, revêtements
+        de sols et de murs, protections phoniques et thermiques …) situés en dessous
+        de la hauteur de référence doivent être traités avec des produits hydrofuges
+        ou anticorrosifs et régulièrement entretenus. En cas de réfection ou de remplacement,
+        ils doivent être réalisés
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: 'III.1.2. Bâti futur (nouvelle construction, extension et changement
+        d’usage entraînant la création de surface habitable)  le RESI, tel que défini
+        à l’article 4 du paragraphe I.2.2, devra être :  inférieur ou égal à 0,30
+        pour les constructions individuelles et leurs annexes sauf lorsqu’un RESI
+        inférieur à 0,50 a été autorisé ultérieurement (exemple : lotissement), 
+        inférieur à 0,50 :  pour les lotissements soumis'
+  - mesure: mise_hors_eau_equipements
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 35
+      phrase: 'III.1.2. Bâti futur (nouvelle construction, extension et changement
+        d’usage entraînant la création de surface habitable)  le RESI, tel que défini
+        à l’article 4 du paragraphe I.2.2, devra être :  inférieur ou égal à 0,30
+        pour les constructions individuelles et leurs annexes sauf lorsqu’un RESI
+        inférieur à 0,50 a été autorisé ultérieurement (exemple : lotissement), 
+        inférieur à 0,50 :  pour les lotissements soumis'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 37
+      phrase: III.1.3. Autres Prescriptions applicables  Entretien régulier des fossés
+        et des réseaux d’évacuation des eaux pluviales ;  perméabilité à au moins
+        80 % des clôtures s'opposant à l'écoulement des eaux et suppression des obstacles
+        au retour des eaux de débordement vers le cours d'eau ;  entretien et protection
+        de la ripisylve des berges du cours d'eau ;  maintien en état de propreté
+        du lit du cours d'eau ; 
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/09DDT20110008/document/d46e8437-078f-4e2a-a1e7-39fa14b193a0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE 2 Mesures de prévention, de protection et de sauvegarde générale 10 (p.
+    3)
+  - CHAPITRE 2 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE GENERALE (p.
+    12)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 33)'
+  - 8 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 33)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 38)'
+  - 8 les extensions sans sous-sols de bâtiments existants quels qu’ils soient, à
+    l’exception des (p. 38)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 45)'
+  - 8 les extensions de bâtiments existants quels qu’ils soient (extensions des aires
+    pour gens du (p. 45)
+  - '6 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 49)'
+  - '7 les changements de destination des constructions existantes (ex : habitation
+    transformée (p. 56)'
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 34'
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.873
+validation: null
+date_lecture: '2026-12-28T17:47:44+00:00'

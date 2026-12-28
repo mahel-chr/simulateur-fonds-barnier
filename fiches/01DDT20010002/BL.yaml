@@ -1,0 +1,44 @@
+fiche:
+  id_gaspar: 01DDT20010002
+  code_zone: BL
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Reglement PPRmt - Saint-Sorlin-en-Bugey
+        - 15/02/2002 (s.d.)
+      page: 6
+      phrase: Les stockages de matières dangereuses situés sur des zones directement
+        exposées (acides divers, détergents divers, pétroles et dérivés, acétone et
+        produits dérivés, ammoniaque et produits dérivés, produits cellulosiques,
+        produits pharmaceutiques, ... ) et cuves de gaz, autres que ceux existant
+        ntérieurement au P.P.R.. 'il •1 2.2.2. Prescrirjtion générale Une étude globale,
+        s'appuyant notamment sur un diagnostic
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues:
+  - R
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRmt - Saint-Sorlin-en-Bugey - 15/02/2002
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20010002/document/cbf1c4c8-566a-4b40-be14-21c2892cb2db
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE II MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE --6 (p. 2)
+  - 2.2.3 Bâti existant (p. 7)
+  - TITRE II MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 8)
+  - 3 Mesures applicables à l'existant (p. 8)
+  controles:
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 6'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:14+00:00'

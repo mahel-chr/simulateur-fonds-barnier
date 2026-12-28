@@ -1,0 +1,42 @@
+fiche:
+  id_gaspar: 38DDT20080002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Nom du document 14/10/2024 Règlement du PPR 38DDT20080002 - REGLEMENT_PPR
+        - 38395_PPRN_REGLEMENT_20130329_MOD1_signe.pdf (s.d.)
+      page: 23
+      phrase: 'sous un délai de 2 ans, vérification et, si nécessaire modification,
+        des conditions de stockage des produits dangereux ou polluants de façon à
+        ce qu’ils ne puissent ni être entraînés ni polluer les eaux 2 Sont recommandées
+        les mesures suivantes : x Dans les secteurs indicés rouges (RT) et bleus (Bt…)
+        :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Nom du document 14/10/2024 Règlement du PPR 38DDT20080002 - REGLEMENT_PPR
+    - 38395_PPRN_REGLEMENT_20130329_MOD1_signe.pdf (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20080002/document/e79d7990-e2d2-4446-92af-baa669fccff8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS 22 (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 3)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 22)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 31)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.985
+validation: null
+date_lecture: '2026-12-28T17:52:51+00:00'

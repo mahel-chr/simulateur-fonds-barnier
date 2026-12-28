@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 05DDT20080004
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ol"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    05DDT20080004 - REGLEMENT_PPR - Puy Saint Vincent (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/05DDT20080004/document/687f7eaf-a438-4026-8e3f-220c7c8f8e78
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.96
+validation: null
+date_lecture: '2026-12-28T17:45:34+00:00'

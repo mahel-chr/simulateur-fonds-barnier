@@ -1,0 +1,100 @@
+fiche:
+  id_gaspar: 23DDT19980002
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: 'Afin d’éviter une pollution de l’eau lors d’une crue (dans un délai
+        obligatoire de réalisation de 5 ans pour les activités économiques existantes)
+        : tout stockage de produits dangereux (la liste de ces produits est fixée
+        par la nomenclature des installations classées ou dans celle relative au transport
+        de matières dangereuses) ou de tous produits susceptibles de polluer par contact
+        avec l''eau, devra soit être'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: installer des dispositifs d’obturation des ouvertures au-dessous de
+        la cote de référence,
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 20
+      phrase: placer au-dessus de la cote de référence les équipements sensibles comme
+        le système informatique, les appareils électroniques et micro mécaniques vulnérables
+        à l'eau et difficilement déplaçables…,
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: activites
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: 'FUTURES - Activités relevant de la nomenclature I.C.P.E. (Installation
+        Classée pour la Protection de l’Environnement) Afin d’éviter une pollution
+        de l’eau lors d’une crue : tout stockage de produits dangereux (la liste de
+        ces produits est fixée par la nomenclature des installations classées ou dans
+        celle relative au transport de matières dangereuses) ou de tous produits susceptibles
+        de polluer par contact avec'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: activites
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: placer au-dessus de la cote de référence les équipements sensibles comme
+        le système informatique, les appareils électroniques et micro mécaniques vulnérables
+        à l'eau et difficilement déplaçables…,
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: activites
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 21
+      phrase: 'ou dans un local de stockage rendu étanche par condamnation de certaines
+        ouvertures, par équipement des ouvertures de systèmes d’obturation amovibles
+        qui seront actionnés le moment venu… L’exploitant doit réduire la vulnérabilité
+        de son entreprise en mettant en place des mesures de prévention :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/23DDT19980002/document/f05855b2-d0ea-4263-aad3-67eafb3a2c11
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'ARTICLE 1 er : MESURES OBLIGATOIRES (p. 20)'
+  - CHAPITRE II MESURES OBLIGATOIRES POUR LES ACTIVITES ECONOMIQUES (p. 21)
+  - CHAPITRE III MESURES OBLIGATOIRES RELATIVES À L’ENTRETIEN DES OUVRAGES ET COURS
+    D’EAU (p. 22)
+  - CHAPITRE IV MESURES OBLIGATOIRES RELATIVES À L’INFORMATION PREVENTIVE (p. 22)
+  - CHAPITRE V MESURES OBLIGATOIRES RELATIVES À L’ORGANISATION DES SECOURS (p. 23)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.958
+validation: null
+date_lecture: '2026-12-28T17:49:55+00:00'

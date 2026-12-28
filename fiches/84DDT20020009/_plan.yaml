@@ -1,0 +1,53 @@
+fiche:
+  id_gaspar: 84DDT20020009
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 84DDT20020009
+        - REGLEMENT_PPR - Modif2026 (s.d.)
+      page: 17
+      phrase: '✔Réalisation d’un diagnostic de vulnérabilité* :'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 84DDT20020009
+        - REGLEMENT_PPR - Modif2026 (s.d.)
+      page: 17
+      phrase: des ERP* de 1ère, 2ème et 3ème catégories, ainsi que ceux de types R,
+        U et J Le diagnostic est réalisé par une personne, un organisme ou un expert
+        compétents en matière d’évaluation des risques naturels au regard du niveau
+        d’aléa et des enjeux impactés. ✔Aménagement d’une zone refuge, de structure
+        et dimensions suffisantes*, si un tel niveau n’existe pas au préalable dans
+        la construction. En son absence, il
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 84DDT20020009
+    - REGLEMENT_PPR - Modif2026 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/84DDT20020009/document/6a4f2e8d-42a2-4218-8a42-d3dbdbc8c945
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 4 Les mesures prescrites aux bâtiments existants peuvent-elles bénéficier
+    (p. 8)
+  - Chapitre 4 Dispositions applicables aux biens et activités existants (p. 17)
+  - 'Article 1 Prescriptions : mesures obligatoires (p. 17)'
+  - TITRE 3 Mesures de prévention, de protection et de sauvegarde (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.967
+validation: null
+date_lecture: '2026-12-28T17:55:15+00:00'

@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 63DDT20110006
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/63DDT20110006/document/c1c4280e-c226-4ec7-9f80-a6b5c0c7cd44
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Titre 3 Mesures de prévention, de protection et de sauvegarde, et (p. 16)
+  - Chapitre I Mesures Obligatoires (p. 16)
+  - Article 1 Obligations imposées à tous les propriétaires et ayants-droits (p. 16)
+  - Article 2 Obligations imposées aux gestionnaires d’établissements recevant du
+    (p. 16)
+  - Article 1 Réalisation des travaux obligatoires au-delà du seuil de 10% de la (p.
+    17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.947
+validation: null
+date_lecture: '2026-12-28T17:42:04+00:00'

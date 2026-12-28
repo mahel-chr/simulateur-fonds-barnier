@@ -1,0 +1,51 @@
+fiche:
+  id_gaspar: PPRN-I_2022_0020
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 01/01/2020 Règlement du PPR Règlement PPRi Agglomération rethéloise
+        2022 (s.d.)
+      page: 14
+      phrase: 'Diagnostic de vulnérabilité Dans toutes les zones concernées par le
+        PPRi de l’agglomération rethéloise, un diagnostic de vulnérabilité doit obligatoirement
+        être réalisé sur les biens et activités existants :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Règlement PPRi Agglomération rethéloise 2022
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2022_0020/document/0b700391-3fa9-430b-90c7-ab42eba55dc7
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.7 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE………………………………....10 (p.
+    0)
+  - 1.7.1 MESURES DE PRÉVENTION…………………………………………………………………………….10 1.7.2 MESURES DE PROTECTION
+    ET DE SAUVEGARDE……………………………………………….....12 (p. 0)
+  - 1.7.3 DISPOSITIONS PARTICULIÈRES AUX CAMPINGS ET ASSIMILÉS………………………………....13 (p.
+    0)
+  - 1.7.4 MESURES OBLIGATOIRES POUR LA RÉDUCTION DE LA VULNÉRABILITÉ DES BIENS ET
+    ACTIVITÉS EXISTANTS……………………………………………………………………...14 (p. 0)
+  - 1.7.5 RÉVISION OU MODIFICATION DU PPRI……………………………………………………………....15 (p. 0)
+  - 1.7 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 10)
+  - 1.7.1 MESURES DE PRÉVENTION (p. 10)
+  - 1.7.2 MESURES DE PROTECTION ET DE SAUVEGARDE (p. 12)
+  - 1.7.3 DISPOSITIONS PARTICULIÈRES AUX CAMPINGS ET ASSIMILÉS (p. 13)
+  - 1.7.4 MESURES OBLIGATOIRES POUR LA RÉDUCTION DE LA VULNÉRABILITÉ DES BIENS ET
+    ACTIVITÉS EXISTANTS (p. 14)
+  - 1.7.5 RÉVISION OU MODIFICATION DU PPRI (p. 15)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.913
+validation: null
+date_lecture: '2026-12-28T17:45:06+00:00'

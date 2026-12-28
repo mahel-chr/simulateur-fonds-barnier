@@ -23,15 +23,14 @@ fiche:
 source:
   fichier: 74136L.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT074A/ppr/reglement/74DDT20110020_REG/74136L.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
   - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 3)
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 1.0
 validation: null
-date_lecture: '2026-12-28T15:50:59+00:00'
+date_lecture: '2026-12-28T17:39:20+00:00'

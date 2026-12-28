@@ -1,0 +1,46 @@
+fiche:
+  id_gaspar: 15DDT20090004
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: Les citernes, cuves et fosses devront être suffisamment enterrées, arrimées
+        ou surélevées, pour résister à la crue de référence. L’orifice de remplissage
+        devra être situé au dessus de la cote de sécurité ;
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 27
+      phrase: Les ouvertures existantes situées sous la cote de sécurité devront toutes
+        être équipées de batardeaux ;
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/15DDT20090004/document/c99b4755-ed35-4e98-a337-ebcaf92f9204
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - IV MESURES DE REDUCTION DE LA VULNERABILITE (p. 26)
+  - V MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 29)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:08+00:00'

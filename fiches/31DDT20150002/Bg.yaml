@@ -1,0 +1,35 @@
+fiche:
+  id_gaspar: 31DDT20150002
+  code_zone: Bg
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune:
+    fichier: Règlement du PPR (14/10/2024)
+    page: 26
+    phrase: Ne pas augmenter la population exposée par création d’hébergement temporaire
+      ou permanent à l’exception de la création de logement de gardien.
+  statut: a_relire
+  zones_exclues:
+  - BFg
+  - Bg
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150002/document/9fbf2ce5-be8e-4707-b6e0-60b9e40749c4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2 Constructions existantes (p. 18)
+  - 3.2 Constructions existantes (p. 24)
+  - 3.2 Constructions existantes (p. 30)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone inondable (p.
+    49)
+  - 4.5 Mesures imposées pour les biens et les activités existantes en zone de mouvements
+    (p. 50)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.985
+validation: null
+date_lecture: '2026-12-28T17:50:34+00:00'

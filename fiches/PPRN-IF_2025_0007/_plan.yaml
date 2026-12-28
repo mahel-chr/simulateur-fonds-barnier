@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: PPRN-IF_2025_0007
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '- - Document not available 14/10/2024 Règlement du PPR PPRN-IF_2025_0007
+    - REGLEMENT_PPR - IF et annexes (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-IF_2025_0007/document/72474b60-c2b2-43b2-a3ec-b1e456f5d71a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 'ANNEXE ANNEXE 6 : carte des travaux obligatoires (p. 60)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.828
+validation: null
+date_lecture: '2026-12-28T18:02:23+00:00'

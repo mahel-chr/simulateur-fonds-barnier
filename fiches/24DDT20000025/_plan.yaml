@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 24DDT20000025
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: te Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20000025
+    - REGLEMENT_PPR - dordogne_st_seurin_prats (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/24DDT20000025/document/8fec0bb8-57fe-4a64-8697-9196f9eab643
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I Biens et activités existants (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:49:56+00:00'

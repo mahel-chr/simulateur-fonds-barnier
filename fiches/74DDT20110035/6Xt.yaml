@@ -1,0 +1,74 @@
+fiche:
+  id_gaspar: 74DDT20110035
+  code_zone: 6Xt
+  prescriptions:
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 34
+      phrase: 'Les mesures recommandées, et non obligatoires, n’ouvrent pas droit
+        au financement par le FPRNM. 34/54 décembre 2010 Dossier 08-311 2 i Règlement
+        Xt Type de zone : Torrentiel Risque fort RÉGLEMENTATION DES BIENS ET ACTIVITES
+        EXISTANTS 1. Constructions, occupations et utilisations du sol Mesures obligatoires
+        Dans un délai de 5 ans à compter de la date d’approbation du présent PPR,
+        installer des batardeaux (barrières'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 42
+      phrase: 'Pour chaque terrain aménagé, exposé à un risque naturel prévisible
+        : respect des prescriptions d’alerte, d’information et d’évacuation prescrites
+        par le maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de
+        l’Urbanisme.) 42/54 décembre 2010 Dossier 08-311 2 i Règlement I Type de zone
+        : Torrentiel, ruissellements risque faible RÉGLEMENTATION DES BIENS ET ACTIVITES
+        EXISTANTS 1. Constructions,'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 43
+      phrase: 'A l’occasion d’une réfection, employer de matériaux insensibles à l’eau
+        dans les niveaux inférieurs. 2. Camping / Caravanage Pour chaque terrain aménagé,
+        exposé à un risque naturel prévisible : respect des prescriptions d’alerte,
+        d’information et d’évacuation prescrites par le maire ou, le cas échéant,
+        par le préfet. (article L 443-2 du Code de l’Urbanisme.) Dossier 08-311 2
+        i décembre 2010 43/54 Règlement J Type de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110035/document/5fd31865-f018-4afe-8065-3f25b9630c20
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - X Les bâtiments existants dans ces zones, à la date d’approbation du PPR, peuvent
+    continuer à (p. 5)
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 10)
+  - 2.6.2 Les constructions existantes (p. 11)
+  - Article 5 Réglementations des biens et activités existants (p. 34)
+  controles:
+  - 'batardeaux/recommande : citation introuvable mot pour mot à la page 34'
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 42'
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 43'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''batardeaux'', ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:55:03+00:00'

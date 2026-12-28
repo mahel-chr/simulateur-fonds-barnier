@@ -1,0 +1,67 @@
+fiche:
+  id_gaspar: 64DDTM20100001
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 64DDTM20100001
+        - REGLEMENT_PPR - Règlement PPRI Artiguelouve (s.d.)
+      page: 25
+      phrase: L'arrimage des citernes
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 64DDTM20100001
+        - REGLEMENT_PPR - Règlement PPRI Artiguelouve (s.d.)
+      page: 26
+      phrase: Le stockage du bois et des bouteilles de gaz Le bois doit être stocké
+        dans des abris solidement fermés par une grille empêchant leur libération
+        et leur flottaison. Cet abri devra être conçu en respectant les prescriptions
+        liées aux projets nouveaux.
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 64DDTM20100001
+        - REGLEMENT_PPR - Règlement PPRI Artiguelouve (s.d.)
+      page: 26
+      phrase: Les lieux de regroupement ainsi que le cheminement jusqu'à ce lieu devront
+        être situés au- dessus de la cote de référence. 3.2 Mesures pour limiter les
+        dégâts des biens  MURS BAHUTS Création d'orifices de décharge au pied des
+        murs de clôtures existants faisant obstacle à l'écoulement de l'eau. Cette
+        disposition tend également à évacuer l'eau stockée à l'intérieur de la propriété
+        lors de la décrue.  LES ÉQUIPEMENTS
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ype de document Nom du document 14/10/2024 Règlement du PPR 64DDTM20100001
+    - REGLEMENT_PPR - Règlement PPRI Artiguelouve (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM20100001/document/9b96678b-058f-41e8-8099-18daaae28854
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3.3.3.3.3.3.3.3 CONCERNANT LES PRESCRIPTIONS BIENS ET ACTIVITES EXISTANTS (p.
+    25)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 26'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'',
+    ''produits_polluants'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:54:13+00:00'

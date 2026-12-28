@@ -1,0 +1,28 @@
+fiche:
+  id_gaspar: 73PREF20130013
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/73PREF20130013/document/5091e59f-037e-4d16-a1d4-d0da6a69b87a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2 Sont distinguées les mesures recommandées et les mesures obligatoires ; le délai
+    fixé pour la (p. 3)
+  - Chapitre 2 Mesures de réduction de la vulnérabilité des biens existants (p. 12)
+  - Chapitre 2 Mesures de réduction de la vulnérabilité des biens existants (p. 16)
+  - TITRE VI MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 18)
+  - Article 2-1 Mesures obligatoires de protection (p. 19)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.975
+validation: null
+date_lecture: '2026-12-28T17:44:33+00:00'

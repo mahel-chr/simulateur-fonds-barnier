@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 50DDTM20110003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 50DDTM20110003 - REGLEMENT_PPR - PPRL_Montmartin
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/50DDTM20110003/document/c399babf-63dd-447d-ac6f-b1b8cbaeee9f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 de définir les mesures de prévention, de protection et de sauvegarde qui doivent
+    être (p. 3)
+  - TITRE IV MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 32)
+  - TITRE V MESURES DE RÉDUCTION DE LA VULNÉRABILITÉ DES BIENS EXISTANTS (p. 33)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.925
+validation: null
+date_lecture: '2026-12-28T17:45:11+00:00'

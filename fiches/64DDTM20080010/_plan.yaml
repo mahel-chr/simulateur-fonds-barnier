@@ -1,0 +1,35 @@
+fiche:
+  id_gaspar: 64DDTM20080010
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du
+        PPR 64DDTM20080010 - REGLEMENT_PPR - PPRi de Denguin (s.d.)
+      page: 33
+      phrase: Les orifices non étanches et évents des citernes extérieures doivent
+        être si possible situés au-dessus de la côte de référence.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: col"> Date Type de document Nom du document 14/10/2024 Règlement du PPR
+    64DDTM20080010 - REGLEMENT_PPR - PPRi de Denguin (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/64DDTM20080010/document/bfbee43e-ee98-43da-b141-1f2e23f0964b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I RECOMMANDATIONS APPLICABLES SUR LES BIENS EXISTANTS (p. 33)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.824
+validation: null
+date_lecture: '2026-12-28T17:54:12+00:00'

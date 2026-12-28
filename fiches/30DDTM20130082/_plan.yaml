@@ -1,0 +1,28 @@
+fiche:
+  id_gaspar: 30DDTM20130082
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '"> Date Type de document Nom du document 14/10/2024 Règlement du PPR 30DDTM20130082
+    - REGLEMENT_PPR - LA _ROQUE_SUR_CEZE (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/30DDTM20130082/document/946c450b-9290-4004-a5c6-846672c6f9e6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2-2 constructions existantes (p. 19)
+  - Article 2-2 constructions existantes (p. 25)
+  - Article 2-2 constructions existantes (p. 30)
+  - Article 2-2 constructions existantes (p. 35)
+  - Article 2-2 constructions existantes (p. 39)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.957
+validation: null
+date_lecture: '2026-12-28T17:50:21+00:00'

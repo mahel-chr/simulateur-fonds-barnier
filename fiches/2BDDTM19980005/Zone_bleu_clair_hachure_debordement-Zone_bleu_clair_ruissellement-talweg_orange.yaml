@@ -2,24 +2,188 @@ fiche:
   id_gaspar: 2BDDTM19980005
   code_zone: Zone bleu clair hachure debordement-Zone bleu clair ruissellement-talweg
     orange
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 14
+      phrase: 'Les techniques suivantes, non exhaustives, sont à mettre en œuvre sous
+        la responsabilité du maître d''ouvrage et de son maître d''œuvre dans le cadre
+        de constructions nouvelles ou de travaux sur le bâti existant, en zone inondable
+        : 1. Les fondations, murs et les matériaux de second-œuvre (cloisons, menuiseries,
+        portes...etc.) et les revêtements (sols, murs...) situés au-dessous de la
+        cote de référence seront réalisés'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 16
+      phrase: hôteliers, foyers, colonies de vacances, pensions de famille, hôpitaux,
+        maisons de repos, maisons de retraite, maisons d’arrêt,…) et des constructions
+        existantes qui sont de nature à favoriser un rassemblement de personnes (commerce
+        ou artisanat, entrepôts commerciaux, locaux industriels, bureaux, centres
+        de soins, établissements d’enseignement,…) est autorisé à condition qu'il
+        n'y ait pas d’augmentation de la
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 23
+      phrase: 'Cible : propriétaire ou gestionnaire du bâtiment Délai de réalisation
+        : 5 ans à partir de la date d''approbation du présent PPR Comme indiqué au
+        point précédent, le diagnostic doit contenir des mesures de réduction de la
+        vulnérabilité. Ces mesures sont séparées en 2 catégories : mesures obligatoires,
+        jugées comme telles et dont le coût est limité à 10% de la valeur vénale du
+        bien, et mesures recommandées,'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 24
+      phrase: 'Ces barrières servant à délimiter au minimum le périmètre des bassins
+        et piscines, auront une hauteur minimale de 20 cm au-dessus de la cote de
+        la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou gestionnaire
+        du bâtiment Délai de réalisation : 5 ans à partir de la date d’approbation
+        du présent PPR Dans toutes les zones inondables par la crue de référence (zones
+        bleues et rouges), les cuves à fioul,'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 24
+      phrase: 'Ces barrières servant à délimiter au minimum le périmètre des bassins
+        et piscines, auront une hauteur minimale de 20 cm au-dessus de la cote de
+        la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou gestionnaire
+        du bâtiment Délai de réalisation : 5 ans à partir de la date d’approbation
+        du présent PPR Dans toutes les zones inondables par la crue de référence (zones
+        bleues et rouges), les cuves à fioul,'
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 24
+      phrase: 'Ces barrières servant à délimiter au minimum le périmètre des bassins
+        et piscines, auront une hauteur minimale de 20 cm au-dessus de la cote de
+        la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou gestionnaire
+        du bâtiment Délai de réalisation : 5 ans à partir de la date d’approbation
+        du présent PPR Dans toutes les zones inondables par la crue de référence (zones
+        bleues et rouges), les cuves à fioul,'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 24
+      phrase: En effet, ces objets une fois emportés, deviennent dangereux, pouvant
+        percuter les sauveteurs et endommager des murs, batardeaux, vitres, etc.
+  - mesure: batardeaux
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 24
+      phrase: Outre les mesures précédentes, rendues obligatoires par l’approbation
+        du présent PPR, d’autres mesures sont recommandées pour réduire la vulnérabilité
+        des biens. Le caractère non obligatoire de ces mesures ne dispense pas leur
+        mise en œuvre si celle-ci est préconisée dans le diagnostic. Leur usage peut
+        aussi s’avérer pertinent en cas de modifications internes des locaux ou à
+        l’occasion de travaux de rénovation. Dans
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 25
+      phrase: 'Pour améliorer la sécurité des biens et leur pérennité tout en facilitant
+        le retour à la normale :  Eviter l’affouillement des fondations ;  Installer
+        des clapets anti-retour ;  Utiliser des isolants thermiques retenant faiblement
+        l’eau (éviter la laine de verre) et utiliser des matériaux hydrofuges (certaines
+        plaques de plâtre, cloisons…) ;  Installer des menuiseries en plastique dur
+        ;  Mettre hors d’eau le'
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 25
+      phrase: 'Pour améliorer la sécurité des biens et leur pérennité tout en facilitant
+        le retour à la normale :  Eviter l’affouillement des fondations ;  Installer
+        des clapets anti-retour ;  Utiliser des isolants thermiques retenant faiblement
+        l’eau (éviter la laine de verre) et utiliser des matériaux hydrofuges (certaines
+        plaques de plâtre, cloisons…) ;  Installer des menuiseries en plastique dur
+        ;  Mettre hors d’eau le'
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 2BDDTM19980005_reglement.pdf
+      page: 25
+      phrase: 'Pour améliorer la sécurité des biens et leur pérennité tout en facilitant
+        le retour à la normale :  Eviter l’affouillement des fondations ;  Installer
+        des clapets anti-retour ;  Utiliser des isolants thermiques retenant faiblement
+        l’eau (éviter la laine de verre) et utiliser des matériaux hydrofuges (certaines
+        plaques de plâtre, cloisons…) ;  Installer des menuiseries en plastique dur
+        ;  Mettre hors d’eau le'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: 2BDDTM19980005_reglement.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/2BDDTM19980005_reglement.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
+  - 5 Dans un souci de mise en sécurité des constructions existantes, les surélévations
+    mesurées sont (p. 12)
+  - '4.1.4 Article 4 : Prescriptions relatives aux constructions existantes : (p.
+    0)'
+  - 4.1.5.2 Mesures recommandées aux particuliers possédant un bien existant avant
+    l'approbation (p. 13)
+  - 3 Les constructions existantes à usage d’habitation ou d’hébergement ne comportant
+    pas de plancher (p. 13)
+  - 4.2 DISPOSITIONS APPLICABLES EN ZONE ROUGE (p. 14)
+  - 5 L'aménagement et l’extension des constructions existantes à usage d'hébergement
+    (hébergements (p. 16)
   - '6.1 ARTICLE 21 : LES MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p.
-    22)'
+    0)'
+  - 2 Mise en œuvre des mesures obligatoires imposées par le diagnostic (p. 23)
+  - '6.3 ARTICLE 23 : LES MESURES RECOMMANDEES AUX PARTICULIERS POSSEDANT UN BIEN
+    EXISTANT AVANT L''APPROBATION DU PPRI EN ZONE INONDABLE (NON OBLIGATOIRES) (p.
+    24)'
   controles: []
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.962
 validation: null
-date_lecture: '2026-12-28T15:50:34+00:00'
+date_lecture: '2026-12-28T17:38:54+00:00'

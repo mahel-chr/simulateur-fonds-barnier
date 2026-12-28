@@ -1,0 +1,30 @@
+fiche:
+  id_gaspar: 24DDT20050012
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: '> Date Type de document Nom du document 14/10/2024 Règlement du PPR 24DDT20050012
+    - REGLEMENT_PPR - dordogne_bergeracois (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/24DDT20050012/document/c71d3c1f-aeba-49c7-9d14-6567ea869319
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - CHAPITRE II DISPOSITIONS APPLICABLES EN ZONE BLEU FONCE AUX BIENS ET ACTIVITES
+    EXISTANTS ET FUTURS (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  - I Biens et activités existants (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:44:37+00:00'

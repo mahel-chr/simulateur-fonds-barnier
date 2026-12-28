@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 13DDTM20000122
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20000122/document/fe99a7ef-3db5-41cb-b991-df15a27e0850
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 Règles applicables aux constructions existantes (p. 43)
+  - 5 Mesures de prévention, de protection et de sauvegarde (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.966
+validation: null
+date_lecture: '2026-12-28T17:48:25+00:00'

@@ -1,0 +1,77 @@
+fiche:
+  id_gaspar: 31DDT20060040
+  code_zone: J-i
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 9
+      phrase: Implanter au même endroit ou dans une zone de moindre risque tout en
+        n’augmentant pas la vulnérabilité d’autres ou bâtiments (une étude d’ensemble
+        et des justifications sur l’impossibilité de localiser le bâtiment hors zone
+        à risque devront être fournies pour le démontrer). 3.2.4 L’extension limitée
+        des habitations Limiter l’emprise au sol à 20m². existantes Situer le premier
+        plancher au-dessus des PHEC (si
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automatique. Sous les PHEC, utiliser des matériaux de construction
+        les moins vulnérables à l’eau possible. 3.2.4 L’extension des constructions
+        annexes Placer les équipements sensibles au-dessus des PHEC ou d’habitation
+        (abris de jardins, garages, …). les
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 18
+      phrase: Placer les équipements sensibles au-dessus des PHEC ou les protéger
+        par tout dispositif assurant l’étanchéité et les munir d’un dispositif de
+        mise hors-service automatique. Sous les PHEC, utiliser des matériaux de construction
+        les moins vulnérables à l’eau possible. 3.2.4 L’extension des constructions
+        annexes Placer les équipements sensibles au-dessus des PHEC ou d’habitation
+        (abris de jardins, garages, …). les
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20060040/document/a0347292-00ba-467c-882e-f5b27f38d8df
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Constructions existantes (p. 9)
+  - 3.2 Constructions existantes (p. 12)
+  - 3.2 Constructions existantes (p. 14)
+  - 3.2.15 L’extension des habitations existantes Situer le premier plancher au-dessus
+    des PHEC (si (p. 15)
+  - 3.2 Constructions existantes (p. 18)
+  - 3.2.3 L’extension des habitations existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 18)
+  - 3.2.10 L’extension des constructions existantes Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 19)
+  - 4.4 Mesures imposées aux gestionnaires des réseaux publics en zone (p. 32)
+  - 4.5 Mesures imposées pour les biens et les activités existantes en zone de (p.
+    33)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.977
+validation: null
+date_lecture: '2026-12-28T17:50:24+00:00'

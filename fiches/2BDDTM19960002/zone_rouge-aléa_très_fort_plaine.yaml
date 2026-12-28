@@ -1,22 +1,52 @@
 fiche:
   id_gaspar: 2BDDTM19960002
   code_zone: zone rouge-aléa très fort plaine
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: R-PPRI-ST-FLORENT.pdf
+      page: 20
+      phrase: d'hébergement (hôtels, foyers, hôpitaux...) à condition qu'il n'y ait
+        pas augmenlation de la capacité d'hébergement et pas LL Les articles suivants
+        tendent à améliorer la sécurité des de changement de destination. Les planchers
+        habitables crées ou aménagés seront situés à 0.20 m au dessus de lapersonnes,
+        des constructions existantes et interdire les cole de référence.constructions
+        nouvelles sauf exception pour les
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: R-PPRI-ST-FLORENT.pdf
+      page: 20
+      phrase: 'Plans de Provelltlolldes Risques Naturets(PPR) Risquas d'',nondal/on
+        . Il. -- 3, DISPOSITIONSSPECIFIQUESAPPLICABLES EN ZONE CHAMOIS(SECTEURD''ALEA
+        FORT) Article 3.1 : Dans les Parties Non Actuellement Urbanisées (P.N,A.U.)
+        sont autorisés avec prescriptions: 1. Les bâtiments et les logements liés
+        et nécessaires à l''exploitation agricole s''il n''y a pas sur le territoire
+        de W l''exploitation de terrain moins exposé au'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
-  zones_exclues: []
+  zones_exclues:
+  - chamois
 source:
   fichier: R-PPRI-ST-FLORENT.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/R-PPRI-ST-FLORENT.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
+  sections_lues:
+  - 3 L'aménagement des constructions existantes à usage (p. 20)
+  controles:
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 20'
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.958
 validation: null
-date_lecture: '2026-12-28T15:50:33+00:00'
+date_lecture: '2026-12-28T17:38:53+00:00'

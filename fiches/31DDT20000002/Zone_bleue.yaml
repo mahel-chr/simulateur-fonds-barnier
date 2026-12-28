@@ -1,0 +1,47 @@
+fiche:
+  id_gaspar: 31DDT20000002
+  code_zone: Zone bleue
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: activites
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 37
+      phrase: Ces mesures de réduction de la vulnérabilité doivent permettre, si les
+        mesures d'alerte et d'évacuation (précisées ci-dessus en 4.1) étaient défaillantes,
+        de mettre à l'abri (niveau refuge au-dessus des PHEC) les occupants des établissements
+        sensibles et de les évacuer dans les meilleurs conditions de sécurité (cheminement
+        hors d'eau, accès des secours...) Ces mesures concernent également la résistance
+        du bâtiment
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20000002/document/0b37d2b2-2049-4813-8c8a-14c36f0de253
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.3 Constructions existantes = 18 (p. 12)
+  - 3.3 Constructions existantes 23 (p. 12)
+  - 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE . 27 (p. 12)
+  - 4.2 Pour les établissements sensibles existants en zone inondable 27 (p. 0)
+  - 4.3 Pour les biens et pou les activités existantes en zone inondable 28 (p. 12)
+  - 3.3.10 L'extension des constructions existantes | Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 18)
+  - 3.3.10 L'extension des constructions existantes | Situer le premier plancher au-dessus
+    des PHEC (sauf (p. 29)
+  - 4 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 37)
+  - 4.2 Pour les établissements sensibles existants en zone inondable (p. 37)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:38:06+00:00'

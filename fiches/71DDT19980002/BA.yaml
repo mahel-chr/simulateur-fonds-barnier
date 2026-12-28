@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 71DDT19980002
+  code_zone: BA
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/71DDT19980002/document/e8882598-43ce-4722-84c4-c9be3f1b1cb6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 de définir les mesures de prévention, de protection et de sauvegarde qui doivent
+    être prises, dans (p. 3)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:16:00+00:00'

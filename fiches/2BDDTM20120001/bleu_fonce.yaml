@@ -1,25 +1,174 @@
 fiche:
   id_gaspar: 2BDDTM20120001
   code_zone: bleu fonce
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 10
+      phrase: mesurées sont admises. Celles-ci peuvent aller jusqu’à la construction
+        d’un étage, sans augmentation de l’emprise au sol et sans création de nouveau
+        logement. 6. Les constructions annexes des habitations telles que terrasses
+        couvertes, garages, abris de jardin,… ne faisant pas l’objet d’une occupation
+        permanente. 7. Les constructions nouvelles directement liées et nécessaires
+        à l’exploitation agricole, autres qu’à
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 22
+      phrase: 'Comme indiqué au point précédent, le diagnostic doit contenir des mesures
+        de réduction de la vulnérabilité. Ces mesures sont séparées en 2 catégories
+        : mesures obligatoires, jugées comme telles et dont le coût est limité à 10%
+        de la valeur vénale du bien, et mesures recommandées, hiérarchisées en fonction
+        de leur intérêt et du rapport coût sur objectif. Toutes les mesures qualifiées
+        d''obligatoires dans ce diagnostic'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 22
+      phrase: '19 - Ces barrières servant à délimiter au minimum le périmètre des
+        bassins et piscines, auront une hauteur minimale de 20 cm au-dessus de la
+        cote de la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou
+        gestionnaire du bâtiment Délai de réalisation : 5 ans à partir de la date
+        d’approbation du présent PPR Dans toutes les zones inondables par la crue
+        de référence (zones bleues et rouges), les cuves à'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 22
+      phrase: '19 - Ces barrières servant à délimiter au minimum le périmètre des
+        bassins et piscines, auront une hauteur minimale de 20 cm au-dessus de la
+        cote de la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou
+        gestionnaire du bâtiment Délai de réalisation : 5 ans à partir de la date
+        d’approbation du présent PPR Dans toutes les zones inondables par la crue
+        de référence (zones bleues et rouges), les cuves à'
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 22
+      phrase: '19 - Ces barrières servant à délimiter au minimum le périmètre des
+        bassins et piscines, auront une hauteur minimale de 20 cm au-dessus de la
+        cote de la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou
+        gestionnaire du bâtiment Délai de réalisation : 5 ans à partir de la date
+        d’approbation du présent PPR Dans toutes les zones inondables par la crue
+        de référence (zones bleues et rouges), les cuves à'
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 23
+      phrase: En effet, ces objets une fois emportés, deviennent dangereux, pouvant
+        percuter les sauveteurs et endommager des murs, batardeaux, vitres, etc.
+  - mesure: batardeaux
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 23
+      phrase: Outre les mesures précédentes, rendues obligatoires par l’approbation
+        du présent PPR, d’autres mesures sont recommandées pour réduire la vulnérabilité
+        des biens. Le caractère non obligatoire de ces mesures ne dispense pas leur
+        mise en œuvre si celle- ci est préconisée dans le diagnostic. Leur usage peut
+        aussi s’avérer pertinent en cas de modifications internes des locaux ou à
+        l’occasion de travaux de rénovation.
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 24
+      phrase: Installer des clapets anti-retour ;
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 24
+      phrase: Utiliser des isolants thermiques retenant faiblement l’eau (éviter la
+        laine de verre) et utiliser des matériaux hydrofuges (certaines plaques de
+        plâtre, cloisons…) ;
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
+      page: 24
+      phrase: Mettre hors d’eau le tableau électrique, créer un réseau électrique
+        descendant ;
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: REG-PPRI-GALERIA-MANSO-2012.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/REG-PPRI-GALERIA-MANSO-2012.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
   sections_lues:
-  - '1.6 ARTICLE 6 : MESURES RELATIVES AUX CONSTRUCTIONS EXISTANTES (p. 12)'
+  - '1.6 Article 6 : Mesures relatives aux constructions existantes 9 (p. 0)'
+  - '5.2 Article 17 : Les mesures de prévention, de protection et de sauvegarde 16
+    (p. 0)'
+  - 5.2.1 Mesures obligatoires incombant aux communes 16 (p. 0)
+  - 5.2.2 Mesures obligatoires incombant aux collectivités et particuliers 18 (p.
+    0)
+  - '5.3 Article 18 : Les mesures obligatoires incombant aux particuliers possédant
+    un (p. 3)'
+  - 5 Dans un souci de mise en sécurité des constructions existantes, les surélévations
+    (p. 10)
+  - 9 L’augmentation de l’emprise au sol des bâtiments existants pour la création
+    de (p. 10)
+  - '1.4 ARTICLE 4 : PRESCRIPTIONS COMMUNES A TOUTES LES ZONES (p. 11)'
+  - '1.6 ARTICLE 6 : MESURES RELATIVES AUX CONSTRUCTIONS EXISTANTES (p. 0)'
+  - 4 L'aménagement et l’extension des constructions existantes à usage (p. 14)
+  - '3.2 ARTICLE 11 : PRESCRIPTIONS (p. 15)'
+  - '3.3 ARTICLE 12 : CONSTRUCTIONS, TRAVAUX ET INSTALLATIONS INTERDITS (p. 15)'
   - '5.2 ARTICLE 17 : LES MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p.
     19)'
-  controles: []
+  - 5.2.1 Mesures obligatoires incombant aux communes (p. 0)
+  - 5.2.2 Mesures obligatoires incombant aux collectivités et (p. 21)
+  - '5.3 ARTICLE 18 : LES MESURES OBLIGATOIRES INCOMBANT AUX PARTICULIERS POSSEDANT
+    UN BIEN EXISTANT AVANT L''APPROBATION DU PPRI (p. 21)'
+  - 2 Mise en œuvre des mesures obligatoires imposées par le diagnostic (p. 22)
+  - '3.5 ARTICLE 19 : LES MESURES RECOMMANDEES AUX PARTICULIERS POSSEDANT UN BIEN
+    EXISTANT AVANT L''APPROBATION DU PPRI (NON OBLIGATOIRES) (p. 23)'
+  controles:
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 22'
+  - 'balisage_piscines/obligatoire : citation introuvable mot pour mot à la page 22'
+  - 'objets_flottants/obligatoire : citation introuvable mot pour mot à la page 22'
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.958
 validation: null
-date_lecture: '2026-12-28T15:50:35+00:00'
+date_lecture: '2026-12-28T17:38:57+00:00'

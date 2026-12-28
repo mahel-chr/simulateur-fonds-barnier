@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 01DDT20110007
+  code_zone: R
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 01/01/2020 Règlement du PPR Reglement PPRI Cras-sur-Reyssouze (Bresse-Valons)
+    - 13/09/2012 (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20110007/document/fa4a4529-2cce-41ae-b7aa-292ae0d7b3b5
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4.1 Mesures de prévention, de protection et de sauvegarde (p. 11)
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.727
+validation: null
+date_lecture: '2026-12-28T17:45:19+00:00'

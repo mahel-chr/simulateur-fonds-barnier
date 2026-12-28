@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 73PREF19990072
+  code_zone: '2.01'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR 73PREF19990072 - NOTE_PRESENTAT_PPR
+    - Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/73PREF19990072/document/e9ad9cd7-efc6-443b-a17a-928823004f3f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T19:16:36+00:00'

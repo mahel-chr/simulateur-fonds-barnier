@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 11DDTM20080002
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 14/10/2024 Règlement du PPR 11DDTM20080002 - REGLEMENT_PPR - St_Martin_le_Vieil
+    (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20080002/document/21677582-019b-4511-b7a2-71a4721d3d5b
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.786
+validation: null
+date_lecture: '2026-12-28T17:48:03+00:00'

@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 01DDT20060006
+  code_zone: Bg
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: ' Date Type de document Nom du document 14/10/2024 Règlement du PPR Reglement
+    PPRN-multiSaint-Denis-en-Bugey - 01/12/2005 (s.d.)'
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/01DDT20060006/document/eb8fd6f9-24f0-450a-b8f0-1bb351760293
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3-4- Réduction de la vulnérabilité des biens publics existants (p. 20)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:45:16+00:00'

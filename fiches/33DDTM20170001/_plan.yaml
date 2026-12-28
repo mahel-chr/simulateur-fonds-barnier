@@ -1,0 +1,147 @@
+fiche:
+  id_gaspar: 33DDTM20170001
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Chaque habitation* inondée par plus d’un 1 m d’eau à l’intérieur du
+        bâtiment pour l’évènement de référence* à l’échéance 2100 et ne possédant
+        pas de plancher accessible au-dessus de la cote de seuil* devra avoir accès
+        à une zone refuge.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Pour les biens collectifs, cette zone refuge pourra être mutualisée
+        mais devra observer des dimensions et des accès prenant en compte l’ensemble
+        des bâtiments concernés par l’inondation. Elle devra être accessible par tous,
+        sans mise en danger des personnes. Cette zone refuge permettra aux occupants
+        du bâtiment de se mettre à l’abri dans l’attente de l’arrivée des secours
+        ou de la fin de l’inondation dans de bonnes
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Pour les biens collectifs, cette zone refuge pourra être mutualisée
+        mais devra observer des dimensions et des accès prenant en compte l’ensemble
+        des bâtiments concernés par l’inondation. Elle devra être accessible par tous,
+        sans mise en danger des personnes. Cette zone refuge permettra aux occupants
+        du bâtiment de se mettre à l’abri dans l’attente de l’arrivée des secours
+        ou de la fin de l’inondation dans de bonnes
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Pour les biens collectifs, cette zone refuge pourra être mutualisée
+        mais devra observer des dimensions et des accès prenant en compte l’ensemble
+        des bâtiments concernés par l’inondation. Elle devra être accessible par tous,
+        sans mise en danger des personnes. Cette zone refuge permettra aux occupants
+        du bâtiment de se mettre à l’abri dans l’attente de l’arrivée des secours
+        ou de la fin de l’inondation dans de bonnes
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 38
+      phrase: Pour les biens collectifs, cette zone refuge pourra être mutualisée
+        mais devra observer des dimensions et des accès prenant en compte l’ensemble
+        des bâtiments concernés par l’inondation. Elle devra être accessible par tous,
+        sans mise en danger des personnes. Cette zone refuge permettra aux occupants
+        du bâtiment de se mettre à l’abri dans l’attente de l’arrivée des secours
+        ou de la fin de l’inondation dans de bonnes
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: Pour toute activité industrielle implantée en zone inondable, un diagnostic
+        de vulnérabilité*, devra être établi dans un délai de deux ans à compter de
+        l’approbation du présent PPRi. Ce diagnostic sera intégré dans l’étude de
+        danger et fera l’objet d’un compte-rendu transmis au préfet.
+  - mesure: diagnostic_vulnerabilite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 41
+      phrase: Règlement décembre 2022 41 / 62 PPRi de Ludon-Médoc Mesures recommandées
+        ➢ dans les zones bleue et bleu clair, pour assurer la sécurité des personnes,
+        d’aménager si possible des zones refuges, accessibles directement par l’intérieur
+        du bâtiment. ➢ aux propriétaires et/ou gestionnaires de biens de réaliser
+        un diagnostic de vulnérabilité* des biens ou activités s’il n’est pas déjà
+        imposé. Ce diagnostic de la
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 42
+      phrase: Ce plan permettrait de déterminer la hauteur d’eau* potentielle à l’intérieur
+        du (des) bâtiment(s) et d’apprécier la stabilité structurelle du bâtiment
+        en cas d’inondation. Enfin, ce diagnostic permettra de déterminer les mesures
+        préventives et de définir les modalités d’évacuation ; ➢ d’utiliser lors de
+        travaux d’entretien, ou de rénovation des biens existants, des isolants thermiques
+        peu sensibles à l’eau (éviter
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 42
+      phrase: Ce plan permettrait de déterminer la hauteur d’eau* potentielle à l’intérieur
+        du (des) bâtiment(s) et d’apprécier la stabilité structurelle du bâtiment
+        en cas d’inondation. Enfin, ce diagnostic permettra de déterminer les mesures
+        préventives et de définir les modalités d’évacuation ; ➢ d’utiliser lors de
+        travaux d’entretien, ou de rénovation des biens existants, des isolants thermiques
+        peu sensibles à l’eau (éviter
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/33DDTM20170001/document/0e6151c4-9a99-4fbe-9a7c-95c6511420d2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - I Mesures obligatoires (p. 38)
+  controles:
+  - 'diagnostic_vulnerabilite/recommande : citation introuvable mot pour mot à la
+    page 41'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:52:17+00:00'

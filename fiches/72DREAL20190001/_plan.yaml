@@ -1,0 +1,104 @@
+fiche:
+  id_gaspar: 72DREAL20190001
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 70
+      phrase: En zones réglementaires d'aléas fort et très fort ► la création pour
+        les logements d’un niveau refuge, habitable ou non, permettant la mise en
+        sécurité des personnes en attendant les secours en vue de l’évacuation.
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 70
+      phrase: 'Pour toutes les zones réglementaires : ► le balisage des piscines et
+        excavations ; ► l’étanchéification totale ou le rehaussement au-dessus de
+        la cote de la crue de référence des réseaux techniques d’alimentation en électricité,
+        gaz et téléphone. Ces réseaux comprennent les lignes à l''intérieur des bâtiments,
+        les tableaux, disjoncteurs, compteurs, fusibles, prises, raccordement aux
+        réseaux, etc … ; ► l''installation'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 70
+      phrase: 'Pour toutes les zones réglementaires : ► le balisage des piscines et
+        excavations ; ► l’étanchéification totale ou le rehaussement au-dessus de
+        la cote de la crue de référence des réseaux techniques d’alimentation en électricité,
+        gaz et téléphone. Ces réseaux comprennent les lignes à l''intérieur des bâtiments,
+        les tableaux, disjoncteurs, compteurs, fusibles, prises, raccordement aux
+        réseaux, etc … ; ► l''installation'
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 70
+      phrase: 'Pour toutes les zones réglementaires : ► le balisage des piscines et
+        excavations ; ► l’étanchéification totale ou le rehaussement au-dessus de
+        la cote de la crue de référence des réseaux techniques d’alimentation en électricité,
+        gaz et téléphone. Ces réseaux comprennent les lignes à l''intérieur des bâtiments,
+        les tableaux, disjoncteurs, compteurs, fusibles, prises, raccordement aux
+        réseaux, etc … ; ► l''installation'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 70
+      phrase: 'Pour toutes les zones réglementaires : ► le balisage des piscines et
+        excavations ; ► l’étanchéification totale ou le rehaussement au-dessus de
+        la cote de la crue de référence des réseaux techniques d’alimentation en électricité,
+        gaz et téléphone. Ces réseaux comprennent les lignes à l''intérieur des bâtiments,
+        les tableaux, disjoncteurs, compteurs, fusibles, prises, raccordement aux
+        réseaux, etc … ; ► l''installation'
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 70
+      phrase: 'Pour toutes les zones réglementaires : ► le balisage des piscines et
+        excavations ; ► l’étanchéification totale ou le rehaussement au-dessus de
+        la cote de la crue de référence des réseaux techniques d’alimentation en électricité,
+        gaz et téléphone. Ces réseaux comprennent les lignes à l''intérieur des bâtiments,
+        les tableaux, disjoncteurs, compteurs, fusibles, prises, raccordement aux
+        réseaux, etc … ; ► l''installation'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/72DREAL20190001/document/34eacce4-8d11-4c89-9a1b-a5d85564b7b4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE V MESURES OBLIGATOIRES (p. 70)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.915
+validation: null
+date_lecture: '2026-12-28T17:54:42+00:00'

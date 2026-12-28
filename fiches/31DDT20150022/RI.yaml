@@ -1,0 +1,48 @@
+fiche:
+  id_gaspar: 31DDT20150022
+  code_zone: RI
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune:
+    fichier: Règlement du PPR (14/10/2024)
+    page: 10
+    phrase: Direction Départementale de L'Equipement de CET.E du Sud-Ouest/Laboratoire-des
+      Ponts et chaussées _ Haute-Garonne de Bordeaux et de Toulouse Plande Prévention
+      des risques Inondationer Mouvements de Terrain de Garonne Supérieure Il Reglemenr-
+      Commune de Cierp-Gaud 33.13 |Le changement de destination et les Ne pas augmenter
+      la population exposée aménagements internes des constructions par création de
+      logements
+  statut: a_relire
+  zones_exclues:
+  - RI
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150022/document/04e7cbf9-df4f-48e2-91ae-af0a426ff1a6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 33.10 |L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 10)
+  - 33.12 |La surélévation des constructions existantes Ne pas augmenter la population
+    exposée (p. 10)
+  - 3.3 Constructions existantes (p. 15)
+  - 3.3.4 L'extension limitée des habitations existantes | Limiter l'emprise au soi
+    à 20m°. (p. 19)
+  - 3.3.11 L’extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 21)
+  - 3.3.2 L'extension des habitations existantes Situer le premier plancher habitable
+    au- (p. 26)
+  - 3.3.8 L'extension des constructions existantes pour | Situer le premier plancher
+    et les (p. 26)
+  controles:
+  - 'mise_hors_eau_equipements/obligatoire : citation introuvable mot pour mot à la
+    page 19'
+  - 'balisage_piscines/interdit : citation introuvable mot pour mot à la page 29'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''zone_refuge'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-28T18:55:38+00:00'

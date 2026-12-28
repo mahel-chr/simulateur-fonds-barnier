@@ -1,0 +1,59 @@
+fiche:
+  id_gaspar: 16DDT20010032
+  code_zone: bleue
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20010032
+        - REGLEMENT_PPR - PPRI Charente et Argentor (s.d.)
+      page: 55
+      phrase: Statistiquement, ce niveau ne sera atteint qu'une fois par siècle (crue
+        centennale), ce qui n'exclut pas l'éventualité d'une crue analogue ou supérieure
+        dans les quelques années à venir. (2) La cote de sécurité correspond à la
+        cote des plus hautes eaux connues majorée de 20 à 40 cm. 1.7 les travaux de
+        voirie et d’infrastructures publiques lorsqu'ils sont réalisés dans le cadre
+        des réglementations en vigueur en
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20010032
+        - REGLEMENT_PPR - PPRI Charente et Argentor (s.d.)
+      page: 55
+      phrase: Statistiquement, ce niveau ne sera atteint qu'une fois par siècle (crue
+        centennale), ce qui n'exclut pas l'éventualité d'une crue analogue ou supérieure
+        dans les quelques années à venir. (2) La cote de sécurité correspond à la
+        cote des plus hautes eaux connues majorée de 20 à 40 cm. 1.7 les travaux de
+        voirie et d’infrastructures publiques lorsqu'ils sont réalisés dans le cadre
+        des réglementations en vigueur en
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: e Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20010032
+    - REGLEMENT_PPR - PPRI Charente et Argentor (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/16DDT20010032/document/cb39c070-625f-48e4-a214-64b6c6de661e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 13)
+  - 1.2 la surélévation des constructions existantes à condition qu'elle ne conduise
+    pas à (p. 52)
+  - 5 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 58)
+  controles:
+  - 'arrimage_cuves/interdit : citation introuvable mot pour mot à la page 55'
+  - 'produits_polluants/interdit : citation introuvable mot pour mot à la page 55'
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.864
+validation: null
+date_lecture: '2026-12-28T17:41:58+00:00'

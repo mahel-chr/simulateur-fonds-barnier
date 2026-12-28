@@ -1,0 +1,95 @@
+fiche:
+  id_gaspar: 74DDT20110014
+  code_zone: 244X
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 54
+      phrase: 'MESURES SUR LES BIENS ET ACTIVITES EXISTANTS Règlement X, Zt,Zl,Zr
+        Type de zone : crue ou lave torrentielle, ravinement Zones à prescriptions
+        fortes 1. Constructions, occupations et utilisations du sol Mesures obligatoires
+        dans la limite de 10 % de la valeur vénale ou estimée des biens Installer
+        des batardeaux (barrières anti-inondation) sur les ouvertures exposées, afin
+        de limiter ou de retarder au maximum la'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 54
+      phrase: Aménagement d’une zone refuge en étage. 2. Établissement recevant du
+        public Mesures obligatoires Dans un délai de 2 ans à compter de la date d’approbation
+        du présent PPR, les établissements sensibles devront être munis d’un accès
+        de sécurité extérieur établi au-dessus de la cote de référence, limitant l’encombrement
+        par rapport à l’écoulement des eaux.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 59
+      phrase: 'Contrôle des objets dangereux ou polluants : le stockage de produits
+        polluants ou dangereux ne sera autorisé qu’à l’abri d’enceintes résistant
+        à 30 KPa en zone A et AB ou 3 kPa en zone B.'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 62
+      phrase: 'Application des mesures définies par l’étude. 3. Camping / Caravanage
+        Pour chaque terrain aménagé, exposé à un risque naturel prévisible : respect
+        des prescriptions d’alerte, d’information et d’évacuation prescrites par le
+        maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de l’Urbanisme.)
+        MESURES SUR LES BIENS ET ACTIVITES EXISTANTS Règlements I, Iu, K et M Type
+        de zone : Torrentiel, inondation, et'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 63
+      phrase: 'Dans un délai de 5 ans : réalisation des protections définies par l’étude
+        et application des mesures définies par l’étude. 3. Camping / Caravanage Pour
+        chaque terrain aménagé, exposé à un risque naturel prévisible : respect des
+        prescriptions d’alerte, d’information et d’évacuation prescrites par le maire
+        ou, le cas échéant, par le préfet. (article L 443-2 du Code de l’Urbanisme.)
+        MESURES SUR LES BIENS ET ACTIVITES'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110014/document/0c209b6f-07ca-482c-a9d3-0a698e0261a6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 18)
+  - 2.6.2 Les constructions existantes (p. 19)
+  - III MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 53)
+  - IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 66)
+  controles:
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 62'
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 63'
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.986
+validation: null
+date_lecture: '2026-12-28T17:54:59+00:00'

@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 13DDTM20110133
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/13DDTM20110133/document/2218dcfb-33a8-4ce2-a856-b9076f051fd2
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE 8 Règles applicables aux constructions existantes (p. 0)
+  - TITRE 9 Mesures de prévention, de protection et de sauvegarde (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.98
+validation: null
+date_lecture: '2026-12-28T17:48:34+00:00'

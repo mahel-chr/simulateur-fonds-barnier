@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 973DEAL19990007
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/973DEAL19990007/document/a8222921-7b1d-4c3e-bb1f-1984c3c65d1d
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 1 Mesures obligatoires (p. 13)
+  - CHAPITRE 1 PRESCRIPTIONS APPLICABLES AUX TRAVAUX SUR LES BIENS ET ACTIVITÉS EXISTANTS
+    (p. 15)
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.955
+validation: null
+date_lecture: '2026-12-28T17:58:52+00:00'

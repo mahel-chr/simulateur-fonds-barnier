@@ -1,0 +1,75 @@
+fiche:
+  id_gaspar: 74DDT20110031
+  code_zone: 142J G
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 39
+      phrase: 'Dossier 07-240 I 2i septembre 2013 39/60 Règlement Xt Type de zone
+        : Torrentiel risque fort RÉGLEMENTATION DES BIENS ET ACTIVITES EXISTANTS 1.
+        Constructions, occupations et utilisations du sol Mesures obligatoires Dans
+        un délai de 5 ans à compter de la date d’approbation du présent PPR, installer
+        des batardeaux (barrières anti-inondation qui peuvent être amovibles, par
+        exemple seuil de porte étanche amovible), afin'
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 43
+      phrase: 'Pour chaque terrain aménagé, exposé à un risque naturel prévisible
+        : respect des prescriptions d’alerte, d’information et d’évacuation prescrites
+        par le maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de
+        l’Urbanisme.) Dossier 07-240 I 2i septembre 2013 43/60 Règlement A Type de
+        zone : Avalanche aérosol risque faible RÉGLEMENTATION DES BIENS ET ACTIVITES
+        EXISTANTS 1.Constructions, occupations et'
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR (14/10/2024)
+      page: 48
+      phrase: 'Pour chaque terrain aménagé, exposé à un risque naturel prévisible
+        : respect des prescriptions d’alerte, d’information et d’évacuation prescrites
+        par le maire ou, le cas échéant, par le préfet. (article L 443-2 du Code de
+        l’Urbanisme.) 48/60 septembre 2013 Dossier 07-240 I 2i Règlement I et Icv
+        Type de zone : Torrentiel, ruissellements risque faible RÉGLEMENTATION DES
+        BIENS ET ACTIVITES EXISTANTS 1. Constructions,'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/74DDT20110031/document/8f5584e1-b077-4d15-961a-06aa460886ae
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - X Les bâtiments existants dans ces zones, à la date d’approbation du PPR, peuvent
+    continuer à (p. 5)
+  - 2.4 Qu’en est-il des biens et activités existants antérieurement à la publication
+    du PPR ? (p. 12)
+  - 2.6.2 Les constructions existantes NON réalisées NON (p. 13)
+  - Article 5 Réglementations des biens et activités existants (p. 39)
+  controles:
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 39'
+  - 'produits_polluants/obligatoire : citation introuvable mot pour mot à la page
+    43'
+  - 'arrimage_cuves/recommande : citation introuvable mot pour mot à la page 48'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''arrimage_cuves'']'
+  tri:
+    nature: texte
+    part_lisible: 1.0
+validation: null
+date_lecture: '2026-12-28T17:55:02+00:00'

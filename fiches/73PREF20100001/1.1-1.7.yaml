@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 73PREF20100001
+  code_zone: 1.1-1.7
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: 22/01/2025 Note de présentation du PPR 73PREF20100001 - NOTE_PRESENTAT_PPR
+    - Règlement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/73PREF20100001/document/f1ed16f7-99b4-4e34-8766-691654fd3732
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: mixte
+    part_lisible: 0.872
+validation: null
+date_lecture: '2026-12-28T17:54:47+00:00'

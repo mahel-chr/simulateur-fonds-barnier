@@ -1,0 +1,23 @@
+fiche:
+  id_gaspar: 16DDT20190005
+  code_zone: rouge dérogatoire
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR 16DDT20190005
+    - REGLEMENT_PPR - Reglement (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/16DDT20190005/document/e3d00230-8ccf-4cd8-9099-2dc0f7f38146
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues: []
+  controles: []
+  ecarts: []
+  tri:
+    nature: texte
+    part_lisible: 0.961
+validation: null
+date_lecture: '2026-12-28T17:42:08+00:00'

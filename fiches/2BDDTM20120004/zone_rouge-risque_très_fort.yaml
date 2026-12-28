@@ -1,22 +1,166 @@
 fiche:
   id_gaspar: 2BDDTM20120004
   code_zone: zone rouge-risque très fort
-  prescriptions: []
-  aucune_obligation: true
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 32
+      phrase: 'Cible : propriétaire ou gestionnaire du bâtiment Délai de réalisation
+        : 5 ans à partir de la date d''approbation du présent PPR Comme indiqué au
+        point précédent, le diagnostic doit contenir des mesures de réduction de la
+        vulnérabilité. Ces mesures sont séparées en 2 catégories : mesures obligatoires,
+        jugées comme telles et dont le coût est limité à 10% de la valeur vénale du
+        bien, et mesures recommandées,'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 33
+      phrase: 'Ces barrières servant à délimiter au minimum le périmètre des bassins
+        et piscines, auront une hauteur minimale de 20 cm au-dessus de la cote de
+        la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou gestionnaire
+        du bâtiment Délai de réalisation : 5 ans à partir de la date d’approbation
+        du présent PPR Dans toutes les zones inondables par la crue de référence (zones
+        bleues et rouges), les cuves à fioul,'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 33
+      phrase: 'Ces barrières servant à délimiter au minimum le périmètre des bassins
+        et piscines, auront une hauteur minimale de 20 cm au-dessus de la cote de
+        la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou gestionnaire
+        du bâtiment Délai de réalisation : 5 ans à partir de la date d’approbation
+        du présent PPR Dans toutes les zones inondables par la crue de référence (zones
+        bleues et rouges), les cuves à fioul,'
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 33
+      phrase: 'Ces barrières servant à délimiter au minimum le périmètre des bassins
+        et piscines, auront une hauteur minimale de 20 cm au-dessus de la cote de
+        la PHE. 4. Empêcher la flottaison d’objets Cible : propriétaire ou gestionnaire
+        du bâtiment Délai de réalisation : 5 ans à partir de la date d’approbation
+        du présent PPR Dans toutes les zones inondables par la crue de référence (zones
+        bleues et rouges), les cuves à fioul,'
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 33
+      phrase: En effet, ces objets une fois emportés, deviennent dangereux, pouvant
+        percuter les sauveteurs et endommager des murs, batardeaux, vitres, etc. .5.3
+        LES MESURES RECOMMANDÉES AUX PARTICULIERS POSSÉDANT UN BIEN EXISTANT AVANT
+        L'APPROBATION DU PPRI EN ZONE INONDABLE (NON OBLIGATOIRES) Outre les mesures
+        précédentes, rendues obligatoires par l’approbation du présent PPR, d’autres
+        mesures sont recommandées pour réduire la
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 33
+      phrase: En effet, ces objets une fois emportés, deviennent dangereux, pouvant
+        percuter les sauveteurs et endommager des murs, batardeaux, vitres, etc. .5.3
+        LES MESURES RECOMMANDÉES AUX PARTICULIERS POSSÉDANT UN BIEN EXISTANT AVANT
+        L'APPROBATION DU PPRI EN ZONE INONDABLE (NON OBLIGATOIRES) Outre les mesures
+        précédentes, rendues obligatoires par l’approbation du présent PPR, d’autres
+        mesures sont recommandées pour réduire la
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 33
+      phrase: Page 32/36 2. Mise en place de dispositif de protection contre les crues
+        Les parties de bâtiments situées au-dessous de la cote de référence peuvent
+        être protégées d’une entrée d’eau en cas de crue (pose de batardeaux par exemple).
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 34
+      phrase: Installer des clapets anti-retour ;
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 34
+      phrase: Utiliser des isolants thermiques retenant faiblement l’eau (éviter la
+        laine de verre) et utiliser des matériaux hydrofuges (certaines plaques de
+        plâtre, cloisons…) ;
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 34
+      phrase: Mettre hors d’eau le tableau électrique, créer un réseau électrique
+        descendant ;
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: 0.1
+    citation:
+      fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
+      page: 35
+      phrase: 'Destination La destination d’une construction est l’objectif dans lequel
+        ce bâtiment est utilisé : résidentiel, commercial, stockage, en cas de crue,
+        etc… Ces destinations sont implicitement associées à des types de constructions
+        (logements pour les constructions à destination résidentielle, commerce pour
+        les constructions à destination commerciale, zone refuge). Les obligations
+        et prescriptions diffèrent selon la'
+  aucune_obligation: false
   citation_aucune: null
   statut: a_relire
   zones_exclues: []
 source:
   fichier: REG_PPRI_Rogliano-Tomino_20160708.pdf
   url: http://piece-jointe-carto.developpement-durable.gouv.fr/DEPT02BA/RISQUE/N_ZONAGES_RISQUE_NATUREL/PPRI/REG_PPRI_Rogliano-Tomino_20160708.pdf
-  lecture: automatique (règles), sans seconde lecture
+  lecture: automatisée (règles et référentiel), à relire
 rapport_lecture:
-  sections_lues: []
-  controles: []
+  sections_lues:
+  - 12 La reconstruction de bâtiments existants détruits par un sinistre, autre (p.
+    18)
+  - 13 Les surélévations des constructions existantes dans un souci de mise en (p.
+    18)
+  - 2 Mise en œuvre des mesures obligatoires imposées par le diagnostic (p. 32)
+  controles:
+  - 'batardeaux/obligatoire : citation introuvable mot pour mot à la page 33'
   ecarts: []
-
   tri:
     nature: texte
     part_lisible: 0.947
 validation: null
-date_lecture: '2026-12-28T15:50:35+00:00'
+date_lecture: '2026-12-28T17:38:57+00:00'

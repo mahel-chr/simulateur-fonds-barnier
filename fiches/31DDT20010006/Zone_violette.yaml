@@ -1,0 +1,174 @@
+fiche:
+  id_gaspar: 31DDT20010006
+  code_zone: Zone violette
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 15
+      phrase: 'ZONE VIOLETTE REGLEMENT (Vi) Type de zone : Risque inondation en centre
+        urbain – aléa fort 1. Généralités La zone (Vi) porte sur les centres urbains
+        et les zones de continuité urbaine où il convient de limiter les nouvelles
+        implantations humaines car elles sont exposées à des aléas forts en raison
+        de l’intensité des paramètres physiques (hauteur d’eau, vitesse du courant).
+        2. Occupations et utilisations du sol'
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 17
+      phrase: Écartement minimal de 5,00m entre les po- teaux. les structures devront
+        être aptes à résister au courant et à la pression d'éventuels em- bâcles.
+        3.2. Constructions nouvelles Sont autorisées sous réserve du respect des prescriptions
+        suivantes 3.2.1 Les constructions nouvelles à Situer le premier plancher au-dessus
+        des usage d’habitation par excep- PHEC. tion à la règle, situations parti-
+        Implanter dans le sens
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 24
+      phrase: Écartement minimal de 5,00 m entre les po- teaux. les structures devront
+        être aptes à résister au courant et à la pression d'éventuels em- bâcles.
+        3.2. Constructions nouvelles Sont autorisées sous réserve du respect des prescriptions
+        suivantes 3.2.1 La construction ou l’aménage- Permettre l’évacuation des personnes
+        (va- ment d’accès de sécurité exté- lides, handicapées ou brancardées), de
+        façon rieurs
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 41
+      phrase: Un dispositif de coupure automatique de la production électrique dès
+        le premier niveau d'inondation du terrain devra être installé.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 42
+      phrase: La mise hors d’eau de tout stockage de produits dangereux. La liste
+        de ces produits est fixée par la nomenclature des installations classées et
+        la réglementation sanitaire départementale.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 43
+      phrase: La mise en place de dispositifs visant à empêcher la dispersion d’objets
+        ou de produits dangereux, polluants ou flottants, tels que cuve à gaz ou mazout.
+  - mesure: ouvrants_occultation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 43
+      phrase: Installation de dispositifs destinés à assurer l’étanchéité des parties
+        des bâtiments situées sous les PHEC (obturation des ouvertures, relèvement
+        des seuils, ...).
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 43
+      phrase: Pendant la période propice aux crues, il est recommandé d’assurer le
+        remplissage maximum des citernes enterrées afin de les lester.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 44
+      phrase: En outre, il est recommandé aux habitants des zones inondables, quel
+        que soit le niveau de l’aléa, d’examiner toutes les possibilités de mise hors
+        d’eau rapide des équipements sensibles. 4.5. Prescriptions pour les constructions
+        et installations nouvelles en zone inondable Les prescriptions réglementaires
+        définies dans le règlement sont opposables après approbation du PPR à tout
+        type d’utilisation et d’occupation du
+  - mesure: clapets_anti_retour
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 45
+      phrase: les revêtements de sols et murs et leurs liants seront constitués de
+        matériaux non sensibles à l’action de l’eau.  Les sous-sols sont interdits.
+         Le mobilier d’extérieur, à l’exclusion du mobilier aisément déplaçable,
+        sera globalement ancré ou rendu captif.  Les aires de stationnement privées
+        ou publiques doivent, dans un délais de 6 mois après approbation du PPR, indiquer
+        l’inondabilité de façon visible pour
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+      page: 45
+      phrase: les revêtements de sols et murs et leurs liants seront constitués de
+        matériaux non sensibles à l’action de l’eau.  Les sous-sols sont interdits.
+         Le mobilier d’extérieur, à l’exclusion du mobilier aisément déplaçable,
+        sera globalement ancré ou rendu captif.  Les aires de stationnement privées
+        ou publiques doivent, dans un délais de 6 mois après approbation du PPR, indiquer
+        l’inondabilité de façon visible pour
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Date Type de document Nom du document 14/10/2024 Règlement du PPR (s.d.)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20010006/document/71a3a672-be7b-4053-a246-a1d1a99263fd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 Mesures de prévention, de protection et de sauvegarde 40 (p. 3)
+  - 4.2 Pour les établissements sensibles existants en zone inondable 40 (p. 3)
+  - 4.3 Pour les biens et pour les activités existantes en zone inondable 40 (p. 3)
+  - 4.4 Recommandations pour les biens et pour les activités existantes en zone inondable
+    41 (p. 3)
+  - 3.3 Constructions existantes (p. 11)
+  - 3.3 Constructions existantes (p. 18)
+  - 3.3 Constructions existantes (p. 26)
+  - 3.3 Constructions existantes (p. 34)
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 42)
+  - 4.2 Pour les établissements sensibles existants en zone (p. 42)
+  - 4.3 Pour les biens et pour les activités existantes en zone (p. 42)
+  controles:
+  - 'mise_hors_eau_equipements/recommande : citation introuvable mot pour mot à la
+    page 44'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''clapets_anti_retour'',
+    ''ouvrants_occultation'']'
+  tri:
+    nature: texte
+    part_lisible: 0.947
+validation: null
+date_lecture: '2026-12-28T17:50:22+00:00'
