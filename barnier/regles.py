@@ -78,6 +78,8 @@ def _conditions_etpprn(z: ZoneDuBatiment, bien: Bien) -> list[Condition]:
         cs.append(Condition("zone", "inconnu", f"Zone {z.code_zone} : aucune mesure obligatoire repérée par la lecture automatique, à confirmer", "zonage, fiche"))
     elif z.code_zone in f.zones_exclues or f.aucune_obligation:
         cs.append(Condition("zone", "ko", f"Zone {z.code_zone} : aucune mesure imposée sur l'existant", "zonage, fiche"))
+    elif f.statut not in FICHES_SURES:
+        cs.append(Condition("zone", "inconnu", f"Zone {z.code_zone} ({z.type_zone}) : la lecture automatisée du règlement repère des mesures imposées sur l'existant, à confirmer", "zonage, fiche"))
     else:
         cs.append(Condition("zone", "ok", f"Zone {z.code_zone} ({z.type_zone}) : le règlement impose des mesures sur l'existant", "zonage, fiche"))
 
@@ -98,7 +100,10 @@ def _conditions_etpprn(z: ZoneDuBatiment, bien: Bien) -> list[Condition]:
             noms = ", ".join(sorted({m.mesure.replace("_", " ") for m in obl}))
             delai = min((m.delai_ans for m in obl if m.delai_ans), default=None)
             txt = f"Obligatoire : {noms}" + (f" ; délai {delai:g} ans" if delai else "")
-            cs.append(Condition("mesure", "ok", txt, "fiche"))
+            if f.statut in FICHES_SURES:
+                cs.append(Condition("mesure", "ok", txt, "fiche"))
+            else:
+                cs.append(Condition("mesure", "inconnu", txt + " (lecture automatisée, à confirmer)", "fiche"))
 
     # 4. Bien
     if bien.usage == "professionnel" and bien.salaries is None:

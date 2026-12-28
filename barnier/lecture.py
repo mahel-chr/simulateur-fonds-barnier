@@ -55,13 +55,20 @@ class Section:
 
 
 RX_ANNEXE = re.compile(r"^\s*(LEXIQUE|GLOSSAIRE|ANNEXES?|DEFINITIONS|DÉFINITIONS)\b(.*)$")
-RX_TITRE = re.compile(r"^\s*((?:\d+\.)+\d*|[IVX]+\.|ARTICLE\s+\d+|TITRE\s+[IVX\d]+|CHAPITRE\s+[IVX\d]+)\s*[.:-]?\s+(.{3,})$")
+RX_TITRE = re.compile(r"^\s*((?:\d+\.)+\d*|\d+(?:-[\dA-Z]+)*-|[IVX]+\.?|ARTICLE\s+\d+|TITRE\s+[IVX\d]+|CHAPITRE\s+[IVX\d]+)\s*[.:\-–)]?\s+(.{3,})$")
+# titres en casse mixte : « Article 1.4.2 - Mesures incombant aux particuliers… », « Titre III : Mesures sur l'existant »
+RX_TITRE_MIXTE = re.compile(r"^\s*((?:Article|ARTICLE|Titre|TITRE|Chapitre|CHAPITRE)\s+[\dIVX]+(?:[.\-]\d+)*)\s*[.:\-–]*\s*(.{3,110})$")
 
 
 def _est_titre(ligne: str) -> Optional[tuple[str, str]]:
     a = RX_ANNEXE.match(ligne)
     if a and len(ligne.strip()) < 60:
         return "ANNEXE", ligne.strip()
+    mm = RX_TITRE_MIXTE.match(ligne)
+    if mm and not mm.group(2).rstrip().endswith((",", ";")):
+        titre = mm.group(2).strip()
+        if not re.search(r"_{4,}|\.{5,}\s*\d+\s*$", titre):
+            return mm.group(1).strip(" ."), re.sub(r"\s+", " ", titre)
     m = RX_TITRE.match(ligne)
     if not m:
         return None
@@ -69,8 +76,13 @@ def _est_titre(ligne: str) -> Optional[tuple[str, str]]:
     if re.search(r"_{4,}|\.{5,}\s*\d+\s*$", titre):      # ligne de sommaire
         return None
     lettres = [c for c in titre if c.isalpha()]
-    if len(lettres) < 3 or sum(c.isupper() for c in lettres) / len(lettres) < 0.8:
+    if len(lettres) < 3:
         return None
+    if sum(c.isupper() for c in lettres) / len(lettres) < 0.8:
+        # titre numéroté en casse mixte : seulement s'il annonce des mesures sur l'existant
+        if len(titre) > 100 or titre.rstrip().endswith((",", ";")) or \
+                not re.search(r"(?i)existant|obligat|imposée?s? |mesures? (de|sur|appl|obl|impos)", titre):
+            return None
     return m.group(1).strip(" ."), re.sub(r"\s+", " ", titre)
 
 

@@ -47,7 +47,7 @@ def trier(chemin: str, chercher_tableaux: bool = True) -> Tri:
     return t
 
 
-def texte_par_page(chemin: str, ocr: bool = False, langue: str = "fra") -> list[str]:
+def texte_par_page(chemin: str, ocr: bool = False, langue: str = "fra", dpi: int = 300) -> list[str]:
     """Texte de chaque page ; OCR (Tesseract via PyMuPDF) pour les pages image si demandé."""
     doc = pymupdf.open(chemin)
     out = []
@@ -55,7 +55,7 @@ def texte_par_page(chemin: str, ocr: bool = False, langue: str = "fra") -> list[
         txt = page.get_text("text", sort=True)
         if ocr and len(txt.strip()) < SEUIL_CARACTERES and page.get_images():
             try:
-                tp = page.get_textpage_ocr(language=langue, dpi=300, full=True)
+                tp = page.get_textpage_ocr(language=langue, dpi=dpi, full=True)
                 txt = page.get_text("text", textpage=tp, sort=True)
             except Exception as e:  # Tesseract absent : la page reste à traiter
                 txt = f"[OCR indisponible : {e}]"

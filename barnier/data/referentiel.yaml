@@ -41,6 +41,15 @@ chapitres_lus:   # seuls ces chapitres sont lus
   - "constructions existantes"
   - "mesures de prévention, de protection et de sauvegarde"
   - "réduction de la vulnérabilité"
+  - "bien existant"
+  - "biens existants"
+  - "mesures sur l'existant"
+  - "mesures applicables à l'existant"
+  - "bâtiments existants"
+  - "mesures obligatoires"
+  - "obligations imposées"
+  - "travaux obligatoires"
+  - "mesures imposées"
 coherence:
   - "un PPRT ne relève pas de PM1"
   - "une mesure recommandée n'ouvre pas l'ETPPRN"
@@ -49,7 +58,10 @@ coherence:
 titres_exclus:   # chapitres sur l'existant qui traitent des projets (autorisations), pas des mesures imposées
   - "projets"
   - "constructions nouvelles"
+  - "nouvelles constructions"
+  - "constructions futures"
   - "sommaire"
+  - "défense contre l'incendie"
 cibles:
   particuliers: ["particuliers", "habitations", "logements", "propriétaires de logements"]
   activites: ["activités économiques", "activites economiques", "entreprises", "établissements", "etablissements", "exploitants"]
