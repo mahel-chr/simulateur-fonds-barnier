@@ -84,6 +84,12 @@ Insuffisant pour répondre : les zonages numérisés ne sont pas utilisés par l
 - Sans zonage publié, la réponse indique le plan concerné (périmètre PM1 du GPU) et passe en « à vérifier ». Le zonage s'obtient alors par numérisation (`sig/`) ou en le demandant à la DDT.
 - Les identifiants GASPAR des couches ne concordent pas toujours. Le rattachement se fait par identifiant, puis par servitude PM1 au point et famille de risque. S'il reste ambigu, la réponse est marquée « sources en désaccord ».
 
+## Lecture des règlements
+
+- Pièces : `scripts/recenser_documents.py` relève, pour chacun des 6 594 plans, les pièces publiées sur sa fiche Géorisques. 4 469 plans ont un règlement en ligne, 4 058 un plan de zonage, 589 aucune pièce.
+- Lecture automatisée (`barnier/lecture.py`, règles uniquement) : 856 règlements publiés par les DDT et 2 785 règlements Géorisques lus, soit 2 641 plans avec fiches. 714 règlements citent au moins une mesure obligatoire sur l'existant. 2 425 règlements Géorisques sont des scans : `scripts/ocr_scans.py` les passe en OCR, d'abord ceux des plans dont le zonage est connu.
+- Toutes ces fiches sont « à relire ». Tant qu'une fiche n'est pas validée par une personne (`site/relecture.html`), elle ne permet ni de conclure « éligible probable » ni « non éligible » : la réponse reste « à vérifier », avec l'extrait cité et le lien vers la page du règlement.
+
 ## Accès réseau requis
 
 `data.geopf.fr`, `georisques.gouv.fr`, `apicarto.ign.fr`, `www.geoportail-urbanisme.gouv.fr`,
