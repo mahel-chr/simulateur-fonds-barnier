@@ -1,0 +1,70 @@
+name: OCR des règlements scannés
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ocr/taches.jsonl"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-fra
+      - run: pip install -q requests pyyaml pymupdf
+      - name: OCR
+        env:
+          PYTHONPATH: .
+          BARNIER_FICHES: ${{ github.workspace }}/sortie/fiches
+        run: |
+          export TESSDATA_PREFIX=$(dirname $(find /usr/share/tesseract-ocr -name fra.traineddata | head -1))
+          mkdir -p sortie/fiches
+          python scripts/ocr_lot.py ocr/taches.jsonl ${{ matrix.part }} 20 sortie/journal.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ocr-${{ matrix.part }}
+          path: sortie
+
+  fusion:
+    needs: ocr
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Fiches et journal
+        run: |
+          for d in parts/ocr-*; do
+            [ -d "$d/fiches" ] && cp -rn "$d/fiches/." fiches/
+            [ -f "$d/journal.jsonl" ] && cat "$d/journal.jsonl" >> ocr/journal.jsonl
+          done
+          python scripts/exporter_donnees_site.py --sans-reseau
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add fiches ocr site/donnees
+          git diff --cached --quiet || git commit -qm "Fiches des règlements scannés (OCR)"
+          git pull -q --rebase origin main && git push -q origin main
+      - run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
