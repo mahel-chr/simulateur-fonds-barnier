@@ -6,7 +6,7 @@ import glob, json, os, subprocess, sys
 from collections import defaultdict
 from pathlib import Path
 
-from barnier.sig.planches import CONTROLE
+from barnier.sig.seuils_planches import CONTROLE
 
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "mahel-chr/simulateur-fonds-barnier")
 PAR_VERSION = 900          # une version GitHub accepte 1 000 fichiers au plus

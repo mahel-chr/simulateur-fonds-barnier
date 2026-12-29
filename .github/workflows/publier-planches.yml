@@ -1,0 +1,49 @@
+name: Publication des planches d'un calage
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Numéro du calage dont publier les planches"
+        required: true
+  push:
+    branches: [main]
+    paths: ["planches/a_publier.txt"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Calage à publier
+        id: calage
+        env:
+          SAISI: ${{ github.event.inputs.run_id }}
+        run: echo "run_id=${SAISI:-$(tr -d '[:space:]' < planches/a_publier.txt)}" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          run-id: ${{ steps.calage.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Images et index
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: .
+        run: python scripts/publier_planches.py parts
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add planches/journal.jsonl site/donnees/planches
+          git diff --cached --quiet || git commit -qm "Planches de zonage calées"
+          git pull -q --rebase origin main && git push -q origin main
+      - run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

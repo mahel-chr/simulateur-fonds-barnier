@@ -53,6 +53,7 @@ jobs:
       - name: Images et index
         env:
           GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: .
         run: python scripts/publier_planches.py parts
       - name: Commit
         run: |
