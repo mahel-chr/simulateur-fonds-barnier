@@ -3,7 +3,7 @@
 Sortie : sortie/images/<id_gaspar>_<uuid8>_<page>.webp pour chaque page dont le calage passe le contrôle,
 et sortie/journal.jsonl avec une ligne par page (contrôle, bornes, erreur).
 """
-import json, sys, time, zlib
+import json, random, sys, time, zlib
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
@@ -31,7 +31,8 @@ def caler_document(t, sortie, fin):
     if max(x1 - x0, y1 - y0) > EMPRISE_MAX_M:
         return [{**base, "etat": "emprise trop grande"}]
     try:
-        for essai in range(5):                 # très sollicité, Géorisques répond parfois 404 ou par une page HTML
+        for essai in range(6):                 # très sollicité, Géorisques répond parfois 404 ou par une page HTML
+            time.sleep(random.uniform(2, 6))
             r = S.get(t["url"], timeout=300)
             if r.ok and r.content.startswith(b"%PDF"):
                 break
@@ -70,7 +71,7 @@ def caler_document(t, sortie, fin):
     return lignes_journal
 
 
-def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=3):
+def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
     sortie = Path(sortie)
     (sortie / "images").mkdir(parents=True, exist_ok=True)
     fin = time.time() + duree_max_s
