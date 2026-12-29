@@ -1,0 +1,202 @@
+fiche:
+  id_gaspar: 11DDTM20130009
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: La définition d’un calendrier de mise en œuvre des actions  Pour tous
+        les autres biens situés en zone submersible Le propriétaire du bien est dans
+        l’obligation de mener un auto-diagnostic de vulnérabilité * de l'habitation,
+        à l'aide de la fiche jointe en annexe au présent règlement, afin d'identifier
+        les critères de vulnérabilité puis de définir et de programmer les mesures
+        de réduction de vulnérabilité associées.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 2 - Installations de batardeaux, identification ou création d'un
+        espace refuge * suffisant,
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 2 - Installations de batardeaux, identification ou création d'un
+        espace refuge * suffisant,
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 3 - Arrimer les cuves et bouteilles d’hydrocarbures à défaut
+        de pouvoir les relocaliser hors zone submersible, II.1 - 4 - Différencier
+        les parties inondables et hors d’eau du réseau électrique (créer un réseau
+        séparatif pour les pièces inondables) 1 - L’exigibilité des refuges est dépendante
+        à la fois du niveau d’eau à l'extérieur du bâtiment et de la hauteur d’eau
+        potentielle sur le plancher concerné. Pour
+  - mesure: batardeaux
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 3 - Arrimer les cuves et bouteilles d’hydrocarbures à défaut
+        de pouvoir les relocaliser hors zone submersible, II.1 - 4 - Différencier
+        les parties inondables et hors d’eau du réseau électrique (créer un réseau
+        séparatif pour les pièces inondables) 1 - L’exigibilité des refuges est dépendante
+        à la fois du niveau d’eau à l'extérieur du bâtiment et de la hauteur d’eau
+        potentielle sur le plancher concerné. Pour
+  - mesure: mise_hors_eau_electricite
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 3 - Arrimer les cuves et bouteilles d’hydrocarbures à défaut
+        de pouvoir les relocaliser hors zone submersible, II.1 - 4 - Différencier
+        les parties inondables et hors d’eau du réseau électrique (créer un réseau
+        séparatif pour les pièces inondables) 1 - L’exigibilité des refuges est dépendante
+        à la fois du niveau d’eau à l'extérieur du bâtiment et de la hauteur d’eau
+        potentielle sur le plancher concerné. Pour
+  - mesure: arrimage_cuves
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 3 - Arrimer les cuves et bouteilles d’hydrocarbures à défaut
+        de pouvoir les relocaliser hors zone submersible, II.1 - 4 - Différencier
+        les parties inondables et hors d’eau du réseau électrique (créer un réseau
+        séparatif pour les pièces inondables) 1 - L’exigibilité des refuges est dépendante
+        à la fois du niveau d’eau à l'extérieur du bâtiment et de la hauteur d’eau
+        potentielle sur le plancher concerné. Pour
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 49
+      phrase: II.1 - 3 - Arrimer les cuves et bouteilles d’hydrocarbures à défaut
+        de pouvoir les relocaliser hors zone submersible, II.1 - 4 - Différencier
+        les parties inondables et hors d’eau du réseau électrique (créer un réseau
+        séparatif pour les pièces inondables) 1 - L’exigibilité des refuges est dépendante
+        à la fois du niveau d’eau à l'extérieur du bâtiment et de la hauteur d’eau
+        potentielle sur le plancher concerné. Pour
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 50
+      phrase: II.1 - 6 - traiter les éventuelles fissures pénétrantes, afin d’éviter
+        des entrées d’eau, II.1 - 7 - Installer un clapet anti-retour sur les réseaux
+        d’eaux usées, d’eaux pluviales et des dispositifs d’obturation des entrées
+        d’air (situées sous la cote de référence).
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 50
+      phrase: II.1 - 6 - traiter les éventuelles fissures pénétrantes, afin d’éviter
+        des entrées d’eau, II.1 - 7 - Installer un clapet anti-retour sur les réseaux
+        d’eaux usées, d’eaux pluviales et des dispositifs d’obturation des entrées
+        d’air (situées sous la cote de référence).
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 50
+      phrase: II.1 - 11 - adapter les équipements du logement (chaudière, machine
+        à laver,…) à l’inondation en les surélevant, les déplaçant ou en les protégeant
+        contre la submersion marine.
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 50
+      phrase: II.2-2 - Mise en place d’un plan de sauvegarde adapté avec suivi de
+        la submersion marine, II.2-3 - Différencier les parties inondables et hors
+        d’eau du réseau électrique (créer un réseau séparatif pour les parties inondables).
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 50
+      phrase: II.2-4 - Contrôler les objets flottants, dangereux ou polluants (par
+        lestage, arrimage, étanchéité ou mise hors d’eau), II.2-5 - Matérialiser les
+        emprises des piscines et des bassins et regards existants, afin de ne pas
+        piéger les secours éventuels.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+      page: 63
+      phrase: Leur mése en Cuve ne simpose que dans da me d'un coût Me à 10% de la
+        valeur vénaie ou estimée du ven à cette même de, en apoicaton de Fate 5 du
+        décret n° 95-1088 dur COS REPRESENTATION SCHEMATIQUE des mesures obligatoires
+        sur les habfatons existontes j ri — My ges L F AC MLeN | 4b | Votre habitation
+        respecte-t-elle les mesures prescrites par le PPRi oule PPRL? 1 Vobre habitation
+        dispose t-elle d'un espace refuge
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 11DDTM20130009 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/11DDTM20130009/document/2cc63fbe-87ff-4159-a762-1db2578eb6dd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article I Mesures de prévention, de protection et de sauvegarde (p. 47)
+  - Article II Mesures sur les activités et biens existants (p. 48)
+  - Titre IV du réglement du PPRi ou du PPRL « Mesures sur les biens et activités
+    existants » (p. 63)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:29:39+00:00'

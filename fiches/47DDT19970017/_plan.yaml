@@ -1,0 +1,38 @@
+fiche:
+  id_gaspar: 47DDT19970017
+  code_zone: '*'
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 47DDT19970017 (14/10/2024)
+      page: 6
+      phrase: 'une avis géotechnique dont le cadre-type est joint en annexe du règlement
+        justifiera, par rapport à la nature hydrogéologique du terrain, des mesures
+        prise pour satisfaire aux exigences suivantes: ° l''implantation de la construction
+        et les terrassements qui en résultent (construction, accès, terrain) n’aggravent
+        pas le risque de glissement, e _les caractéristiques des fondations sont étudiées
+        avec soin en fonction'
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 47DDT19970017 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/47DDT19970017/document/1677dc5b-de74-41a4-888d-ae5405f39b7e
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 11.3 Mesures de prévention, de protection et de sauvegarde (p. 2)
+  - 11.3 Mesures de prévention, de protection et de sauvegarde (p. 4)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:36:19+00:00'

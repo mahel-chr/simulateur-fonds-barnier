@@ -1,0 +1,25 @@
+fiche:
+  id_gaspar: 38DDT20090005
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 38DDT20090005 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20090005/document/aa7d10ae-6d34-4fcf-b29f-abbebe97af40
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 2)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 3)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 33)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:37:48+00:00'

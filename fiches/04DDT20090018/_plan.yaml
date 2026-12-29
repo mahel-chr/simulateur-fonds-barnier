@@ -1,0 +1,29 @@
+fiche:
+  id_gaspar: 04DDT20090018
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 04DDT20090018 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/04DDT20090018/document/f7373270-a37f-4bbd-a90e-f1a557c8b506
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE V MESURES OBLIGATOIRES SUR LES BIENS ET ACTIVITES EXISTANT (p. 0)
+  - Article III.7.3 Prescriptions relatives aux constructions existantes (p. 28)
+  - Article III.8.3 Prescriptions relatives aux constructions existantes (p. 30)
+  - Article III.9.2 Prescriptions relatives aux constructions existantes (p. 31)
+  - Article III.10.2 Prescriptions relatives aux constructions existantes (p. 32)
+  - Chapitre III Mesures applicables aux constructions existantes (p. 35)
+  - Article V.4 Recommandations pour les biens et activités existants (p. 39)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:29:32+00:00'

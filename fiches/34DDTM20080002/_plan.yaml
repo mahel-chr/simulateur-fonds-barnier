@@ -1,0 +1,51 @@
+fiche:
+  id_gaspar: 34DDTM20080002
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: interdit
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20080002 (14/10/2024)
+      page: 18
+      phrase: PPR de "Lamalou-les-Bains" 18 | 11.2.1.1. _ Règlement Reb Zone réglementaire
+        Reb ; Rg,eb ; Beb,a Interdiction Phénomène ayant entraîné| Eboulements/chute
+        de blocs (eb) la classification de la zone en rouge a) Type d'occupation de
+        sol (0) SONT INTERDITS Tous travaux, occupation et utilisation du sol, de
+        quelque nature qu'ils soient, soumis à permis de construire ou de déclaration
+        préalable (au titre des articles
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 34DDTM20080002 (14/10/2024)
+      page: 20
+      phrase: 'Notamment : * Les constructions et installations directement liées
+        à l''exploitation agricole ou forestière sous réserve qu’elles ne soient pas
+        destinées à l’occupation humaine permanente. “Les équipements nécessaires
+        au fonctionnement des activités de service public. " Les forages A.E.P "Les
+        terrassements après étude géotechnique qui en définirait les conséquences
+        amont et aval, et dont l''objectif serait de nature à'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 34DDTM20080002 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/34DDTM20080002/document/de68a871-a539-416f-a849-0b1db324473f
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '1.2.4.2 Constructions existantes : (p. 8)'
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:32+00:00'

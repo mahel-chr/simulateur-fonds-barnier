@@ -1,0 +1,63 @@
+fiche:
+  id_gaspar: 72DDT20000004
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 72DDT20000004 (14/10/2024)
+      page: 61
+      phrase: la création, sauf impossibilité technique, pour les logements d’un niveau
+        refuge, habitable ou non, permettant la mise en sécurité des personnes en
+        attendant les secours en vue de l’évacuation.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 72DDT20000004 (14/10/2024)
+      page: 61
+      phrase: le balisage des piscines et excavations ;
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 72DDT20000004 (14/10/2024)
+      page: 61
+      phrase: l’arrimage des cuves et autres objets flottants ;
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 72DDT20000004 (14/10/2024)
+      page: 61
+      phrase: l'installation de clapets anti-retour sur les réseaux d'assainissement.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 72DDT20000004 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/72DDT20000004/document/abdadacf-02aa-433d-a6d8-1abde603a3d1
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS ET DISPOSITIONS (p. 7)
+  - ARTICLE 1 MESURES OBLIGATOIRES 57 (p. 0)
+  - ARTICLE 1 MESURES OBLIGATOIRES (p. 61)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:38:23+00:00'

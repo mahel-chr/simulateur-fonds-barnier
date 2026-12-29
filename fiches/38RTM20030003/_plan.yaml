@@ -1,0 +1,43 @@
+fiche:
+  id_gaspar: 38RTM20030003
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 38RTM20030003 (14/10/2024)
+      page: 34
+      phrase: 'soit arrimés de manière à ne pas être entraînés par les crues et stockés
+        de manière à ne pas polluer les eaux, ni subir de dégradations. Il en est
+        ainsi de toutes cuves, réservoirs, citernes x (cf. mesures techniques 7 et
+        9) PPR de LANS EN VERCORS 34 R.T.M. 38 – 29 mars 2011 Prescriptions EXISTANT
+        - Chapitre I Inondations :'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 38RTM20030003 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM20030003/document/fa56a989-0c4c-425b-9bab-7f1208f4569a
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS 33 (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE 46 (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 33)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - 'Article 2-1 Mesures obligatoires de protection : (p. 48)'
+  controles:
+  - 'arrimage_cuves/obligatoire : citation introuvable mot pour mot à la page 34'
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'',
+    ''diagnostic_vulnerabilite'', ''zone_refuge'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:53+00:00'

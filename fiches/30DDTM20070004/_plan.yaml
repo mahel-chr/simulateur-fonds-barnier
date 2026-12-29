@@ -1,0 +1,56 @@
+fiche:
+  id_gaspar: 30DDTM20070004
+  code_zone: '*'
+  prescriptions:
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20070004 (14/10/2024)
+      page: 17
+      phrase: Ces mesures sont indépendantes de tout projet et applicables dans toutes
+        les zones à l’exception de la zone blanche. Les travaux identifiés dans ce
+        chapitre sont à la charge des propriétaires, exploitants ou utilisateurs.
+        Ils doivent être réalisés dans les meilleurs délais à compter de la date d’approbation
+        du présent plan de prévention des risques, et sans excéder les 5 ans prévus
+        à l’article 5 du décret n°95-1089
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20070004 (14/10/2024)
+      page: 18
+      phrase: Équiper les habitations disposant d’une réserve d’eau, (piscine, bassin,
+        réservoir) d’une motopompe de 15m3/h de débit, actionnée par un moteur thermique,
+        susceptible d’alimenter une lance de 40/14 avec l’aide de trois tuyaux de
+        45 mm de diamètre et de 20 m de longueur chacun. Remiser cet équipement dans
+        un coffre ou une construction incombustible.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 30DDTM20070004 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/30DDTM20070004/document/96f8d81f-2385-4c77-bec4-718d9e6d95f4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3.2.3 Recommandations pour les constructions existantes relevant des règles de
+    construction (p. 13)
+  - 5.2 Mesures obligatoires pour la commune et pour les établissements publics de
+    (p. 16)
+  - 5.3 Mesures obligatoires pour le département et l’Etat (p. 17)
+  - 5.4 Mesures obligatoires pour les concessionnaires de réseaux (p. 17)
+  - 5.5 Mesures obligatoires pour les propriétaires (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:29:38+00:00'

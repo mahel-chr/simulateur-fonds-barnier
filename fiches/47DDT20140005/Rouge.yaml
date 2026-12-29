@@ -1,0 +1,35 @@
+fiche:
+  id_gaspar: 47DDT20140005
+  code_zone: Rouge
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 47DDT20140005 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/47DDT20140005/document/77241b70-ea48-48b0-be22-d143e3a1a71c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE IV Mesures de réduction de la vulnérabilité des biens et activités existants
+    (p. 3)
+  - Titre III Mesures de prévention, de protection et de sauvegarde (p. 0)
+  - Titre IV Mesures sur les biens et activités existants (p. 4)
+  - TITRE III Mesures de prévention, de protection et de sauvegarde (p. 0)
+  - TITRE III MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 195)
+  - TITRE III Mesures de prévention, de protection et de sauvegarde (p. 0)
+  - TITRE IV Mesures de réduction de la vulnérabilité des biens et activités existants
+    (p. 0)
+  - TITRE IV MESURES DE REDUCTION DE LA VULNERABILITE DES BIENS ET ACTIVITES EXISTANTS
+    (p. 0)
+  - TITRE IV Mesures de réduction de la vulnérabilité des biens et activités existants
+    (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:37:15+00:00'

@@ -1,0 +1,153 @@
+fiche:
+  id_gaspar: 30DDTM20130016
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 36
+      phrase: Un diagnostic de vulnérabilité doit être établi, dans un délai de 2
+        ans à compter de la date d'approbation du présent PPRi, pour les bâtiments,
+        équipements et installations d’intérêt général implantés en zone inondable
+        et susceptibles de jouer un rôle important dans la gestion de crise tels que
+        casernes de pompiers, gendarmeries, mairies, services techniques, équipements
+        de santé.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: MESURES POUR ASSURER LA SECURITE DES PERSONNES Dans un bâtiment d'habitation,
+        ainsi que dans tous les établissements destinés aux populations à caractère
+        vulnérable et les établissements nécessaires à la gestion de crise, si la
+        cote de la crue de référence est à 0,80 m., ou plus, au-dessus de la cote
+        du plancher le plus haut, la création d'un espace refuge minimal (cf. définitions)
+        est obligatoire, sauf en cas
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: MESURES POUR ASSURER LA SECURITE DES PERSONNES Dans un bâtiment d'habitation,
+        ainsi que dans tous les établissements destinés aux populations à caractère
+        vulnérable et les établissements nécessaires à la gestion de crise, si la
+        cote de la crue de référence est à 0,80 m., ou plus, au-dessus de la cote
+        du plancher le plus haut, la création d'un espace refuge minimal (cf. définitions)
+        est obligatoire, sauf en cas
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: MESURES POUR LIMITER LES DEGATS DES BIENS Pour les bâtiments d'activités,
+        dont les planchers sont situés sous la cote de la crue de référence, assurer
+        le stockage hors d’eau et en cas d’impossibilité, créer une zone de stockage
+        alternative non vulnérable pour les produits polluants.
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: Les cuves à fioul, et les bouteilles d’hydrocarbure, devront être solidement
+        arrimées pour ne pas être emportées par le courant. Pour les bâtiments dont
+        certains planchers habitables sont situés sous la cote de la crue de référence,
+        installer un clapet anti-retour sur les réseaux d’eaux usées et des dispositifs
+        d’obturation des entrées d’air de ces planchers habitables, si elles sont
+        situées sous la cote de la
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: Les cuves à fioul, et les bouteilles d’hydrocarbure, devront être solidement
+        arrimées pour ne pas être emportées par le courant. Pour les bâtiments dont
+        certains planchers habitables sont situés sous la cote de la crue de référence,
+        installer un clapet anti-retour sur les réseaux d’eaux usées et des dispositifs
+        d’obturation des entrées d’air de ces planchers habitables, si elles sont
+        situées sous la cote de la
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: Les cuves à fioul, et les bouteilles d’hydrocarbure, devront être solidement
+        arrimées pour ne pas être emportées par le courant. Pour les bâtiments dont
+        certains planchers habitables sont situés sous la cote de la crue de référence,
+        installer un clapet anti-retour sur les réseaux d’eaux usées et des dispositifs
+        d’obturation des entrées d’air de ces planchers habitables, si elles sont
+        situées sous la cote de la
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 39
+      phrase: Les cuves à fioul, et les bouteilles d’hydrocarbure, devront être solidement
+        arrimées pour ne pas être emportées par le courant. Pour les bâtiments dont
+        certains planchers habitables sont situés sous la cote de la crue de référence,
+        installer un clapet anti-retour sur les réseaux d’eaux usées et des dispositifs
+        d’obturation des entrées d’air de ces planchers habitables, si elles sont
+        situées sous la cote de la
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+      page: 40
+      phrase: MESURES POUR FACILITER LE RETOUR A LA NORMALE Équiper les parties
+        de bâtiment situées au dessous du terrain naturel d'une pompe pour rejeter
+        l'eau vers l'extérieur. Le débit retenu devra permettre une évacuation des
+        eaux des parties inondables des bâtiments dans un délai maximal de 2 jours.
+        Pour les bâtiments dont certains planchers sont situés sous la cote de la
+        crue de référence, différencier les parties
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 30DDTM20130016 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/30DDTM20130016/document/9e6daa40-6934-43b6-bc1c-81a2aa78ada8
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 32)
+  - 3.1 MESURES DE PREVENTION (p. 32)
+  - 3.2 MESURES DE PROTECTION (p. 35)
+  - 3.3 MESURES DE SAUVEGARDE (p. 36)
+  - 4 MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 37)
+  - 4.1 DIAGNOSTIC ET AUTO-DIAGNOSTIC (p. 38)
+  - 4.2 LES MESURES IMPOSEES (p. 39)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:29:44+00:00'

@@ -1,0 +1,108 @@
+fiche:
+  id_gaspar: 34DDTM20110023
+  code_zone: '*'
+  prescriptions:
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+      page: 45
+      phrase: 'Cible: propriétaire et gestionnaire du bâtiment / Délai de réalisation:
+        5 ans à partir de la date d’approbation du présent PPRI La pose de batardeaux
+        est rendue obligatoire pour chaque ouvrant situé en dessous de la cote de
+        la PHE, afin d’empêcher l’eau de pénétrer, au moins lors des crues les plus
+        courantes.'
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+      page: 45
+      phrase: 'En outre, si le diagnostic ou l’auto-diagnostic précise que la hauteur
+        d’eau à la crue de référence dans le bâtiment est supérieure à 1 m, la mise
+        en sécurité des personnes doit être examinée :  pour les bâtiments non collectifs
+        d’activités ou d’habitation, et pour les maisons individuelles, une zone refuge
+        accessible depuis l’intérieur devra être réalisée dans un délai de 5 ans à
+        compter de l’approbation du PPRI'
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+      page: 45
+      phrase: Outre les ouvrants, ces mesures s’appliquent également aux gaines de
+        réseaux qu’il faut pouvoir colmater temporairement, aux bouches d’aération
+        et de ventilation, et aux trappes d’accès au vide sanitaire qu’il faut aussi
+        pouvoir occulter.
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+      page: 46
+      phrase: 'Cible: propriétaire et gestionnaire Délai de réalisation: 5 ans à partir
+        de la date d’approbation du présent PPRI En cas d’inondation, les bassins
+        enterrés et les piscines ne sont plus visibles en raison de la turbidité de
+        l’eau. Ils représentent donc un risque pour les sauveteurs qui peuvent tomber
+        dedans et se noyer.'
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+      page: 46
+      phrase: 'Cible: propriétaire et gestionnaire Délai de réalisation: 5 ans à partir
+        de la date d’approbation du présent PPRI Dans toutes les zones inondables
+        par la crue de référence (zone bleue et rouges), les cuves à fioul, les caravanes
+        et remorques, les bouteilles d’hydrocarbure, etc. devront être solidement
+        arrimées pour ne pas être emportées par le courant. De même, on évitera la
+        flottaison d’objets de type bois de'
+  - mesure: objets_flottants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+      page: 46
+      phrase: 'Cible: propriétaire et gestionnaire Délai de réalisation: 5 ans à partir
+        de la date d’approbation du présent PPRI Dans toutes les zones inondables
+        par la crue de référence (zone bleue et rouges), les cuves à fioul, les caravanes
+        et remorques, les bouteilles d’hydrocarbure, etc. devront être solidement
+        arrimées pour ne pas être emportées par le courant. De même, on évitera la
+        flottaison d’objets de type bois de'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 34DDTM20110023 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/34DDTM20110023/document/8e97bf14-4d4f-4ad1-bc15-88a3dee6fcfa
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1 MESURES OBLIGATOIRES (p. 0)
+  - 1.1 DIAGNOSTIC ET AUTO-DIAGNOSTIC DES BÂTIMENTS (p. 44)
+  - 1.2 INSTALLATION DE BATARDEAUX, IDENTIFICATION OU CRÉATION D’UNE ZONE REFUGE (p.
+    45)
+  - 1.3 M ATÉRIALISER LES EMPRISES DES PISCINES ET DES BASSINS ENTERRÉS (p. 46)
+  - 1.4 E MPÊCHER LA FLOTTAISON D’OBJETS (p. 46)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:33:41+00:00'

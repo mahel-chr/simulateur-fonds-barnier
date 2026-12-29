@@ -1,0 +1,26 @@
+fiche:
+  id_gaspar: PPRN-I_2023_0077
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR PPRN-I_2023_0077 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/PPRN-I_2023_0077/document/9dcbcc40-2067-4828-8cbb-4a9ff79a35c0
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 4 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 30)
+  - 4.1 MESURES DE PRÉVENTION (p. 30)
+  - 4.2 MESURES DE PROTECTION (p. 32)
+  - 4.3 MESURES DE SAUVEGARDE (p. 33)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:36:09+00:00'

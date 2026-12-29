@@ -1,0 +1,27 @@
+fiche:
+  id_gaspar: 30DDTM20150021
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 30DDTM20150021 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/30DDTM20150021/document/af276413-8a55-4448-81b2-bf989ea69538
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Article 2-2 constructions existantes (p. 19)
+  - Article 2-2 constructions existantes (p. 24)
+  - Article 2-2 constructions existantes (p. 29)
+  - Article 2-2 constructions existantes (p. 34)
+  - Article 2-2 constructions existantes (p. 38)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:30:37+00:00'

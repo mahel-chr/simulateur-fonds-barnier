@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 38DDT20180003
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 38DDT20180003 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38DDT20180003/document/4e8f4d00-e9fe-4168-b37d-b3f37687117c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 34)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''produits_polluants'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:36+00:00'

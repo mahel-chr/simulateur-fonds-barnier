@@ -1,0 +1,105 @@
+fiche:
+  id_gaspar: 30DDTM20200001
+  code_zone: '*'
+  prescriptions:
+  - mesure: diagnostic_vulnerabilite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20200001 (14/10/2024)
+      page: 21
+      phrase: Existant Projet Emprise au sol Surface de plancher aménagé Nombre de
+        niveaux dans le bâtiment Effectif de l’établissement Nombre de logements dans
+        le bâtiment page 18/80 Nombre d’activités dans le bâtiment Description de
+        la destination des locaux au sens PPRI (plans à l’appui) PHE au droit du projet
+        Conclusions du diagnostic de vulnérabilité Conclusion de l’étude hydraulique
+        * Lorsqu’un projet se situe à cheval sur
+  - mesure: batardeaux
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20200001 (14/10/2024)
+      page: 25
+      phrase: le reste du bâtiment soit équipé de batardeaux à chaque ouvrant situé
+        sous la PHE. La mise en œuvre de ces mesures de réduction de vulnérabilité
+        devra faire l’objet d’un diagnostic préalable dont les conclusions seront
+        indiquées dans la notice de présentation du projet lors de la demande d’autorisation
+        d’urbanisme. Elles devront être suffisamment détaillées pour permettre au
+        service instructeur du permis d’apprécier
+  - mesure: mise_hors_eau_electricite
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20200001 (14/10/2024)
+      page: 25
+      phrase: l’extension s’accompagne de mesures compensatoires (pose de batardeaux
+        à chaque ouvrant situé sous la PHE et réalisation d’un réseau électrique de
+        l’extension descendant et hors d’eau) ;
+  - mesure: materiaux_hydrofuges
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20200001 (14/10/2024)
+      page: 26
+      phrase: À l’occasion de ces travaux, il est imposé de mettre en œuvre des mesures
+        pour diminuer la vulnérabilité du bâtiment lui-même (installation de batardeaux,
+        utilisation de matériaux peu sensibles à l’eau, séparation des réseaux électriques
+        desservant les niveaux exposés et ceux situés au-dessus de la PHE, et réalisation
+        d’un réseau électrique page 23/80 descendant…) et pour assurer la sécurité
+        des biens (stockage hors
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: Règlement du PPR 30DDTM20200001 (14/10/2024)
+      page: 49
+      phrase: La création d’ouvertures en dessous de la cote de la PHE est admise
+        sous réserve d’équiper tous les ouvrants sous la PHE de batardeaux. La mise
+        en œuvre de ces mesures de réduction de vulnérabilité devra faire l’objet
+        d’un diagnostic préalable dont les conclusions seront indiquées dans la notice
+        de présentation du projet lors de la demande d’autorisation d’urbanisme. Elles
+        devront être suffisamment détaillées pour
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 30DDTM20200001 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/30DDTM20200001/document/281a0675-6e0f-44c5-9542-f7cad82dfbbe
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - Chapitre I-3 mesures de prévention, de protection et de sauvegarde page 15 (p.
+    0)
+  - Chapitre I-4 mesures de réduction de la vulnérabilité page 16 (p. 3)
+  - CHAPITRE I-3 MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 18)
+  - CHAPITRE I-4 MESURES DE RÉDUCTION DE LA VULNÉRABILITÉ (p. 19)
+  - Article II-1-2-2 Constructions existantes (p. 24)
+  - 'Article II-2 2-2 : Constructions existantes (p. 36)'
+  - 'Article  II-3 2-2 : Constructions existantes (p. 47)'
+  - 'Article  II-4 2-2 : Constructions existantes (p. 57)'
+  - 'Article  II-5 2-2 : Constructions existantes (p. 66)'
+  - 'Article  II-6 2-2 : Constructions existantes (p. 72)'
+  - Chapitre IV-1 Mesures obligatoires (p. 80)
+  controles:
+  - 'diagnostic_vulnerabilite/obligatoire : citation introuvable mot pour mot à la
+    page 21'
+  - 'materiaux_hydrofuges/obligatoire : citation introuvable mot pour mot à la page
+    26'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:31:20+00:00'

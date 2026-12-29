@@ -1,0 +1,24 @@
+fiche:
+  id_gaspar: 65DDT20000009
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/65DDT20000009/document/497a78c4-6f08-4dca-8be0-6004d65364de
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 1.4 CONSIDÉRATION SUR LA RÉGLEMENTATIONAPPLICABLE AUX BIENS ET ACTIVITÉS EXISTANTS
+    6 (p. 2)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:38:35+00:00'
