@@ -508,8 +508,11 @@ export async function eligibilite(adresse, saisie = {}, { base = "donnees", etap
     const images = new Set(plansPdf.filter(p => p.id_gaspar === id).map(p => p.image));
     const zs = (fc?.features || []).filter(f => images.has(f.properties.image)).map(f => ({ ...f.properties, geom: f.geometry }));
     for (const z of zonesDuBatiment(emprise, zs)) {
+      // loin de toute limite : couleur sûre ; code de zone sûr seulement s'il est lu dans la légende du plan
+      // (par la seule couleur, GASPAR ne déclare souvent qu'une partie des zones de même couleur)
+      const loin = z.part_surface >= 0.9999 && (z.distance_limite_m ?? 0) >= MARGE_NUMERISEE_M;
       lectures.push({ ...z, plan: plans.find(p => p.id_gaspar === id)?.libelle, id_gaspar: id,
-        nette: z.part_surface >= 0.9999 && (z.distance_limite_m ?? 0) >= MARGE_NUMERISEE_M });
+        nette_couleur: loin, nette: loin && z.rattachement === "légende" });
     }
   }
   return { ...rep, adresse: geo, saisie,

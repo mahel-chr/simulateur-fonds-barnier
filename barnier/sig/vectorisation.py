@@ -13,6 +13,7 @@ Les zones ainsi obtenues sont marquées « numérisées » ; leur précision est
 from __future__ import annotations
 
 import re
+from collections import Counter
 
 import cv2
 import geopandas as gpd
@@ -180,3 +181,154 @@ def enveloppe_plan(id_gaspar: str, session=None, marge_m: float = 15):
         ass = s.get(url, params={**base, "TYPENAMES": "wfs_sup:assiette_sup_s", "CQL_FILTER": filtre}, timeout=120).json().get("features", [])
     geoms = [shape(f["geometry"]) for f in (ass or feats) if f.get("geometry")]
     return unary_union(geoms).buffer(marge_m) if geoms else None
+
+
+# ------------------------------------------------------------------ lecture par zone (légende, hachures)
+MOTS_HACHURE = re.compile(r"hachur|tram[ée]|ray[ée]|stri[ée]|quadrill", re.I)
+
+
+def modeles_de_zones(zones_gaspar: list[dict], cases=()) -> tuple[list[dict], list[tuple]]:
+    """Modèles de lecture, un par zone GASPAR lisible : couleur exacte de la case de légende quand le libellé de la
+    case désigne la zone, sinon famille de couleur tirée du nom de la zone ; pleine ou hachurée. Une couleur partagée
+    par deux zones de même aspect (plein ou hachuré) est ambiguë : aucune des deux n'est lue.
+    Renvoie aussi les couleurs des cases de légende non rattachées, qui ne doivent être prises pour aucune zone."""
+    modeles, pris = [], set()
+    for c in cases:
+        if c.code_zone and c.code_zone not in pris:
+            z = next((z for z in zones_gaspar if (z.get("codeZone") or z.get("nom")) == c.code_zone), {})
+            modeles.append({"code_zone": c.code_zone, "nom_zone": z.get("nom") or c.nom_zone, "reglementation": z.get("libelle"),
+                            "rgb": tuple(c.rgb), "famille": None, "hachuree": bool(c.hachuree), "source": "légende"})
+            pris.add(c.code_zone)
+    autres = [tuple(c.rgb) for c in cases if not c.code_zone]
+    restants = []
+    for z in zones_gaspar:
+        code = z.get("codeZone") or z.get("nom")
+        if code in pris:
+            continue
+        f = famille_de_zone(z.get("nom"), z.get("codeZone"))
+        if f:
+            restants.append({"code_zone": code, "nom_zone": z.get("nom"), "reglementation": z.get("libelle"), "rgb": None,
+                             "famille": f, "hachuree": bool(MOTS_HACHURE.search(f"{z.get('nom')} {z.get('codeZone')}")),
+                             "source": "nom de la zone"})
+    # une famille déjà fixée par la légende n'est pas relue par le nom ; une famille + aspect doit être unique
+    fam_legende = {famille_rgb(m["rgb"]) for m in modeles}
+    cles = {}
+    for m in restants:
+        if m["famille"] in fam_legende:
+            continue
+        cles.setdefault((m["famille"], m["hachuree"]), []).append(m)
+    modeles += [ms[0] for ms in cles.values() if len(ms) == 1]
+    return modeles, autres
+
+
+def famille_rgb(rgb) -> str | None:
+    hsv = cv2.cvtColor(np.uint8([[rgb[::-1]]]), cv2.COLOR_BGR2HSV)[0, 0]
+    if hsv[1] < 45 or hsv[2] < 90:
+        return None
+    for nom, plages in FAMILLES.items():
+        if any(a <= hsv[0] < b for a, b in plages):
+            return nom
+    return None
+
+
+def _lab_bgr(bgr: np.ndarray) -> np.ndarray:
+    return cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB).astype(np.float32)
+
+
+def vectoriser_zones(rgba: np.ndarray, bornes, modeles: list[dict], autres=(), simplification_m: float = 1.5,
+                     trou_min_m2: float = 500, cadastre_l93=None, ecart_max: float = 16.0) -> gpd.GeoDataFrame:
+    """Polygones par zone du plan (Lambert-93) à partir des modèles de lecture.
+
+    Couleur : écart CIELAB à la case de légende (au plus ``ecart_max``, et plus proche que toute autre case), ou
+    famille de teinte. Aspect : densité locale de la couleur. Un aplat est couvert à plus de 70 % sur ~2,5 m ; une
+    zone hachurée est couverte à 12 % ou plus sur ~12 m sans être un aplat. Quand une même couleur porte une zone
+    pleine et une zone hachurée, la densité les sépare ; sinon la zone prend les deux aspects."""
+    (s, o), (n, e) = bornes
+    x0, y0 = WGS_VERS_WM.transform(o, s)
+    x1, y1 = WGS_VERS_WM.transform(e, n)
+    h, w = rgba.shape[:2]
+    rx, ry = (x1 - x0) / w, (y1 - y0) / h
+    T = Affine(rx, 0, x0, 0, -ry, y1)
+    px_m = rx * np.cos(np.radians((s + n) / 2))
+    vis = (rgba[:, :, 3] > 0) & ~cadres(rgba)
+    hsv = cv2.cvtColor(rgba[:, :, :3], cv2.COLOR_BGR2HSV)
+    colore = vis & (hsv[:, :, 1] >= 40) & (hsv[:, :, 2] >= 90)
+    lab = _lab_bgr(rgba[:, :, :3])
+    # couleurs de légende : modèles puis cases non rattachées (concurrentes)
+    refs = [m["rgb"] for m in modeles if m["rgb"]] + list(autres)
+    proche = None
+    if refs:
+        d = np.stack([np.linalg.norm(lab - _lab_bgr(np.uint8([[r[::-1]]]))[0, 0], axis=2) for r in refs])
+        proche = np.where(d.min(0) <= ecart_max, d.argmin(0), -1)
+    fam = familles(rgba)
+    fam_modeles = Counter(m["famille"] or famille_rgb(m["rgb"]) for m in modeles)
+    fam_autres = {famille_rgb(r) for r in autres}
+    masques = []
+    k_ref = 0
+    for m in modeles:
+        if m["rgb"]:
+            mm = colore & (proche == k_ref)
+            f = famille_rgb(m["rgb"])
+            if f and fam_modeles[f] == 1 and f not in fam_autres:
+                # teinte propre à cette zone sur la planche : les variations d'impression restent dans la zone
+                mm |= colore & (fam == list(FAMILLES).index(f) + 1) & ((proche < 0) | (proche == k_ref))
+            k_ref += 1
+        else:
+            mm = colore & (fam == list(FAMILLES).index(m["famille"]) + 1)
+            if proche is not None and not m["hachuree"]:
+                mm &= proche < 0                       # une couleur de légende n'est pas relue par famille
+            # (une zone hachurée garde ces pixels : la densité la sépare de l'aplat de même couleur)
+        masques.append(mm.astype(np.float32))
+    k_fin = max(3, int(round(2.5 / px_m)) | 1)
+    k_large = max(5, int(round(12 / px_m)) | 1)
+    plein, hach = [], []
+    for mm in masques:
+        fin = cv2.blur(mm, (k_fin, k_fin))
+        large = cv2.blur(mm, (k_large, k_large))
+        p = cv2.morphologyEx((fin > 0.7).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((k_fin * 2 + 1,) * 2, np.uint8))
+        hh = cv2.morphologyEx(((large >= 0.12) & (p == 0)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((k_large,) * 2, np.uint8))
+        plein.append(p.astype(bool)); hach.append(hh.astype(bool) & (p == 0))
+    # une hachure se lit loin de tout aplat : la densité d'un aplat voisin déborde sinon de quelques mètres
+    tout_plein = np.any(plein, 0).astype(np.float32) if plein else np.zeros((h, w), np.float32)
+    loin = cv2.blur(tout_plein, (k_large, k_large)) < 0.02
+    hach = [x & loin for x in hach]
+    accord = None
+    if cadastre_l93 is not None and len(cadastre_l93):
+        from barnier.sig.planches import _raster_lignes
+        pci = _raster_lignes(gpd.GeoSeries(cadastre_l93, crs=2154).to_crs(3857), x0, y1, w, h, rx).astype(bool)
+        gris = cv2.cvtColor(rgba[:, :, :3], cv2.COLOR_BGR2GRAY)
+        gris[rgba[:, :, 3] == 0] = 255
+        fins = cv2.morphologyEx(gris, cv2.MORPH_BLACKHAT, np.ones((7, 7), np.uint8)) > 35
+        accord = (pci, cv2.dilate(fins.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool))
+    # groupes de même couleur : un modèle plein et un modèle hachuré se partagent les aspects
+    def meme_couleur(a, b):
+        if a["rgb"] and b["rgb"]:
+            return np.linalg.norm(_lab_bgr(np.uint8([[a["rgb"][::-1]]]))[0, 0] - _lab_bgr(np.uint8([[b["rgb"][::-1]]]))[0, 0]) < 20
+        return (a["famille"] or famille_rgb(a["rgb"])) == (b["famille"] or famille_rgb(b["rgb"]))
+    lignes = []
+    for i, m in enumerate(modeles):
+        soeurs = [j for j, b in enumerate(modeles) if j != i and meme_couleur(m, b) and b["hachuree"] != m["hachuree"]]
+        if soeurs:
+            zone = hach[i] | np.any([hach[j] for j in soeurs], 0) if m["hachuree"] else plein[i] | np.any([plein[j] for j in soeurs], 0)
+            zone = zone & ~(np.any([plein[j] for j in soeurs], 0) if m["hachuree"] else False)
+        elif m["hachuree"]:
+            zone = hach[i]                             # zone dite hachurée : seules les surfaces hachurées
+        else:
+            zone = masques[i] > 0                      # pas de variante de même couleur : lecture par aplat refermé
+        zone = nettoyer(zone, px_m)
+        if accord is not None and zone.any():
+            zone = _sur_le_cadastre(zone, *accord)
+        if not zone.any():
+            continue
+        for g, v in rf.shapes(zone, mask=zone.astype(bool), transform=T):
+            lignes.append({"i": i, "geometry": shape(g)})
+    cols = ["code_zone", "nom_zone", "reglementation", "famille", "hachuree", "source", "geometry"]
+    if not lignes:
+        return gpd.GeoDataFrame(columns=cols, geometry="geometry", crs=2154)
+    g = gpd.GeoDataFrame(lignes, crs=3857).to_crs(2154)
+    g["geometry"] = g.geometry.buffer(0)
+    g = g.dissolve("i").reset_index()
+    g["geometry"] = [_sans_trous(x, trou_min_m2).simplify(simplification_m) for x in g.geometry]
+    for c in cols[:-1]:
+        g[c] = [modeles[i].get(c) if c != "famille" else (modeles[i]["famille"] or famille_rgb(modeles[i]["rgb"])) for i in g.i]
+    return g[cols]
