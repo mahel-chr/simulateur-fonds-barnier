@@ -50,6 +50,9 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
             "controle": {k: x.get(k) for k in ("part_2m", "part_hasard", "rappel_cadastre", "rappel_hasard", "m_par_pixel")}})
     d = Path(sortie_site)
     d.mkdir(parents=True, exist_ok=True)
+    for f in d.glob("*.json"):                       # plans dont aucune planche n'est plus retenue
+        if f.stem != "index" and f.stem not in par_plan:
+            f.unlink()
     for g, v in par_plan.items():
         (d / f"{g}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")))
     (d / "index.json").write_text(json.dumps(sorted(par_plan), separators=(",", ":")))
