@@ -76,7 +76,10 @@ def traiter(gid):
             continue
         g = g.to_crs(4326)
         for r in g.itertuples():
-            z = corr.get(r.famille) or {}
+            z = {k: v for k, v in (corr.get(r.famille) or {}).items()
+                 if isinstance(v, str) and v.strip() and v.strip() != "None" and "\ufffd" not in v}
+            if not z.get("codeZone") and z.get("nom"):      # code illisible dans GASPAR : le nom de la zone le remplace
+                z["codeZone"] = z["nom"]
             feats.append({"type": "Feature", "geometry": json.loads(json.dumps(r.geometry.__geo_interface__, default=float)),
                           "properties": {"famille": r.famille, "code_zone": z.get("codeZone"), "nom_zone": z.get("nom"),
                                          "reglementation": z.get("libelle"), "page": f["page"], "image": f["image"],
