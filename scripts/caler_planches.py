@@ -3,7 +3,9 @@
 Sortie : sortie/images/<id_gaspar>_<uuid8>_<page>.webp pour chaque page dont le calage passe le contrôle,
 et sortie/journal.jsonl avec une ligne par page (contrôle, bornes, erreur).
 """
-import json, random, sys, time, zlib
+from collections import Counter
+import json
+import os, random, sys, time, zlib
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
@@ -83,7 +85,18 @@ def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
             x = json.loads(l)
             if x.get("etat") not in ("pas un PDF", "erreur", "non traité (temps)"):
                 faits.add(x["uuid"])
-    T = [t for t in T if not t["zonage_officiel"] and t["uuid"] not in faits and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
+    if os.environ.get("VALIDATION"):
+        # échantillon de contrôle : plans dont le zonage officiel est publié, un document par plan, réparti par département
+        par_plan = {}
+        for t in T:
+            if t["zonage_officiel"]:
+                par_plan.setdefault(t["id_gaspar"], t)
+        T = sorted(par_plan.values(), key=lambda t: zlib.crc32(t["uuid"].encode()))
+        vus = Counter()
+        T = [t for t in T if (vus.update([t["id_gaspar"][:2]]) or vus[t["id_gaspar"][:2]] <= 3)][:int(os.environ["VALIDATION"])]
+        T = [t for t in T if zlib.crc32(t["id_gaspar"].encode()) % parts == part]
+    else:
+        T = [t for t in T if not t["zonage_officiel"] and t["uuid"] not in faits and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
     print(len(T), "plans de zonage dans cette part", flush=True)
     with open(sortie / "journal.jsonl", "a") as out, ProcessPoolExecutor(processus) as ex:
         for k, lignes in enumerate(ex.map(caler_document, T, [sortie] * len(T), [fin] * len(T))):

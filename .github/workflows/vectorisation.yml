@@ -1,0 +1,64 @@
+name: Contrôle de la vectorisation des plans PDF
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["vectorisation/lancer.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vectorisation
+  cancel-in-progress: true
+
+jobs:
+  mesurer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml pymupdf opencv-python-headless geopandas pyogrio rasterio affine pyproj shapely
+      - name: Calage d'un échantillon de plans à zonage officiel
+        env:
+          PYTHONPATH: .
+          VALIDATION: "240"
+        run: timeout 15000 python scripts/caler_planches.py planches/taches.jsonl ${{ matrix.part }} 3 sortie || true
+      - name: Mesure bâtiment par bâtiment
+        env:
+          PYTHONPATH: .
+        run: |
+          mkdir -p mesures
+          python scripts/mesurer_vectorisation.py sortie - planches/taches.jsonl > mesures/part-${{ matrix.part }}.txt 2> mesures/erreurs-${{ matrix.part }}.txt || true
+          grep -v Warning mesures/part-${{ matrix.part }}.txt | tail -5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mesures-${{ matrix.part }}
+          path: mesures
+
+  rassembler:
+    needs: mesurer
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Commit
+        run: |
+          mkdir -p vectorisation
+          cat parts/*/part-*.txt | grep '^{' > vectorisation/mesures.jsonl || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add vectorisation/mesures.jsonl
+          git commit -m "Mesure de la vectorisation sur l'échantillon de contrôle" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
