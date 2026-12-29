@@ -25,10 +25,10 @@ from shapely.geometry import shape
 WGS_VERS_WM = Transformer.from_crs(4326, 3857, always_xy=True)
 
 # teinte OpenCV (0-179) : bornes des familles
-FAMILLES = {"rouge": [(0, 8), (165, 180)], "orange": [(8, 19)], "jaune": [(19, 35)], "vert": [(35, 85)],
-            "bleu": [(85, 130)], "violet": [(130, 165)]}
+FAMILLES = {"rouge": [(0, 8), (165, 180)], "orange": [(8, 19)], "jaune": [(19, 35)], "vert": [(35, 82)],
+            "cyan": [(82, 97)], "bleu": [(97, 130)], "violet": [(130, 165)]}
 MOTS = {"rouge": r"rouge|rose|grenat|bordeaux", "orange": r"orange", "jaune": r"jaune",
-        "vert": r"vert", "bleu": r"bleu|cyan|turquoise|azur", "violet": r"violet|mauve|magenta|pourpre"}
+        "vert": r"vert", "cyan": r"cyan|turquoise", "bleu": r"bleu|azur", "violet": r"violet|mauve|magenta|pourpre"}
 
 
 def familles(rgba: np.ndarray, sat_min: int = 45, val_min: int = 90) -> np.ndarray:
@@ -44,6 +44,26 @@ def familles(rgba: np.ndarray, sat_min: int = 45, val_min: int = 90) -> np.ndarr
             m |= (h >= a) & (h < b)
         et[ok & m] = k
     return et
+
+
+def cadres(rgba: np.ndarray) -> np.ndarray:
+    """Masque des encadrés (cartouche, légende, carte de situation) : quadrilatères tracés en noir, nettement plus
+    petits que la planche. Les couleurs qu'ils contiennent ne sont pas des zones."""
+    hsv = cv2.cvtColor(rgba[:, :, :3], cv2.COLOR_BGR2HSV)
+    noir = ((rgba[:, :, 3] > 0) & (hsv[:, :, 2] < 90) & (hsv[:, :, 1] < 80)).astype(np.uint8) * 255
+    noir = cv2.dilate(noir, np.ones((3, 3), np.uint8))
+    h, w = noir.shape
+    masque = np.zeros((h, w), np.uint8)
+    cs, _ = cv2.findContours(noir, cv2.RETR_LIST, cv2.CHAIN_APPROX_SIMPLE)
+    for c in cs:
+        a = cv2.contourArea(c)
+        if not (0.002 * h * w < a < 0.3 * h * w):
+            continue
+        q = cv2.approxPolyDP(c, 0.02 * cv2.arcLength(c, True), True)
+        (_, _), (rw, rh), _ = cv2.minAreaRect(c)
+        if len(q) == 4 and cv2.isContourConvex(q) and a / max(1, rw * rh) > 0.95:
+            cv2.fillPoly(masque, [q], 1)
+    return masque.astype(bool)
 
 
 def nettoyer(masque: np.ndarray, px_m: float, fermeture_m: float = 6.0, ouverture_m: float = 5.0, surface_min_m2: float = 400):
@@ -63,7 +83,8 @@ def nettoyer(masque: np.ndarray, px_m: float, fermeture_m: float = 6.0, ouvertur
     return garder[lab].astype(np.uint8)
 
 
-def vectoriser_planche(rgba: np.ndarray, bornes) -> gpd.GeoDataFrame:
+def vectoriser_planche(rgba: np.ndarray, bornes, simplification_m: float = 1.0, trou_min_m2: float = 0,
+                       cadastre_l93=None, accord_min: float = 0.3) -> gpd.GeoDataFrame:
     """Polygones par famille de couleur, en Lambert-93."""
     (s, o), (n, e) = bornes
     x0, y0 = WGS_VERS_WM.transform(o, s)
@@ -74,9 +95,23 @@ def vectoriser_planche(rgba: np.ndarray, bornes) -> gpd.GeoDataFrame:
     lat = (s + n) / 2
     px_m = rx * np.cos(np.radians(lat))
     et = familles(rgba)
+    et[cadres(rgba)] = 0
+    accord = None
+    if cadastre_l93 is not None and len(cadastre_l93):
+        # traits du cadastre PCI projetés sur la planche, et traits de la carte à moins de 2 pixels
+        from barnier.sig.planches import _raster_lignes
+        pci = _raster_lignes(gpd.GeoSeries(cadastre_l93, crs=2154).to_crs(3857), x0, y1, w, h, rx).astype(bool)
+        # traits fins plus sombres que leur voisinage, y compris dessinés sur un aplat de couleur (chapeau noir)
+        gris = cv2.cvtColor(rgba[:, :, :3], cv2.COLOR_BGR2GRAY)
+        gris[rgba[:, :, 3] == 0] = 255
+        fins = cv2.morphologyEx(gris, cv2.MORPH_BLACKHAT, np.ones((7, 7), np.uint8)) > 35
+        carte = cv2.dilate(fins.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+        accord = (pci, carte)
     lignes = []
     for k, nom in enumerate(FAMILLES, start=1):
         m = nettoyer(et == k, px_m)
+        if accord is not None and m.any():
+            m = _sur_le_cadastre(m, *accord)
         if not m.any():
             continue
         for g, v in rf.shapes(m, mask=m.astype(bool), transform=T):
@@ -84,8 +119,28 @@ def vectoriser_planche(rgba: np.ndarray, bornes) -> gpd.GeoDataFrame:
     if not lignes:
         return gpd.GeoDataFrame(columns=["famille", "geometry"], geometry="geometry", crs=2154)
     g = gpd.GeoDataFrame(lignes, crs=3857).to_crs(2154)
-    g["geometry"] = g.geometry.buffer(0).simplify(1.0)
-    return g.dissolve("famille").reset_index()
+    g["geometry"] = g.geometry.buffer(0)
+    g = g.dissolve("famille").reset_index()
+    g["geometry"] = [_sans_trous(x, trou_min_m2).simplify(simplification_m) for x in g.geometry]
+    return g
+
+
+def _sans_trous(geom, mini):
+    from shapely.geometry import MultiPolygon, Polygon
+    polys = getattr(geom, "geoms", [geom])
+    out = [Polygon(p.exterior, [i for i in p.interiors if Polygon(i).area >= mini]) for p in polys if p.geom_type == "Polygon"]
+    return MultiPolygon(out) if len(out) > 1 else (out[0] if out else geom)
+
+
+def _sur_le_cadastre(m, pci, carte, accord_min=0.3, pixels_min=200):
+    """Garde les aplats sous lesquels la carte montre le cadastre réel : dans une carte de situation, une légende ou
+    un cartouche posés sur la planche, les traits de la carte ne coïncident pas avec les parcelles du PCI."""
+    n, lab = cv2.connectedComponents(m, connectivity=8)
+    tot = np.bincount(lab[pci], minlength=n)
+    ok = np.bincount(lab[pci & carte], minlength=n)
+    garder = (tot < pixels_min) | (ok >= accord_min * np.maximum(tot, 1))
+    garder[0] = False
+    return garder[lab].astype(np.uint8)
 
 
 def famille_de_zone(nom: str | None, code: str | None = None) -> str | None:

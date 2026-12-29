@@ -39,10 +39,10 @@ def famille_officielle(g: gpd.GeoDataFrame, zones_gaspar: list[dict]) -> gpd.Geo
 def mesurer(planche, gpkg, session):
     gid = planche["id_gaspar"]
     rgba = cv2.imread(planche["image"], cv2.IMREAD_UNCHANGED)
-    num = vectoriser_planche(rgba, planche["bornes"])
     (s, o), (n, e) = planche["bornes"]
     x0, y0 = WGS_VERS_L93.transform(o, s); x1, y1 = WGS_VERS_L93.transform(e, n)
     cadre = box(x0, y0, x1, y1)
+    num = vectoriser_planche(rgba, planche["bornes"], simplification_m=1.5, trou_min_m2=500, cadastre_l93=pl.cadastre(cadre, session))
     if planche.get("officiel"):                       # zonage officiel fourni à part (couche CNIG de la Géoplateforme)
         off = gpd.read_file(planche["officiel"]).to_crs(2154)
         off = off[off.intersects(box(x0, y0, x1, y1))]

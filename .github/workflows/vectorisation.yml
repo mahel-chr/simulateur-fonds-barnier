@@ -32,6 +32,13 @@ jobs:
           PYTHONPATH: .
           VALIDATION: "240"
         run: timeout 15000 python scripts/caler_planches.py planches/taches.jsonl ${{ matrix.part }} 3 sortie || true
+      - name: Planches de contrôle dans une release (pour refaire la mesure sans recaler)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create controle-vectorisation --title "Planches de contrôle de la vectorisation" --notes "Planches calées de plans dont le zonage officiel est publié, pour mesurer la vectorisation." || true
+          cp sortie/journal.jsonl sortie/images/journal-${{ matrix.part }}.jsonl || true
+          ls sortie/images | head -1 >/dev/null && gh release upload controle-vectorisation sortie/images/* --clobber || true
       - name: Mesure bâtiment par bâtiment
         env:
           PYTHONPATH: .
