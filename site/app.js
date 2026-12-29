@@ -184,6 +184,21 @@ const LIB_TYPE = { interdiction: "interdiction", interdiction_stricte: "interdic
 const ORIG = { officielle: "zonage officiel", numerisee: "zonage numérisé", perimetre: "périmètre seul (PM1)", commune: "aucune carte publiée" };
 const LIB_PIECE = { REGLEMENT_PPR: "Règlement", PLAN_ZONAGES_REGL: "Plan de zonage réglementaire", NOTE_PRESENTAT_PPR: "Note de présentation", ARRETE_APPROBATION: "Arrêté d'approbation" };
 const nomZone = c => String(c).replace(/\bhac\b/i, "hachurée");
+// Zone lue sur un plan PDF : couleur, puis code s'il apporte autre chose ; intitulé complet du plan à part.
+const COULEUR_LUE = { bleu: "bleue", vert: "verte", violet: "violette" };
+const propre = t => { t = String(t ?? "").trim(); return !t || t === "None" || t.includes("\ufffd") ? "" : t; };
+const sansZone = t => t.replace(/^zone\s*:?\s*/i, "");
+function libelleLu(z) {
+  const f = propre(z.famille), couleur = COULEUR_LUE[f] || f, code = nomZone(sansZone(propre(z.code_zone)));
+  if (!couleur) return code || "sans nom";
+  const racine = f.slice(0, 4).toLowerCase();
+  if (!code || [f, couleur].includes(code.toLowerCase())) return couleur;
+  return code.toLowerCase().startsWith(racine) ? code.toLowerCase() : `${couleur} (${code})`;
+}
+function intituleLu(z) {
+  const t = propre(z.nom_zone), mots = sansZone(t).toLowerCase(), f = propre(z.famille);
+  return !t || t === z.code_zone || [f, COULEUR_LUE[f], libelleLu(z).toLowerCase()].includes(mots) ? "" : t;
+}
 const compte = (n, s, p = s + "s") => `${n} ${n > 1 ? p : s}`;
 
 function squelette() {
@@ -193,6 +208,7 @@ function squelette() {
     <div class="res-tete"><h1 id="res-adresse" tabindex="-1" style="outline:0">${esc(g.label)}</h1><button type="button" class="second" id="autre">Changer</button></div>
     ${precis ? "" : `<p class="avis"><b>Adresse approximative.</b> ${g.type === "housenumber" ? "Vérifiez que l'adresse trouvée est la bonne." : "Le numéro n'a pas été trouvé : la réponse porte sur un point de la rue ou de la commune, pas sur votre bâtiment."}</p>`}
     <div id="x-verdict"></div>
+    <div id="x-numerisees"></div>
     <section class="bloc montant" id="bloc-montant"><h2>Aide possible</h2><div id="x-montant"></div>
       <div class="saisies"><div class="unite"><label for="cout">Coût des travaux</label><input id="cout" name="cout" type="number" min="0" step="any" inputmode="decimal" placeholder="selon devis"></div>
       <div class="unite"><label for="vv">Valeur vénale du bien</label><input id="vv" name="vv" type="number" min="0" step="any" inputmode="decimal" placeholder="prix estimé"></div></div>
@@ -241,6 +257,21 @@ function remplir() {
   const ic = { probable: "ok", non_eligible: "ko", orientation_papi: "fleche" }[r.verdict] || "inconnu";
   $("x-verdict").innerHTML = `<div class="verdict ${esc(r.verdict)}"><h2>${icone(ic)}${esc(LIB_V[r.verdict] || r.verdict)}</h2><p>${esc(phraseVerdict(r))}</p>
     <div class="jauge"><span aria-hidden="true">${[1, 2, 3].map(i => `<i class="${i <= nc ? "on" : ""}"></i>`).join("")}</span><b>${esc(lc)}</b>${r.raisons_confiance.length ? `<ul>${r.raisons_confiance.map(x => `<li>${esc(maj(x))}</li>`).join("")}</ul>` : ""}</div></div>`;
+
+  // zones lues par couleur sur les planches PDF : information seule, jamais dans le verdict
+  const lues = new Map();
+  // un zonage officiel du même plan, rattaché sans doute, prévaut : la lecture du PDF n'est alors pas montrée
+  const deduit = r.raisons_confiance.some(x => x.startsWith("zonage publié sous un autre identifiant"));
+  const officiels = new Set(deduit ? [] : r.zones.filter(z => z.origine === "officielle").map(z => z.id_gaspar));
+  for (const z of r.carte.zones_numerisees || []) {
+    if (officiels.has(z.id_gaspar)) continue;
+    const k = `${z.id_gaspar}/${z.code_zone}/${z.nom_zone}`, v = lues.get(k);
+    if (!v || (z.part_surface || 0) > (v.part_surface || 0)) lues.set(k, z);
+  }
+  $("x-numerisees").innerHTML = lues.size ? `<div class="lecture-pdf">${[...lues.values()].map(z => `<div><h3>Lecture du plan PDF numérisé : zone ${esc(libelleLu(z))}</h3>
+    <p class="petit">${z.nette === false ? "Limite de zone proche, lire la planche." : "À confirmer sur la planche et dans le règlement."}${intituleLu(z) ? ` Légende du plan : « ${esc(intituleLu(z))} ».` : ""} ${esc(z.plan)}${z.page ? `, page ${esc(z.page)}` : ""}${z.erreur_m != null ? `, calée à ${nb(Math.round(z.erreur_m * 10) / 10)} m près` : ""}.</p></div>`).join("")}
+    ${r.carte.plans_pdf?.length ? `<button type="button" class="texte" id="voir-planche">Voir la planche sur la carte</button>` : ""}</div>` : "";
+  $("voir-planche")?.addEventListener("click", () => { afficherPdf(true); $("cadre-carte").scrollIntoView({ block: "nearest" }); });
 
   $("bloc-montant").hidden = r.mesure === "aucune";
   if (r.mesure !== "aucune") {

@@ -274,3 +274,5 @@ thead th{position:sticky;top:0;background:var(--creux);font-weight:600;font-size
 @media(min-width:960px){.atelier{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:44px;align-items:start}#liste{max-height:calc(100vh - var(--tete) - 40px);overflow:auto;position:sticky;top:calc(var(--tete) + 16px);padding-right:12px}#revenir{display:none}#fiche{max-width:760px}}
 @media(max-width:959px){.fiche-ouverte #liste,.fiche-ouverte .intro{display:none}body:not(.fiche-ouverte) #fiche{display:none}}
 .plan-pdf summary{cursor:pointer;font-size:14px;padding:4px 0}
+.lecture-pdf{margin-top:12px;border:1px solid var(--filet);border-radius:12px;padding:14px 18px;display:grid;gap:12px}
+.lecture-pdf .texte{justify-self:start;padding:0}
