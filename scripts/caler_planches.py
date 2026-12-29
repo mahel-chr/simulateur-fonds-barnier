@@ -31,10 +31,13 @@ def caler_document(t, sortie, fin):
     if max(x1 - x0, y1 - y0) > EMPRISE_MAX_M:
         return [{**base, "etat": "emprise trop grande"}]
     try:
-        r = S.get(t["url"], timeout=300)
-        r.raise_for_status()
-        if not r.content.startswith(b"%PDF"):
-            return [{**base, "etat": "pas un PDF"}]
+        for essai in range(5):                 # très sollicité, Géorisques répond parfois 404 ou par une page HTML
+            r = S.get(t["url"], timeout=300)
+            if r.ok and r.content.startswith(b"%PDF"):
+                break
+            time.sleep(20 * (essai + 1))
+        else:
+            return [{**base, "etat": "lien mort" if r.status_code == 404 else "pas un PDF"}]
         lig = cadastre(tuple(t["emprise_l93"]))
         if len(lig) < 200:
             return [{**base, "etat": "cadastre absent"}]
@@ -67,12 +70,19 @@ def caler_document(t, sortie, fin):
     return lignes_journal
 
 
-def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=4):
+def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=3):
     sortie = Path(sortie)
     (sortie / "images").mkdir(parents=True, exist_ok=True)
     fin = time.time() + duree_max_s
     T = [json.loads(l) for l in open(taches)]
-    T = [t for t in T if not t["zonage_officiel"] and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
+    # reprise : documents déjà traités dans une passe précédente (journal du dépôt), sauf échecs de téléchargement
+    faits = set()
+    if Path("planches/journal.jsonl").exists():
+        for l in open("planches/journal.jsonl"):
+            x = json.loads(l)
+            if x.get("etat") not in ("pas un PDF", "erreur", "non traité (temps)"):
+                faits.add(x["uuid"])
+    T = [t for t in T if not t["zonage_officiel"] and t["uuid"] not in faits and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
     print(len(T), "plans de zonage dans cette part", flush=True)
     with open(sortie / "journal.jsonl", "a") as out, ProcessPoolExecutor(processus) as ex:
         for k, lignes in enumerate(ex.map(caler_document, T, [sortie] * len(T), [fin] * len(T))):

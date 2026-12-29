@@ -6,6 +6,8 @@ import glob, json, os, subprocess, sys
 from collections import defaultdict
 from pathlib import Path
 
+from barnier.sig.planches import CONTROLE
+
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "mahel-chr/simulateur-fonds-barnier")
 PAR_VERSION = 900          # une version GitHub accepte 1 000 fichiers au plus
 
@@ -25,8 +27,10 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
             out.write(json.dumps({k: v for k, v in x.items() if k != "A"}, ensure_ascii=False) + "\n")
     tous = [json.loads(l) for l in open(journal_depot)]
     cales = sorted({x["image"]: x for x in tous if x.get("etat") == "calé"}.values(), key=lambda x: x["image"])
-    # répartition stable des images entre versions : ordre alphabétique, par paquets
     tag_de = {x["image"]: f"planches-{k // PAR_VERSION + 1:02d}" for k, x in enumerate(cales)}
+    # seuils resserrés après contrôle visuel (voir CONTROLE) : appliqués aussi aux planches des passes précédentes
+    retenues = [x for x in cales if (x.get("ecart_median_m") or 99) <= CONTROLE["ecart_median_max_m"]
+                and (x.get("m_par_pixel") or 0) >= CONTROLE["m_par_pixel_min"]]
     a_envoyer = defaultdict(list)
     for nom, chemin in images.items():
         a_envoyer[tag_de[nom]].append(str(chemin))
@@ -37,7 +41,7 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
         for k in range(0, len(fichiers), 50):
             subprocess.run(["gh", "release", "upload", tag, "-R", DEPOT, "--clobber", *fichiers[k:k + 50]], check=True)
     par_plan = defaultdict(list)
-    for x in cales:
+    for x in retenues:
         t = taches.get(x["uuid"], {})
         par_plan[x["id_gaspar"]].append({
             "titre": f"{t.get('libelle') or 'Plan de zonage'}{' du ' + t['date'] if t.get('date') else ''}, page {x['page'] + 1}",
@@ -52,7 +56,7 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
     etats = defaultdict(int)
     for x in tous:
         etats[x.get("etat")] += 1
-    print(len(cales), "planches calées pour", len(par_plan), "plans ;", dict(etats))
+    print(len(retenues), "planches retenues sur", len(cales), "calées, pour", len(par_plan), "plans ;", dict(etats))
 
 
 if __name__ == "__main__":
