@@ -65,6 +65,7 @@ bâtiment à cheval, ou point adresse faute d'emprise).
 
 https://mahel-chr.github.io/simulateur-fonds-barnier/ : le navigateur interroge en direct la BAN, la BD TOPO, GASPAR (Géorisques), le Géoportail de l'urbanisme et les couches CNIG de la Géoplateforme. Les zonages des DDT sont servis en FlatGeobuf par département (`site/donnees/zonages`), lus par emprise. Le moteur `site/moteur.js` donne les mêmes réponses que le paquet Python (`node tests/js/regles.test.mjs` après `python tests/js/scenarios.py`).
 
+- Présentation : `site/style.css` (partagé par les deux pages), police Archivo servie par le site, contours des départements simplifiés depuis ADMIN EXPRESS (`site/lib/departements.json`). `scripts/exporter_noms_plans.py` met à jour les noms de plans affichés à la relecture.
 - Relecture des fiches : `site/relecture.html`. Le fichier exporté se dépose dans `validations/` ; la publication applique les décisions puis republie le site.
 - Une fiche issue de la lecture automatisée qui ne trouve aucune obligation donne « à vérifier », jamais « non éligible ».
 

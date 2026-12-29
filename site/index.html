@@ -2,154 +2,103 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simulateur fonds Barnier</title>
 <meta name="description" content="Pour une adresse en France, le simulateur dit si les travaux imposés par un plan de prévention des risques naturels ouvrent droit à l'aide ETPPRN du fonds Barnier, ou à défaut au RVPAPI, avec le montant estimé, les extraits du règlement et un niveau de confiance.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151e1b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="lib/leaflet.css">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10131a);--ink:light-dark(#14171f,#e9ecf2);--mute:light-dark(#5a6170,#9aa3b5);--rule:light-dark(#dde1e8,#2a3040);--panel:light-dark(#f4f6f9,#171b25);--bleu:light-dark(#2457c5,#6d9bff);--ok:light-dark(#1d7a46,#4cc483);--ko:light-dark(#b42318,#ff7a6e);--inc:light-dark(#9a6700,#e8b34b)}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
-a{color:var(--bleu)}
-.band{padding-block:clamp(18px,3vw,36px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-nav.band{padding-block:10px;border-bottom:1px solid var(--rule);display:flex}
-nav .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;width:100%}
-nav b{font-weight:800;margin-right:auto}
-nav a{text-decoration:none;font-weight:600;padding:8px 2px;border-bottom:2px solid transparent;color:var(--ink)}
-nav a[aria-current=page]{border-color:var(--bleu);color:var(--bleu)}
-h1{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
-h2{font-size:22px;line-height:1.2;margin:0 0 14px;font-weight:800}
-h3{font-size:16px;margin:0 0 4px}
-.sous{color:var(--mute);margin:0 0 16px;max-width:75ch}
-form#f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end}
-form#f .large{grid-column:1/-1;position:relative}
-label{display:block;font-size:14px;font-weight:600;margin-bottom:3px}
-input,select{font:16px "Public Sans",sans-serif;width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
-button{font:600 16px "Public Sans",sans-serif;min-height:44px;padding:8px 18px;border:0;border-radius:6px;background:var(--bleu);color:#fff;cursor:pointer}
-button.sec{background:var(--panel);color:var(--ink);border:1px solid var(--rule)}
-:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
-#sugg{position:absolute;z-index:1000;left:0;right:0;top:100%;margin:2px 0 0;padding:0;list-style:none;background:var(--bg);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 20px #0002}
-#sugg:empty{display:none}
-#sugg li{padding:10px 12px;cursor:pointer}
-#sugg li[aria-selected=true],#sugg li:hover{background:var(--panel)}
-.note{font-size:13px;color:var(--mute);margin:8px 0 0}
-.chaine{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px;margin:16px 0 0;padding:0;list-style:none;font-size:13px}
-.chaine li{border-top:4px solid var(--rule);padding-top:4px;color:var(--mute)}
-.chaine li.en_cours{border-color:var(--bleu);color:var(--ink)}
-.chaine li.fait{border-color:var(--ok);color:var(--ink)}
-.grille{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
-#carte{aspect-ratio:1/1;border:1px solid var(--rule);border-radius:4px;background:var(--panel)}
-.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:8px}
-.legende i{display:inline-block;width:14px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:6px}
-.adr{font-weight:600;font-size:18px;margin:0}
-.meta{color:var(--mute);font-size:14px;margin:2px 0 14px}
-.verdict{display:inline-flex;font-weight:800;font-size:15px;padding:6px 12px;border-radius:999px;color:#fff}
-.v-probable{background:var(--ok)}.v-non_eligible{background:var(--ko)}.v-a_verifier,.v-orientation_papi{background:var(--inc)}
-.conf{font-size:14px;margin-left:10px;font-weight:600}
-.montant{font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.03em;margin:18px 0 4px}
-.montant small{font-size:18px;font-weight:600;letter-spacing:0;color:var(--mute)}
-.barre{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--rule);margin:12px 0 6px}
-.barre span{display:block;height:100%}
-.chiffres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px;margin-top:8px}
-.chiffres div{border-top:1px solid var(--rule);padding-top:6px}
-.chiffres b{display:block;font-size:19px}
-.chiffres span{font-size:13px;color:var(--mute)}
-.encart{border-top:1px solid var(--rule);margin-top:16px;padding-top:10px;font-size:15px}
-.encart ul{margin:0;padding-left:18px}
-.etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
-.etape{border:1px solid var(--rule);border-top:4px solid var(--c);border-radius:4px;padding:12px}
-.etape p{margin:0;font-size:14px}
-.etape .src{color:var(--mute);font-size:13px;margin-top:6px}
-.s-ok{--c:var(--ok)}.s-ko{--c:var(--ko)}.s-inconnu{--c:var(--inc)}
-blockquote{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--bleu);background:var(--panel);font-size:15px}
-blockquote cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
-.deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.erreur{border-left:4px solid var(--ko);padding:10px 14px;background:var(--panel)}
-.vue{display:none}.vue.on{display:block}
-.barres{display:grid;gap:4px}
-.barres div{display:grid;grid-template-columns:3.2em minmax(0,1fr) 4.5em;gap:8px;align-items:center;font-size:14px}
-.barres i{display:block;height:12px;background:var(--bleu);border-radius:2px}
-.barres span{font-variant-numeric:tabular-nums;text-align:right}
-.chiffre-cle{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:0 0 22px}
-.chiffre-cle div{border-top:4px solid var(--bleu);padding-top:6px}
-.chiffre-cle b{display:block;font-size:30px;font-weight:800;line-height:1.1}
-.chiffre-cle span{font-size:14px;color:var(--mute)}
-dl.glossaire{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:6px 18px}
-dl.glossaire dt{font-weight:600}dl.glossaire dd{margin:0}
-footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
-.leaflet-container{font:13px "Public Sans",sans-serif}
-@media(max-width:760px){.grille,.deux{grid-template-columns:minmax(0,1fr)}dl.glossaire{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="band"><div class="wrap">
-  <b>Simulateur fonds Barnier</b>
-  <a href="#simulateur" data-vue="simulateur">Simulateur</a>
-  <a href="#couverture" data-vue="couverture">Couverture nationale</a>
-  <a href="#methode" data-vue="methode">Méthode et sources</a>
-</div></nav>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="tete">
+  <a class="marque" href="#simulateur" id="accueil"><img src="icone.svg" alt="">Simulateur fonds Barnier</a>
+  <nav aria-label="Pages">
+    <a href="#simulateur" data-vue="simulateur">Simulateur</a>
+    <a href="#couverture" data-vue="couverture">Couverture</a>
+    <a href="#methode" data-vue="methode">Méthode</a>
+  </nav>
+</header>
 
-<main>
-<section class="vue" id="v-simulateur">
-  <div class="band"><div class="wrap">
-    <h1>Les travaux imposés par le PPRN sont-ils financés&nbsp;?</h1>
-    <p class="sous">Saisissez une adresse en France. Le simulateur interroge en direct la Base adresse nationale, GASPAR (Géorisques), le Géoportail de l'urbanisme et la Géoplateforme, croise l'emprise du bâtiment avec le zonage réglementaire, puis applique les règles de l'ETPPRN et du RVPAPI.</p>
-    <form id="f" autocomplete="off">
-      <div class="large">
+<main id="contenu">
+<div class="vue" id="v-simulateur">
+  <div class="panneau">
+    <section id="depart">
+      <h1>Les travaux imposés par le PPRN sont&#8209;ils financés&nbsp;?</h1>
+      <p class="chapo" style="margin-top:14px">Une adresse suffit pour savoir si le fonds Barnier peut payer une partie des travaux de prévention, et combien.</p>
+      <form id="f" class="recherche" autocomplete="off">
         <label for="adresse">Adresse du bien</label>
-        <input id="adresse" name="adresse" required placeholder="ex. 184 rue de la Filature, 53000 Laval" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
-        <ul id="sugg" role="listbox"></ul>
+        <div class="champ">
+          <input id="adresse" name="adresse" required enterkeyhint="search" placeholder="N°, rue, commune" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+          <button type="submit" id="go">Analyser</button>
+        </div>
+        <ul id="sugg" role="listbox" aria-label="Adresses proposées"></ul>
+      </form>
+      <div class="aides">
+        <button type="button" class="texte" id="position"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>Autour de moi</button>
+        <button type="button" class="texte" id="exemple">Essayer avec une adresse à Laval</button>
       </div>
-      <div><label for="usage">Usage du bien</label>
-        <select id="usage"><option value="habitation">Habitation</option><option value="mixte">Mixte (habitation et activité)</option><option value="professionnel">Professionnel</option></select></div>
-      <div id="bloc-sal" hidden><label for="salaries">Nombre de salariés</label><input id="salaries" type="number" min="0" step="1" inputmode="numeric"></div>
-      <div><label for="date_construction">Date de construction</label><input id="date_construction" type="date"></div>
-      <div><label for="assure">Garantie CatNat</label>
-        <select id="assure"><option value="">Je ne sais pas</option><option value="1">Oui</option><option value="0">Non</option></select></div>
-      <div><label for="vv">Valeur vénale (€)</label><input id="vv" type="number" min="0" step="1000" inputmode="numeric"></div>
-      <div><label for="cout">Coût des travaux (€, devis)</label><input id="cout" type="number" min="0" step="100" inputmode="numeric"></div>
-      <div><button type="submit" id="go">Analyser</button></div>
-    </form>
-    <p class="note">Les champs du bien sont déclaratifs et facultatifs : sans eux, la condition reste « à confirmer ». Rien n'est enregistré.</p>
-    <ol class="chaine" id="chaine"></ol>
-  </div></div>
-  <div id="resultat"></div>
-</section>
+      <p class="petit">Rien n'est enregistré.</p>
+      <div id="erreur" role="alert"></div>
 
-<section class="vue" id="v-couverture">
-  <div class="band"><div class="wrap" id="couv"></div></div>
-</section>
+      <div class="reperes">
+        <h2>Cinq conditions à réunir</h2>
+        <ol>
+          <li><b>Plan</b><span>Un PPRN approuvé couvre le bien.</span></li>
+          <li><b>Zone</b><span>Le règlement de la zone vise les biens existants.</span></li>
+          <li><b>Mesure</b><span>Les travaux y sont obligatoires, sous 5 ans au plus.</span></li>
+          <li><b>Bien</b><span>Il existait avant l'approbation du plan.</span></li>
+          <li><b>Assurance</b><span>Le contrat comprend la garantie CatNat.</span></li>
+        </ol>
+        <div class="bareme-court" id="bareme-court"></div>
+      </div>
+    </section>
 
-<section class="vue" id="v-methode">
-  <div class="band"><div class="wrap">
-    <h1>Méthode et sources</h1>
-    <p class="sous">La réponse suit la chaîne de la note technique. Chaque élément affiché vient d'une source publique nommée ; ce qui manque est affiché comme manquant et fait baisser le niveau de confiance.</p>
-    <div class="scroll"><table class="stack"><thead><tr><th>Étape</th><th>Ce qui est fait</th><th>Source</th></tr></thead><tbody id="t-etapes"></tbody></table></div>
-    <h2 style="margin-top:28px">Niveau de confiance</h2>
-    <div class="etapes">
-      <div class="etape s-ok"><h3>Élevé</h3><p>Zonage officiel (couche CNIG ou DDT) et fiche du règlement validée par un instructeur, bâtiment entièrement dans la zone.</p></div>
-      <div class="etape s-inconnu"><h3>Moyen</h3><p>Fiche validée ou lue deux fois sans écart, mais zonage numérisé, ou emprise réduite au point adresse.</p></div>
-      <div class="etape s-ko"><h3>À vérifier</h3><p>Zone inconnue (seul le périmètre est publié), règlement pas encore lu ou fiche en relecture, sources en désaccord, bâtiment à cheval sur une limite.</p></div>
+    <section id="attente" hidden aria-live="polite">
+      <p class="petit">Analyse en cours</p>
+      <h2 id="attente-adresse" style="font-size:26px"></h2>
+      <ol class="avance" id="avance"></ol>
+    </section>
+
+    <section id="resultat" hidden></section>
+  </div>
+
+  <div class="cadre-carte" id="cadre-carte">
+    <div id="carte" role="region" aria-label="Carte"></div>
+    <div class="sur-carte outils" id="outils" hidden>
+      <button type="button" id="fond-plan" aria-pressed="true">Plan</button>
+      <button type="button" id="fond-photo" aria-pressed="false">Photo</button>
+      <button type="button" id="fond-pdf" aria-pressed="false" hidden>Plan PDF</button>
+      <button type="button" id="agrandir" aria-pressed="false">Agrandir</button>
     </div>
-    <h2 style="margin-top:28px">Vocabulaire</h2>
-    <dl class="glossaire" id="glossaire"></dl>
-    <h2 style="margin-top:28px">Barème appliqué</h2>
-    <div id="bareme"></div>
-  </div></div>
-</section>
+    <div class="sur-carte plan-pdf" id="plan-pdf" hidden></div>
+    <details class="sur-carte legende" id="legende" open><summary id="legende-titre">Légende</summary><div class="corps" id="legende-corps"></div></details>
+  </div>
+</div>
+
+<div class="vue" id="v-couverture"><div class="page" id="couv"></div></div>
+
+<div class="vue" id="v-methode"><div class="page">
+  <h1>Méthode et sources</h1>
+  <p class="chapo">Chaque élément affiché vient d'une source publique nommée. Ce qui manque est affiché comme manquant et fait baisser le niveau de confiance.</p>
+  <section><h2>De l'adresse à la réponse</h2><ol class="chaine" id="etapes"></ol></section>
+  <section><h2>Niveau de confiance</h2>
+    <div class="niveaux">
+      <div style="--c:var(--ok)"><p class="jauge"><i class="on"></i><i class="on"></i><i class="on"></i><span>Élevé</span></p><p>Zonage officiel (couche CNIG ou DDT) et fiche du règlement validée par un instructeur, bâtiment entièrement dans la zone.</p></div>
+      <div style="--c:var(--inc)"><p class="jauge"><i class="on"></i><i class="on"></i><i></i><span>Moyen</span></p><p>Fiche validée ou lue deux fois sans écart, mais zonage numérisé, ou emprise réduite au point adresse.</p></div>
+      <div style="--c:var(--ko)"><p class="jauge"><i class="on"></i><i></i><i></i><span>À vérifier</span></p><p>Zone inconnue (seul le périmètre est publié), règlement pas encore lu ou fiche en relecture, sources en désaccord, bâtiment à cheval sur une limite.</p></div>
+    </div></section>
+  <section><h2>Barème appliqué</h2><div id="bareme"></div></section>
+  <section><h2>Vocabulaire</h2><dl class="glossaire" id="glossaire"></dl></section>
+</div></div>
 </main>
 
-<footer class="band"><div class="wrap">
-  <p>Simulation indicative, sans valeur de décision : seule la DDT(M) instruit la demande. Données : Base adresse nationale, BD TOPO (IGN), GASPAR et API Géorisques, Géoportail de l'urbanisme, zonages réglementaires publiés par les DDT (Géo-IDE, open-datara), guide FPRNM 2025. Fonds de carte © IGN.</p>
+<footer class="pied"><div>
+  <p>Simulation indicative, sans valeur de décision : seule la DDT(M) instruit la demande.</p>
+  <p>Données : Base adresse nationale, BD TOPO et limites administratives (IGN), GASPAR et API Géorisques, Géoportail de l'urbanisme, zonages réglementaires publiés par les DDT (Géo-IDE, open-datara), guide FPRNM 2025. Fonds de carte © IGN, affichés avec Leaflet.</p>
   <p><a href="relecture.html">Relecture des fiches (instructeurs)</a></p>
 </div></footer>
 
