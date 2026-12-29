@@ -73,20 +73,29 @@ https://mahel-chr.github.io/simulateur-fonds-barnier/ : le navigateur interroge 
 `barnier/sig/auto.py`, `scripts/numeriser_pilote.py`. Plan de zonage PDF du PPRI de Laval (4 planches) :
 - calage automatique sur les bâtiments BD TOPO : 0,845 m/pixel, erreur 1,2 m mesurée sur 2 576 bâtiments de contrôle ;
 - lecture des couleurs : zone rouge recouvrée à 75 % (IoU), jaune 62 %, bleue 43 % ; 46 % des bâtiments en zone officielle sont classés dans la bonne zone. Seconde méthode (`zone_par_batiment`, couleur dominante dans un anneau autour de chaque bâtiment BD TOPO) : la bonne couleur de zone pour 68 % des bâtiments en zone officielle, la bonne zone exacte pour 60 %, précision de 72 % quand une zone est lue, 15 faux positifs sur 27 000 bâtiments hors zone.
-Insuffisant pour répondre : les zonages numérisés ne sont pas utilisés par le site. Pour les plans sans zonage publié, la voie fiable reste la demande des données vectorielles à la DDT (géostandard CNIG).
+Insuffisant pour répondre : la lecture automatique des zones n'est pas utilisée par le site. Pour les plans sans zonage publié, la voie fiable reste la demande des données vectorielles à la DDT (géostandard CNIG).
+
+## Plans de zonage PDF calés sur la carte
+
+`barnier/sig/planches.py`, `scripts/caler_planches.py`, workflow `planches.yml` (20 parts sur GitHub Actions). Pour les plans sans zonage officiel publié, chaque page du plan de zonage PDF est calée sur les limites des parcelles et des bâtiments du cadastre (PCI) des communes du plan, puis redressée en Web Mercator. Le site l'affiche sous le bâtiment, avec un réglage de transparence, pour que l'utilisateur lise la zone lui-même. La planche ne change jamais la réponse.
+
+- Contrôles : part des traits de la carte qui retombent à moins de 2 m d'une limite du cadastre, part des limites du cadastre retrouvées sur la carte, chacune comparée à la même mesure après un décalage volontaire de 150 m. Seuils resserrés après contrôle visuel de 24 planches tirées au hasard : écart médian des traits au plus 1,8 m, échelle d'au moins 0,2 m par pixel.
+- Résultat : 972 pages retenues pour 525 plans, sur 1 542 calées (deux passes). Contrôle visuel de 8 planches de la seconde passe, tirées au hasard : toutes bien calées. Géorisques refuse une partie des téléchargements sous forte charge (712 documents, à reprendre).
+- Images : versions (releases) `planches-NN` du dépôt ; index par plan dans `site/donnees/planches`. Journal page par page : `planches/journal.jsonl`.
+- Limites : les cartes dessinées sur un fond topographique (SCAN 25) ou sans fond cadastral ne se calent pas ; les plans couvrant plus de 40 km ne sont pas traités.
 
 ## Échelle nationale (28 décembre 2026)
 
 - `barnier.national` : recensement GASPAR complet, soit 6 594 PPRN, dont 5 750 approuvés et 798 prescrits (`livrables/couverture_nationale.csv`).
-- `barnier.moisson` : moisson des zonages réglementaires publiés par les DDT (data.gouv.fr → Géo-IDE, open-datara), avec les champs CNIG et COVADIS normalisés. Au total : 300 couches, 178 220 zones, dans un GeoPackage national indexé (`~/barnier_data/zonages_france.gpkg`, à reconstruire avec `scripts/moisson.py`). 17 couches sont refusées par leur serveur.
-- Couverture (`scripts/couverture_zonages.py`) : sur 11 905 communes ayant un plan approuvé (hors RGA), 2 625 disposent d'un zonage officiel, soit 22 %. Les départements à plus de 80 % sont au nombre de 19, et 58 n'ont aucun zonage publié (`livrables/couverture_par_departement.csv`).
+- `barnier.moisson` : moisson des zonages réglementaires publiés par les DDT (data.gouv.fr → Géo-IDE, open-datara), avec les champs CNIG et COVADIS normalisés. Au total : 309 couches, 211 528 zones, dans un GeoPackage national indexé (`~/barnier_data/zonages_france.gpkg`, à reconstruire avec `scripts/moisson.py`). Les couches en échec ont été reprises par pages de 200 objets (`scripts/reprendre_moisson.py`) : 9 récupérées, 8 renvoient toujours des réponses vides.
+- Couverture (`scripts/couverture_zonages.py`) : sur 11 905 communes ayant un plan approuvé (hors RGA), 24,3 % disposent d'un zonage officiel. Les départements à plus de 80 % sont au nombre de 21, et 54 n'ont aucun zonage publié (`livrables/couverture_par_departement.csv`).
 - Test sur une adresse réelle par département (102 cas) : aucune exception, temps médian de 1,3 s. Aucune réponse n'est donnée « sûre » : tant qu'aucune fiche n'est validée, le niveau reste « moyen » ou « à vérifier ».
 - Sans zonage publié, la réponse indique le plan concerné (périmètre PM1 du GPU) et passe en « à vérifier ». Le zonage s'obtient alors par numérisation (`sig/`) ou en le demandant à la DDT.
 - Les identifiants GASPAR des couches ne concordent pas toujours. Le rattachement se fait par identifiant, puis par servitude PM1 au point et famille de risque. S'il reste ambigu, la réponse est marquée « sources en désaccord ».
 
 ## Lecture des règlements
 
-- Pièces : `scripts/recenser_documents.py` relève, pour chacun des 6 594 plans, les pièces publiées sur sa fiche Géorisques. 4 469 plans ont un règlement en ligne, 4 058 un plan de zonage, 589 aucune pièce.
+- Pièces : `scripts/verifier_pieces.py` vérifie chaque lien (24 949 répondent, 270 non) et publie les pièces de chaque plan dans `site/donnees/pieces` ; le site affiche la copie Géorisques quand le lien de règlement publié par la DDT est mort. `scripts/recenser_documents.py` relève, pour chacun des 6 594 plans, les pièces publiées sur sa fiche Géorisques. 4 469 plans ont un règlement en ligne, 4 058 un plan de zonage, 589 aucune pièce.
 - Lecture automatisée (`barnier/lecture.py`, règles uniquement) : 856 règlements publiés par les DDT et 2 785 règlements Géorisques lus, et 2 325 règlements scannés passés en OCR (`scripts/ocr_scans.py`, puis `scripts/ocr_lot.py` lancé en 20 parts par le workflow `ocr.yml`), soit 4 472 plans avec fiches. 100 scans n'ont pas pu être téléchargés (87 liens morts sur Géorisques).
 - Toutes ces fiches sont « à relire ». Tant qu'une fiche n'est pas validée par une personne (`site/relecture.html`), elle ne permet ni de conclure « éligible probable » ni « non éligible » : la réponse reste « à vérifier », avec l'extrait cité et le lien vers la page du règlement.
 
