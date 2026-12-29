@@ -1,0 +1,32 @@
+fiche:
+  id_gaspar: 47DDT20100010
+  code_zone: X-G
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 47DDT20100010 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/47DDT20100010/document/7bdd28fd-c764-4856-90f6-057aa8e2873c
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III Mesures de prévention, de protection et de sauvegarde (p. 0)
+  - TITRE IV Mesures de réduction de la vulnérabilité des biens existants (p. 0)
+  - Titre III Mesures de prévention, de protection et de sauvegarde (p. 0)
+  - Titre IV Mesures sur les biens et activités existants (p. 4)
+  - I 8-1 - Études et travaux de réduction de la vulnérabilité imposés par un PPR
+    (p. 11)
+  - TITRE III MESURES DE PRÉVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 54)
+  - TITRE IV MESURES SUR LES BIENS ET ACTIVITÉS EXISTANTS (p. 0)
+  - IV 2.2 - Dans le cadre de travaux de réhabilitation ou de réfection des bâtiments
+    existants, il est (p. 56)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:38+00:00'

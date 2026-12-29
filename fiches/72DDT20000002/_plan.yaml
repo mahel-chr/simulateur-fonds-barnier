@@ -1,0 +1,80 @@
+fiche:
+  id_gaspar: 72DDT20000002
+  code_zone: '*'
+  prescriptions:
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000002 (14/10/2024)
+      page: 13
+      phrase: l'installationau-dessus de la cote de référence des équipements sensibles
+        (chaudière, production d'eau chaude sanitaire,machinerie ascenseur, VMC, .….),pour
+        les habitations individuelles, en cas d'impossibilité, liée au mode de chauffage
+        et à la hauteur de la crue centennale, de le mettre hors d'eau, elle devra
+        être installée dans la zone la moins vulnérable. Le démontage et le stockage
+        au sec des éléments les plus
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000002 (14/10/2024)
+      page: 13
+      phrase: l'installationau-dessus de la cote de référence des équipements sensibles
+        (chaudière, production d'eau chaude sanitaire,machinerie ascenseur, VMC, .….),pour
+        les habitations individuelles, en cas d'impossibilité, liée au mode de chauffage
+        et à la hauteur de la crue centennale, de le mettre hors d'eau, elle devra
+        être installée dans la zone la moins vulnérable. Le démontage et le stockage
+        au sec des éléments les plus
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000002 (14/10/2024)
+      page: 13
+      phrase: l'installationau-dessus de la cote de référence des équipements sensibles
+        (chaudière, production d'eau chaude sanitaire,machinerie ascenseur, VMC, .….),pour
+        les habitations individuelles, en cas d'impossibilité, liée au mode de chauffage
+        et à la hauteur de la crue centennale, de le mettre hors d'eau, elle devra
+        être installée dans la zone la moins vulnérable. Le démontage et le stockage
+        au sec des éléments les plus
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000002 (14/10/2024)
+      page: 13
+      phrase: l'installationau-dessus de la cote de référence des équipements sensibles
+        (chaudière, production d'eau chaude sanitaire,machinerie ascenseur, VMC, .….),pour
+        les habitations individuelles, en cas d'impossibilité, liée au mode de chauffage
+        et à la hauteur de la crue centennale, de le mettre hors d'eau, elle devra
+        être installée dans la zone la moins vulnérable. Le démontage et le stockage
+        au sec des éléments les plus
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 72DDT20000002 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/72DDT20000002/document/3dbb1b5b-d63c-4bf8-b9ea-232284f56fb6
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5 MESURES DE RÉDUCTION DE LA VULNÉRABILITÉ 13 (p. 0)
+  - 5 MESURES DE RÉDUCTION DE LA VULNÉRABILITÉ (p. 13)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:44+00:00'

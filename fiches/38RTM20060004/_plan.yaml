@@ -1,0 +1,39 @@
+fiche:
+  id_gaspar: 38RTM20060004
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 38RTM20060004 (14/10/2024)
+      page: 36
+      phrase: 'Dans les secteurs indicés rouges (RT) et violets (VT) : x - Sous un
+        délai de 2 ans, vérification et, si nécessaire modification, des conditions
+        de stockage des produits dangereux ou polluants de façon à ce qu’ils ne puissent
+        ni être entraînés ni polluer les eaux. x Pour les autres bâtiments et sous
+        un délai de 2 ans, à remettre à la Préfecture (service en charge de la prévention
+        des risques) et à la mairie : x •'
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 38RTM20060004 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM20060004/document/83800b5f-f405-4778-b2d6-e924e45fb975
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS 31 (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 33)
+  controles: []
+  ecarts:
+  - 'mots-clés d''obligation non retenus par la lecture : [''balisage_piscines'']'
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:13+00:00'

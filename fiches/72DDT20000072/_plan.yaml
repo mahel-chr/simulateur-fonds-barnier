@@ -1,0 +1,89 @@
+fiche:
+  id_gaspar: 72DDT20000072
+  code_zone: '*'
+  prescriptions:
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+      page: 17
+      phrase: La création, sauf impossibilité technique, pour les logements d’un niveau
+        refuge, habitable ou non, permettant la mise en sécurité des personnes en
+        attendant les secours en vue de l’évacuation.
+  - mesure: materiaux_hydrofuges
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+      page: 17
+      phrase: Le remplacement des cloisons intérieures par des cloisons en matériaux
+        hydrofuges.
+  - mesure: mise_hors_eau_equipements
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+      page: 17
+      phrase: L'installation au-dessus de la cote de référence des équipements sensibles
+        (chaudière, production d’eau chaude sanitaire, machinerie ascenseur, VMC...).
+        Pour les habitations
+  - mesure: clapets_anti_retour
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+      page: 18
+      phrase: La mise en place de dispositifs filtrants pour les bouches et conduits
+        de ventilation ou d’aération, d'évacuation, les drains et vides sanitaires
+        situés sous le niveau de la crue centennale. Les pénétrations de ventilations
+        et de canalisations seront rendues étanches. Des dispositions seront prises
+        pour éviter les refoulements depuis les réseaux (vannes manuelles, clapets
+        anti-retours…). (*)
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+      page: 18
+      phrase: L’arrimage des cuves et autres objets flottants. Les cuves devront pouvoir
+        résister, vides, à la pression hydrostatique et être étanches.
+  - mesure: balisage_piscines
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+      page: 18
+      phrase: Le balisage des piscines et excavations.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 72DDT20000072 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/72DDT20000072/document/d83b35d2-4df2-4fdc-a153-bcc8ff325560
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 5 MESURES DE REDUCTION DE LA VULNERABILITE 17 (p. 0)
+  - 5 MESURES DE RÉDUCTION DE LA VULNÉRABILITÉ (p. 17)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:39:55+00:00'

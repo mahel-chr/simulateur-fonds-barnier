@@ -1,0 +1,40 @@
+fiche:
+  id_gaspar: 38RTM19980004
+  code_zone: '*'
+  prescriptions:
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: 2.0
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 38RTM19980004 (14/10/2024)
+      page: 30
+      phrase: sous un délai de 2 ans, vérification et, si nécessaire modification,
+        des conditions de stockage des produits dangereux ou polluants de façon à
+        ce qu’ils ne puissent ni être entraînés ni polluer les eaux x Pour les bâtiments
+        et sous un délai de 2 ans, étude de danger (exposition des personnes) x (cf.
+        fiche-conseil n°8) x et étude de vulnérabilité des constructions x (cf. fiche-conseil
+        n° 9) x à remettre à la
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 38RTM19980004 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/38RTM19980004/document/6af2fa30-3621-4958-81ac-25a313e437dd
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 0)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  - TITRE III MESURES SUR LES BIENS ET ACTIVITES EXISTANTS (p. 29)
+  - TITRE IV MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 0)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:14+00:00'

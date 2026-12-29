@@ -2183,3 +2183,629 @@
 {"id_gaspar": "PPRN-RGA_2025_0463", "uuid": "366328c7-3a46-4eaf-91e0-20b23a3c19fc", "etat": "ok", "obligatoires": []}
 {"id_gaspar": "PPRN-RGA_2025_0473", "uuid": "642c4862-f5da-4e7b-a3aa-8d61202a67e1", "etat": "ok", "obligatoires": []}
 {"id_gaspar": "PPRN-RGA_2025_0483", "uuid": "947efcb3-9058-4102-b371-03bfba97b5e7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "04DDT19940002", "uuid": "f4ca34b3-cd35-4c77-ad16-8c7e3097a0ed", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "06DREAL20130003", "uuid": "812c77f8-6400-4179-b7d1-3987c3568dbe", "etat": "erreur", "erreur": "('Connection broken: IncompleteRead(61966504 bytes read, 23835414 more expected)', IncompleteRead(61966504 bytes read, 23835414 more expected))"}
+{"id_gaspar": "11DDTM20130001", "uuid": "a7eeb1e0-db58-4f25-a8bf-13a2cf782693", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "12DDT20150066", "uuid": "a2224c0c-032a-4d02-9a17-00e3ad964612", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20070005", "uuid": "e8d0dfa2-ec6c-4970-a140-04cdba72440e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "30DDTM20130009", "uuid": "d120bea3-c0bf-473f-9dfd-02cc198f0f74", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130017", "uuid": "c1a9bd5c-0d9e-4981-8018-1b429750b147", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130027", "uuid": "7f06e4b9-708a-4c3f-a010-6b5222264ecf", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130037", "uuid": "916fac76-2e52-4348-bd2f-bfae6c1dc22c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130046", "uuid": "4120b291-d8bf-41fa-bda9-6e8d7ba8b7ed", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130054", "uuid": "abb08c0e-8c33-42b9-a52c-55132134831b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130062", "uuid": "a39efada-9c96-4bd4-9557-6b9318b624a4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130071", "uuid": "b681eca6-ed93-4ab9-abc9-17b0151ada8e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130079", "uuid": "59107247-1926-4df7-8d88-3ef3bb8159de", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130088", "uuid": "34797318-b092-467c-afa0-e39c8a7017d5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130098", "uuid": "89f7969c-428b-4f1c-b5ba-e76675351411", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130113", "uuid": "b9b2a529-50f4-4a76-aeb5-c93b2b536f8b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130127", "uuid": "12d3a1a7-5454-470e-817c-842e771d7e19", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "materiaux_hydrofuges", "mise_hors_eau_electricite", "objets_flottants", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20140004", "uuid": "ec2c1d86-e2ec-491d-af16-822cc81dc271", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140012", "uuid": "7d4fa6dc-88d9-485b-9825-da77755985f6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140020", "uuid": "10e49548-f56b-4555-9990-c22b8850cf8e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140028", "uuid": "be69b395-9d88-46c6-9c0a-0c7cb3d3bfa9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150015", "uuid": "e6df46ef-e57c-40b5-88b8-eb1f9df88380", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20160003", "uuid": "481df489-2a25-4111-b62b-93888dec563c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180006", "uuid": "dfc55a00-aa2e-46c9-9fa0-35354688ce11", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180014", "uuid": "0bbf553d-d3e0-4c75-8d06-351e021dc285", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20200001", "uuid": "281a0675-6e0f-44c5-9542-f7cad82dfbbe", "etat": "ok", "obligatoires": ["batardeaux", "diagnostic_vulnerabilite", "materiaux_hydrofuges", "mise_hors_eau_electricite", "ouvrants_occultation"]}
+{"id_gaspar": "31DDT20150014", "uuid": "8a491cc3-f2b1-410a-a856-fec7de27ffbe", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "clapets_anti_retour", "mise_hors_eau_equipements", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "32DDT20110030", "uuid": "c235c603-911f-4d6e-bef8-be50b63cc1d9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110035", "uuid": "e74a4cbd-bc91-4084-9f54-40d3b1c3565d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110040", "uuid": "5de80470-db0c-497f-812d-e6d016c6c076", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110045", "uuid": "27696edf-5d2d-4880-b100-dc1ef8d30d22", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110049", "uuid": "37be4494-fbef-495d-9ad4-b2748a0d91e0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110054", "uuid": "ff29a331-7a27-402b-afec-c9bb7dbc7a18", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110060", "uuid": "c79d8ba4-451c-4f00-b8d7-e8ca45c7e7c0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110064", "uuid": "0e76f38e-c7eb-4b4a-b74b-687c820fda25", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140536", "uuid": "bfdcfb1a-1634-4ead-bb66-a4d15dcbd4de", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140540", "uuid": "4d0753c8-20f8-44e4-8864-6ff26e62bf59", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140547", "uuid": "ae9a5555-bfd9-4b4b-b32e-a6b6da74a7b7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140553", "uuid": "11125b96-08e4-4526-a56a-3ab5ac830d92", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140559", "uuid": "53af5c52-1f47-49e1-a20b-ae1b508383a8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140563", "uuid": "847fbe14-8363-468c-89da-8da132681c9c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19950002", "uuid": "44b6e2b5-e200-41e5-8113-51986cebe540", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20000003", "uuid": "aebbe745-6a70-4e77-9608-87b6ac450345", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040006", "uuid": "f72b6b1a-11a9-4018-9a3d-b0f88aab64c4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040013", "uuid": "3c154493-18c2-4e4e-9000-60321598eb43", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040022", "uuid": "fd2ab414-2415-4390-9ef0-8f811129cecf", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "b3d87baa-14e5-411a-a38b-eab9629a2a21", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "4856005a-923e-481b-a9bb-04ba4d39e5c7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050018", "uuid": "2f5228b8-7d30-43e3-b092-7d86b5aaac01", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20060012", "uuid": "a1112ea5-1b10-4805-b144-30eca35e81e0", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20100005", "uuid": "48d2a3a8-d5e0-445d-b5b3-1efbbafa4464", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110006", "uuid": "61df8274-6771-46c1-bac2-ca0aa540a05e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20110019", "uuid": "e3716ab9-965e-4805-a9ff-c9c9fc203afd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20110027", "uuid": "f8e4c3fe-e233-485c-a6e6-054cabad22ef", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110036", "uuid": "dff74d02-94d4-4af2-be65-00dec057f36b", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20120135", "uuid": "ce3765ff-e2b2-437b-af3f-3120eed3d02e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120144", "uuid": "9a1c64dc-419f-4cd0-94f1-334882696a5f", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120156", "uuid": "8096d987-1258-4c03-a4d6-22eacaa5b449", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150003", "uuid": "a4b577c3-f1f4-4cd0-ac96-91a484deb2c9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150011", "uuid": "79284a19-c16c-4f0d-a161-cdd688efc8e4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20040028", "uuid": "8b37b17e-7202-41bb-9b5f-63ae71739efd", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "mise_hors_eau_equipements", "zone_refuge"]}
+{"id_gaspar": "38RTM19720008", "uuid": "b699e7b8-53e3-460d-95d2-7d6d6fef022f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19980006", "uuid": "a5a17e97-2817-46e0-b5ef-dfb6b7f0613e", "etat": "ok", "obligatoires": ["produits_polluants"]}
+{"id_gaspar": "47DDT19570003", "uuid": "7e3fec1d-2a9b-45fc-946e-664da6f90693", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19970015", "uuid": "7ad0dc6d-01b2-489b-8d2c-2ad28e5c199a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100018", "uuid": "465a4f11-13d5-4cc5-92ce-d758c79950a7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100046", "uuid": "e9b59465-612d-4492-8926-97a3609c97b6", "etat": "ok", "obligatoires": ["arrimage_cuves", "batardeaux", "mise_hors_eau_electricite", "mise_hors_eau_equipements", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "47DDT20110011", "uuid": "a115dd05-6ea8-4e1c-af65-a7b58e26b5fa", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140007", "uuid": "69c433bb-9ead-45c0-8f01-9702113106eb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140029", "uuid": "42749f90-3a6c-49da-81af-719d567de73d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "54DDT20060006", "uuid": "9ef20ec1-1573-4286-8f48-4366513aa4e9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66DDTM19940002", "uuid": "1cdb66bc-b155-41b8-bd31-7b38e16e1d55", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "67DREAL20120003", "uuid": "c7d56427-b75d-4521-bf23-e9c792a67632", "etat": "ok", "obligatoires": ["diagnostic_vulnerabilite", "zone_refuge"]}
+{"id_gaspar": "PPRN-IF_2025_0001", "uuid": "45170147-cdd0-48f4-9146-f188a064bb97", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-IF_2025_0015", "uuid": "b0281189-9e9f-4bd8-b529-91e8db82ed43", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0127", "uuid": "f69c8752-108e-4585-a7df-802b767bcf20", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0030", "uuid": "07a2ee6d-b76d-47cc-88b3-c82222fd5364", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-Multi_2024_0003", "uuid": "e6b60ac8-1de2-4d23-a535-8bde9c70d47b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "04DDT20060002", "uuid": "b874a70c-e966-4297-9e88-1eb19a948a13", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "09RTM19990009", "uuid": "8ce5f847-f3e4-47dc-af56-2455fd09176d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "16882b19-b2fb-431a-ae61-fbd465c4cb05", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "13DREAL20110021", "uuid": "00f7c203-f160-4a81-89b9-5a296625e4c1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130001", "uuid": "7e62e700-c6db-4ee7-a17f-27b664b8e8b5", "etat": "ok", "obligatoires": ["balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130010", "uuid": "bb7506fe-3106-430c-b76c-4787b60156a5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130019", "uuid": "9dc65f36-8813-483e-925c-35e0ce74cd2c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130028", "uuid": "c5be93cd-121f-4dc8-833a-4df377b05325", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130038", "uuid": "0267d655-ac82-4bb0-8fdc-d5fbcaf10a8d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130047", "uuid": "8fe3f45c-e5c9-4eb5-94ee-55cfc6e3e494", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130055", "uuid": "3ff049bd-63d0-4e6b-8dc8-18c179bcbc10", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130063", "uuid": "e8071882-2435-4b05-9407-040dca887ceb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130072", "uuid": "6f2af582-ba31-4c46-b5b2-c025fc36561b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130080", "uuid": "71f89926-ec11-4813-a673-74c5e9eaed8c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130090", "uuid": "7f80c159-2dc6-400a-8b65-79c42a76a3e7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130099", "uuid": "7ff6035a-cbdc-4d67-ab6c-deea302d8f96", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130116", "uuid": "3a26dbd7-760b-48cc-89b4-a92e8eab14f7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130129", "uuid": "f3cee5f8-ef9e-44c6-945b-684d8620c570", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140005", "uuid": "cfa824de-f343-4739-8a16-bfafd2bd01cc", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140013", "uuid": "1dc5a2fe-a725-4265-b818-c74a92a34e65", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140021", "uuid": "0c09ab53-ac18-42d8-8bf4-9ba20ca8c80d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140029", "uuid": "e1b87942-98e2-4701-98f7-7d1ccb2c01f8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150016", "uuid": "fec75818-0e72-45f1-ab48-7cffcbdc826c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20160004", "uuid": "3789d27f-ba19-4964-9076-fdb1aad2a653", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180007", "uuid": "21daaf4d-c053-4e85-881f-1e9c52e3062c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180025", "uuid": "646a17e2-c367-45f9-9401-ea866e268ce6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20200005", "uuid": "96f1e935-5ffc-42e6-9318-9011ef653267", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110027", "uuid": "e3919751-32c1-4038-b974-7a4194ca01f2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110031", "uuid": "4a286705-4a19-44e3-8932-51b56a71f260", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110036", "uuid": "a10b3549-dfdc-4305-a242-2f15d445dbdf", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110042", "uuid": "3eeee203-d294-489b-8df5-16492b30aa76", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110046", "uuid": "185ff8a5-e7d8-44f7-918f-728c0f851523", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110050", "uuid": "b7547322-fa4b-4e76-9635-6b40fa72d587", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110055", "uuid": "3babdc3c-55f6-4457-a72b-22786307e84b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110061", "uuid": "5acd51a2-c920-42f3-b574-8cf1320cf8df", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140533", "uuid": "44b197ab-f4ab-4399-8f8c-d42ac059802a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140537", "uuid": "3fbfd704-1324-4aa4-bc09-8bde3b9875a7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140542", "uuid": "1e00d384-42e2-4c91-93bb-e23931c34398", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140548", "uuid": "570c57e3-c7ab-4444-8054-b4fce21c7cea", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140554", "uuid": "5c834f60-dce1-407d-9a28-50e9c4fc7aed", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140559", "uuid": "498ac254-22c7-4262-8e9b-0a29d703594e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140563", "uuid": "33cf0b08-11ae-4797-bf76-caab6e269f6e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19960002", "uuid": "48e63bc1-4408-4109-8763-1ecd6705d848", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20000005", "uuid": "18ea5b3b-5ccb-4dac-90cc-0985462a4196", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040006", "uuid": "0ca0d1a6-9905-46fa-820a-8c66c92af9db", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040014", "uuid": "62444c3e-d0d7-4b3e-9048-8d6ac09ec4a1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040023", "uuid": "6a226562-2dd6-4e7f-8447-35950f6e379a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "f5e151ea-50f2-4d36-80ad-7b99ccbd955e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "de9a6edf-b485-43c2-a053-50ed5094e8ab", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060004", "uuid": "37d37f05-791c-42da-b7e6-377b8d1a9883", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20070002", "uuid": "72c268b1-00fc-47f9-8252-0d471bd49d8e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20100006", "uuid": "a06942e6-f68f-45a1-857f-ee0dee4a84fc", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110007", "uuid": "b9ce8445-05d5-4831-a8e1-d03e607e6bfa", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110020", "uuid": "b5f69f9f-0c67-4420-80aa-60e9e2c4fdee", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110028", "uuid": "3a232379-b7d4-478b-81b5-22190a226b3c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110037", "uuid": "983f2617-81a9-4435-80f5-9530af2f35ae", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20120136", "uuid": "3e36d11a-a5e4-4369-b870-b02655687807", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120146", "uuid": "9a86ccf5-c828-4718-bfb5-76115f0c66b0", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120158", "uuid": "f59881df-764f-4006-a827-5c71ef7f81d5", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20150004", "uuid": "f5bcb333-63bf-49ce-9d88-4c3516b3065d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150013", "uuid": "cd3df69e-c8a9-4be7-aa36-8da87e14fdc4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20050002", "uuid": "e4574f0f-f96a-42f0-b96e-15e8f7e90607", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19730001", "uuid": "075a5709-9b10-4ec1-82ad-2e395530f58b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM20030003", "uuid": "fa56a989-0c4c-425b-9bab-7f1208f4569a", "etat": "ok", "obligatoires": ["arrimage_cuves"]}
+{"id_gaspar": "47DDT19570005", "uuid": "ddde0177-2def-4620-97cf-bf21e5fc5745", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19970017", "uuid": "1677dc5b-de74-41a4-888d-ae5405f39b7e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100019", "uuid": "0950af02-c1ca-49ab-89a2-dc19520f9eb4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110001", "uuid": "e32a9a41-c851-4232-9e7d-49b348b1322d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110012", "uuid": "8c360212-e123-46df-b5e6-d55c84567d5f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140008", "uuid": "2cf65c3a-b3b1-4a39-8a4b-097edcbd464c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140030", "uuid": "73113890-9ea1-4bea-9095-7012bd5d3419", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "57DDT20180001", "uuid": "5fe965e9-ea3e-4493-b561-fa2f16c4cd9a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66DDTM19960005", "uuid": "d84640b8-d839-491c-8594-2800412505d1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "69SNRS20030026", "uuid": "4e6eddd2-505c-4ad9-b175-487f1ac684da", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-IF_2025_0004", "uuid": "06660846-ce72-46e4-a405-c7da6f71204b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2022_0024", "uuid": "42d7639f-be6c-403e-aa25-5a8c53a7b6c8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "objets_flottants", "zone_refuge"]}
+{"id_gaspar": "PPRN-I_2023_0128", "uuid": "aaf66c4b-4d24-4981-9fae-2b93b3b05c04", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0031", "uuid": "be5748e1-d054-4b66-9afc-b98a3403f8c4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-S_2025_0002", "uuid": "96f047ed-b1dd-4519-83b0-d1607ad3c529", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "04DDT20060002", "uuid": "c30567de-f116-4d8e-b5e8-765110b95696", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "09RTM20010115", "uuid": "f9f3145c-3f57-43fa-9855-fe3b782595ee", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "269c45b4-6a31-45b2-8af1-784cd4c9b390", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "21DDT20010009", "uuid": "11fb69d3-31ff-4564-8f48-cf66f2668780", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130002", "uuid": "0ae18e0e-21d7-490a-be28-25014650c0d6", "etat": "ok", "obligatoires": ["balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130011", "uuid": "e1f85ae9-3dff-435c-b4be-86626e64132c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130020", "uuid": "71550638-5582-4bd8-94c5-73379801740c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130029", "uuid": "7a3f1fc9-9315-4122-8437-55f64fd3acd7", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130039", "uuid": "2b5b27b3-927f-4f04-9cd7-3a08d6ffe285", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130048", "uuid": "36c4c8fd-e691-42ef-9405-d5b0d6b7da0f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130056", "uuid": "c8b58bb7-0e2a-419e-a622-316e72461132", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130064", "uuid": "1fb21415-9b49-46d6-9529-d10415f48422", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130073", "uuid": "6a93f6a6-b423-4e31-b5ec-44ecfaec6561", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130081", "uuid": "eb83c387-e744-49bd-8585-e9ced61bd0f7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130091", "uuid": "65d0c0cb-2699-4c9f-9628-e032f33e2a4b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130100", "uuid": "7de92da2-ff0e-44d3-a1f7-261ec9567640", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130117", "uuid": "a6346c2e-caa5-4527-a1fb-72f44a5916f6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130132", "uuid": "9354caf1-26ef-4638-8d49-a6d9e57fe670", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140006", "uuid": "8831defd-1f6b-4b16-8d36-27939ebfa591", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140014", "uuid": "08a69c4d-aa50-40fc-9089-548d35f40945", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140022", "uuid": "be037aa9-6c3d-4926-b61f-58d673cb485d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140030", "uuid": "6d7e1ac6-eaaf-4f4d-9438-d4b8bef194cd", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "materiaux_hydrofuges", "mise_hors_eau_electricite", "objets_flottants", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20150017", "uuid": "5d1ed77a-c0ab-428c-bccd-c7055d5d96dd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20170002", "uuid": "244ec3a0-81bd-4845-948f-42a6ffb74add", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180008", "uuid": "9f6f917a-4b7a-4c45-b7c3-1798cd7e916f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180026", "uuid": "3f7e3932-3534-40e4-81b7-5b2faf5143d8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20200005", "uuid": "501b3146-7c7d-43d9-b2ef-686687d60e3f", "etat": "ok", "obligatoires": ["batardeaux", "diagnostic_vulnerabilite", "materiaux_hydrofuges", "mise_hors_eau_electricite", "ouvrants_occultation"]}
+{"id_gaspar": "32DDT20110027", "uuid": "b3f10261-9be3-4463-9aa6-6d8d18f16c42", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110031", "uuid": "5793cd3b-505c-43a4-b6a8-22d955d07f92", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110036", "uuid": "9fa6f498-1ea2-4023-9480-ddd0b4e2800d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110042", "uuid": "3f8251d9-a724-469b-83c6-9f10bdc24350", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110046", "uuid": "708ca003-0cf9-43b0-839c-ee4595571613", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110050", "uuid": "0d38a2ce-14e2-4921-b619-5d21759f1356", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110055", "uuid": "83756455-ad9d-4068-9ee5-4566fefb2020", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110061", "uuid": "fd60b51f-d1bd-406d-9a08-b8d4df861ae4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140533", "uuid": "b1c5981c-0161-4c30-8e95-8313883925b1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140537", "uuid": "c2fd6ab5-2df1-4da2-a9eb-52b96ab2f5f0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140542", "uuid": "ed7d0e9c-68a2-4175-80f4-28821f28d003", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140549", "uuid": "21922550-e0fe-41eb-960e-7dbf75ccae44", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140554", "uuid": "97de2d0b-7618-4508-b991-65d9a2b6e210", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140560", "uuid": "211addd2-f1e8-4f03-ad02-c0d45d718ba1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140564", "uuid": "0f6550f6-1bb2-44c3-bebc-e545de783937", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19970004", "uuid": "bae7c4b5-5526-4e44-aa7e-f84373d2adbf", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20020002", "uuid": "24ef3549-77fe-42e4-96ec-fb8c2f398231", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040006", "uuid": "b304a87c-f6c0-4a8e-ac86-7d228db8df9d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040015", "uuid": "af7bb3aa-8402-413c-b422-67f870120e40", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040025", "uuid": "4f746cbe-a474-4275-8825-2f08ae6aa45d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "407a92ac-8b8b-459e-9dd4-1bd2509d0c24", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "72dde31d-aa27-4621-ae31-e77196aa1afa", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060005", "uuid": "3fa41560-6a18-48eb-83d2-ab6b96bfbc49", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20080002", "uuid": "de68a871-a539-416f-a849-0b1db324473f", "etat": "ok", "obligatoires": ["arrimage_cuves"]}
+{"id_gaspar": "34DDTM20100007", "uuid": "f3ac66c3-2e11-41b7-ab1d-fdabf86170c1", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110011", "uuid": "b142137b-3548-4e9d-8f3d-cdbe3ff2744c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110021", "uuid": "5a76c41d-b572-4f98-8139-5eed8bbe4d23", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110030", "uuid": "cb2bfd58-e0d7-4bcf-8d2b-34d0fe6db0a6", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120129", "uuid": "9fb2c9d9-e321-4dc0-93ab-222bef3abf14", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120137", "uuid": "3cecc6e5-ea2e-4d4f-92cd-c54487c09102", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120147", "uuid": "571e2439-641f-4527-823c-e8367ff0ab59", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120159", "uuid": "ed90dda3-5197-4610-b946-3f3ee5ad0ef6", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20150005", "uuid": "d35afe01-68f7-4ebe-927a-05eab59899fa", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20160001", "uuid": "147cd7c0-f89d-4271-be62-cf8fe0e10ff5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20050009", "uuid": "6d5b12fe-35f2-4abc-b4ff-f638d8ba29f2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19760004", "uuid": "91b727f8-fbcd-479f-82ec-f5899d094a04", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM20060004", "uuid": "83800b5f-f405-4778-b2d6-e924e45fb975", "etat": "ok", "obligatoires": ["produits_polluants"]}
+{"id_gaspar": "47DDT19570007", "uuid": "18c51f84-d19b-4bd9-9eb3-ae04498adbf4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100010", "uuid": "7bdd28fd-c764-4856-90f6-057aa8e2873c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100022", "uuid": "bee53e19-f849-4426-b561-21b383ab86fe", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110002", "uuid": "6d2d6f85-8311-4ef2-8391-7e2b12a0f945", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110015", "uuid": "4cd38298-baaf-4558-b2b2-81e79046b4a4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140012", "uuid": "fcdf4317-ad68-42db-96b9-69eca7c25919", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140031", "uuid": "5ff41d47-34d5-4157-ba9c-5d816c84c71e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "57DDT20200002", "uuid": "45b40c63-ebf1-458e-8010-533db1e93877", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66DDTM19990003", "uuid": "058da993-fb60-470d-b414-1043a57ab685", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "72DDT19960002", "uuid": "9cff44f4-2953-471b-b632-b5ae9eb773a5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-IF_2025_0005", "uuid": "3b68a5c7-2e12-4365-b7a5-6e26f39cffb8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0077", "uuid": "9dcbcc40-2067-4828-8cbb-4a9ff79a35c0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0130", "uuid": "1f0a9484-2be0-4b1b-8755-46277f8ac71f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0032", "uuid": "015bd8d7-4f7f-46fb-98bb-01ee8953cf85", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "04DDT20090013", "uuid": "c2df51cc-83da-40c0-b047-d14767e12e1c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM19490007", "uuid": "280f7917-7504-42a1-b8d5-61027a2b6943", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "31d5986f-8565-416f-a8bc-3d6a96029562", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20050032", "uuid": "982287cd-a303-4c6e-9833-9f2125d24794", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "30DDTM20130003", "uuid": "41b80444-c0b5-435c-aa28-edb6a04ea3b3", "etat": "ok", "obligatoires": ["balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130012", "uuid": "db7f2e9e-ab4d-46a5-a7a1-6ec4e17a116c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130021", "uuid": "6204df2b-7374-4d9c-ae1d-3b201cbc0f26", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130031", "uuid": "f67c484c-c6d6-445a-8fe0-919a726d10c6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130040", "uuid": "7540dbac-2228-4eb4-8052-13dab04f4c2f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130049", "uuid": "4d369283-b1f2-4995-ab3a-b8f17498ee36", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130057", "uuid": "3a3a9d9d-d803-44a3-a024-04446003d668", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130065", "uuid": "ebc882bb-fd78-4105-b1d2-0e71e58298ed", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130074", "uuid": "b34c3b57-4a9e-4241-bc55-e1cb13a0285d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130083", "uuid": "5c8272a1-2e63-4bcf-abc2-a8cecb1dde03", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130092", "uuid": "51b409f8-9d7b-4e93-af69-1e162cfe1bd4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130101", "uuid": "5936fa19-5f9c-4e2b-bc08-a05bffdae639", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130118", "uuid": "9f4d010f-1587-44ba-911e-a2fffcdc5705", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130139", "uuid": "697931b6-b48d-4dd6-9bb6-9c44518a29b5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140007", "uuid": "9ff80280-5812-4dad-ae69-66ee035c6294", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140015", "uuid": "e804ad26-02ab-4252-a894-8e5e0cbc3fad", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140023", "uuid": "fde195df-d985-489d-9718-e365425c2268", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140031", "uuid": "b79928e2-7d9a-4834-aac5-27eb88b0e316", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150018", "uuid": "d86bf965-7a54-4b44-9f86-50dc6e20131f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180001", "uuid": "9af1d7a6-c52d-40a7-b1ad-47c45fa00126", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180009", "uuid": "d5c8f2a3-cb96-4803-90f3-d41cd675cc02", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180027", "uuid": "16b420e1-9b98-43f2-be46-162760ca2230", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20200007", "uuid": "03ddc659-3306-458f-a4da-8f5eaf9dfcd9", "etat": "ok", "obligatoires": ["batardeaux", "diagnostic_vulnerabilite", "materiaux_hydrofuges", "mise_hors_eau_electricite", "ouvrants_occultation"]}
+{"id_gaspar": "32DDT20110028", "uuid": "3404b24e-403e-449f-ad6d-edf6a4cc98f4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110032", "uuid": "a6a49ca4-f1bc-4a03-9848-5351aadc28b3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110038", "uuid": "013eab9c-1be3-4e43-9598-d8a61a05955c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110043", "uuid": "c436a837-5862-465f-8f30-81600dcf73d4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110047", "uuid": "ca60db88-8626-49b2-b2dc-2fee2c37421e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110051", "uuid": "c1a4cd30-5041-4e7f-958a-bc9931b63e1b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110056", "uuid": "1ea9e7f9-d365-48d5-b46c-6c065a6a4c55", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110062", "uuid": "b027b4c6-52d0-4ae9-8e8a-49ba682d6aa8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140534", "uuid": "2e1e60e2-1683-4224-b07b-34544fd72e38", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140538", "uuid": "568dd008-0283-4a52-8203-09db4957dcc8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140543", "uuid": "1e954ef8-4788-4786-958f-c9bbcfb6cf00", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140549", "uuid": "4e224934-3adb-4e67-bd7c-f2b9e5e2652c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140555", "uuid": "f1635ea4-add3-4eee-a1a9-e4c85c197c4b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140560", "uuid": "62a54af4-62b0-42cf-9dc1-530ad442a552", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140564", "uuid": "c5edbef4-cd36-4df2-8306-a5cd7ea53def", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19970007", "uuid": "650bdb09-f078-4c4c-8b7c-886f18849c17", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040003", "uuid": "cac8cf1e-701a-464f-aac7-c770baffa41d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040007", "uuid": "48498cf1-6aae-47c3-b51c-f811e8027bd4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040016", "uuid": "55207b7f-1e0a-4281-9755-5374488d6f9b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040026", "uuid": "8d572ef9-8459-4bdd-b309-17a675178fbd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "5e50179d-1157-4447-9c22-f0f5e97096ac", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "3239d0e7-5630-44a8-ab9a-8bc07a5e7477", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060006", "uuid": "5392fe21-6349-4b87-8ad4-fca43f382a02", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20080004", "uuid": "c2387435-e58a-4e5f-82e6-56fda6c07548", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20100008", "uuid": "e369b180-1b97-4d1e-95ac-713be2fd9cf8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110012", "uuid": "cdc0a11b-f637-4f0c-9987-9167f409bd23", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110022", "uuid": "e005d683-f646-44bd-9dbe-1fa27c1c7ea8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110031", "uuid": "3fb20044-ca4c-4a5c-9d12-3b91a59707fa", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120130", "uuid": "0763e3f9-c4fe-4678-8bac-c5a99946ad21", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120138", "uuid": "ce2f31f1-3feb-4c25-a5de-9d16ee60b00e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120148", "uuid": "fbadc5e5-0fe7-4794-a6b4-5dd07c206ce2", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120160", "uuid": "c2784cf3-ff1f-4068-8855-964c834dd3c8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20150006", "uuid": "73dff73c-1631-42af-9e0d-8621ddd32892", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20160002", "uuid": "13beba2c-8fcb-4005-911c-726640630f6f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20060009", "uuid": "e80aeae5-c1cd-4548-8c15-b6b3b2980566", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19760019", "uuid": "316f2853-8e52-429b-9185-45275ff65bc0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "42DDT20090006", "uuid": "49d6a19d-a707-460c-90ab-fc3229e05f39", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19570010", "uuid": "8f70044d-9f51-400d-82a2-fedcdeabf07a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100012", "uuid": "0dae8585-1b8b-489c-80db-ad8544cf9c65", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100023", "uuid": "05859a6e-c673-49e6-86b0-6f2aeb203c0a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110003", "uuid": "78a92c54-67e0-4959-b769-54f70e23c35c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110016", "uuid": "36d59e2a-f162-4817-83a5-7eac84e6e715", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140013", "uuid": "a1f97e0a-9dab-464e-aecc-446022c313cb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140032", "uuid": "9f212644-f4ec-47af-ac69-0e9ac95fec1a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "62DDTM20010159", "uuid": "8db664a8-1e55-41c1-96b1-aaf4a24f184f", "etat": "ok", "obligatoires": ["batardeaux", "clapets_anti_retour", "ouvrants_occultation"]}
+{"id_gaspar": "66RTM19890087", "uuid": "d01a85a4-d4e4-49d9-9166-56fc737a9581", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "72DDT19980006", "uuid": "31a26492-ff09-42de-8d50-dd3c0baf9800", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-IF_2025_0008", "uuid": "1608e5f9-9048-4478-b393-d60893a0402c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0078", "uuid": "44e0ec67-1750-49a1-be0d-8f8e2e674060", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0131", "uuid": "cc0757b1-37e2-4917-ba84-3f5e1b1463cb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0033", "uuid": "4e71d336-6b81-4895-9f3b-249b0f0b7ae3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "04DDT20090018", "uuid": "f7373270-a37f-4bbd-a90e-f1a557c8b506", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "fd37c7c5-335e-48c7-ada2-2e2a3de1f893", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "aff42fa4-11ae-48ab-99aa-e43edc05c429", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20050033", "uuid": "09d1bcf1-364c-4e84-b520-ae4a3a31e8b7", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "30DDTM20130004", "uuid": "e0740753-5212-4bcf-a490-23fb78e4a2b4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130013", "uuid": "a7a96ca8-988e-481d-9cee-2ec9e8b35be6", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130022", "uuid": "c3c7f654-1a0d-4577-992a-f28b5cdc13ea", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130033", "uuid": "a36c92f3-ef32-470d-8e44-6c9420cc7895", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130042", "uuid": "eeb62068-cd7e-4078-9ec9-82b0b3b7a199", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130050", "uuid": "b05d6373-e983-48b3-a12b-722329e5b37d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130058", "uuid": "f28b2dd3-dfb1-42c1-96c4-1e360bed385c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130066", "uuid": "bfa5975b-923b-4c79-a125-83f744c02881", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130075", "uuid": "61700463-dfaf-49cd-80a3-3954308f4967", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130084", "uuid": "6740bef8-1234-4ca9-88b4-f403e8328541", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130093", "uuid": "5bc29337-f1f0-4c53-9d2e-49da7250cabb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130102", "uuid": "295bb6da-8405-48fd-a110-491fd4fb5f36", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130119", "uuid": "2c843bd3-3929-4c31-b242-75580803e19b", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130141", "uuid": "3154ac34-9f1b-48e2-a95e-e1760115efe1", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "materiaux_hydrofuges", "mise_hors_eau_electricite", "objets_flottants", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20140008", "uuid": "4f47435a-30e5-4f7a-9658-388ce2474c48", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140016", "uuid": "c56ffcd0-2765-440d-a951-1c7b40bdeec5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140024", "uuid": "d6e38869-9a57-4221-b4c3-ea26b11c8c46", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150011", "uuid": "2ddfa7c6-54eb-4c8a-8459-628672ec1fd9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150019", "uuid": "5bc7f2e1-328c-4afb-93b2-cee88d71d34b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180002", "uuid": "4553fa5d-1707-46cf-8d76-0ba6aaf7c8f4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180010", "uuid": "8c25eb2a-4f2d-439e-acea-e9182883d1da", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180028", "uuid": "984af110-f612-4dd5-91dc-dcde4e563a0b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20200008", "uuid": "78888c85-ba47-429d-ba59-378784c1f4a6", "etat": "ok", "obligatoires": ["batardeaux", "diagnostic_vulnerabilite", "materiaux_hydrofuges", "mise_hors_eau_electricite", "ouvrants_occultation"]}
+{"id_gaspar": "32DDT20110028", "uuid": "a0015aac-7bf3-4fda-864b-12db9a9dd1dd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110032", "uuid": "b5895dc5-402a-4624-bf54-90ab8db8df1b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110038", "uuid": "7a163e2b-5a3e-4c06-9da4-a3409fab5706", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110043", "uuid": "444879fb-dcf0-4da9-abb8-c173e6caab03", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110047", "uuid": "562f210b-ba00-461e-87a5-8713455410d7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110051", "uuid": "f6339e6e-e84f-4ba9-978c-a8eb409957d8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110056", "uuid": "3e91ca6f-3ecb-4c03-b06d-0ff1d4e2e039", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110062", "uuid": "87dfbf7a-9e42-45d1-b622-d792d3fd6b83", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140534", "uuid": "f33ae135-7775-461b-badb-ed2a40deb7f7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140538", "uuid": "4f1a7015-1dad-4a12-9af0-d2081ec9ac2d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140543", "uuid": "4fcef9a1-39bb-47d8-9fc8-0a4269794c93", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140551", "uuid": "8d34fb2b-3cf7-43d2-8d5e-12f3a20226da", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140556", "uuid": "0b43caa6-1fea-4e45-8f51-904c8b747031", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140561", "uuid": "839e8cb7-63ca-4566-87ce-4f92aa4df7b8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20160016", "uuid": "cf6a0622-e63a-479f-90be-7f3e3c8debdd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19970010", "uuid": "db04421f-d47d-47d5-89ed-5c1de6e8d272", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040004", "uuid": "d6300519-f5cb-44f5-b23d-0b08dfbc17d5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040009", "uuid": "5edd8851-8042-492f-be98-310cbd063258", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040017", "uuid": "b3a6c250-078b-416f-ae70-3b75a760ecb7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040027", "uuid": "c14338a5-a2c7-48e6-bcdd-d7fcdcfa8169", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "3b334f52-26be-4658-a21e-d2855dedfbe4", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "9855dfee-ba18-491c-aeb1-a7c218f194ae", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060007", "uuid": "8714ebd5-7e72-4ff2-a04a-b1ba23636cd8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20100001", "uuid": "08a49953-35ec-48e6-bc59-790347cd0691", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110002", "uuid": "54a27123-cfeb-40ae-a9f8-2446e7866c95", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110013", "uuid": "7010fa67-4670-42a6-99cb-701bd299d52b", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110023", "uuid": "8e97bf14-4d4f-4ad1-bc15-88a3dee6fcfa", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110032", "uuid": "a2b2d742-e81b-40f2-abda-922b327cce0d", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20120131", "uuid": "62abe374-bb66-4832-9a45-351a76c2dd4d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120139", "uuid": "d0939518-795f-41fb-a6b7-669114e8b35b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120149", "uuid": "ec4f2e25-3952-42a1-afa1-09dff313ae24", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20130001", "uuid": "66133da0-1e9e-4e03-9794-fa46da5f632d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150007", "uuid": "f7ba1e99-2244-41df-bca3-e5e335555dad", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20180001", "uuid": "f2ff2e66-fb5d-4d98-9540-cbcf7f5ffbe2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20060012", "uuid": "d2cf317d-a775-47e4-ac22-1a1da482c41d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19780007", "uuid": "8a33c767-d604-401f-9377-2b1d635db8f0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "42DDT20100003", "uuid": "32ec9af2-953d-435b-ae0d-300f1fa3d7fe", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19900003", "uuid": "5f6749ac-16ee-41e0-839a-7734da34ebeb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100013", "uuid": "7161ed51-1c3b-4421-8e8f-1083638f6355", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100029", "uuid": "56c4a15a-00bf-4fea-8214-a3718494973d", "etat": "ok", "obligatoires": ["arrimage_cuves", "batardeaux", "mise_hors_eau_electricite", "mise_hors_eau_equipements", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "47DDT20110005", "uuid": "0f5fddc1-236e-4022-a024-f7f593f87fd5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110024", "uuid": "ea1e7834-4fcf-4640-9fb2-10ec5c3847cd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140015", "uuid": "12088c75-6b2c-49fb-82b6-ae2465ecb0a0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140033", "uuid": "1a649f00-1e9f-48e8-85d6-55e9d063be99", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "64DDTM20120010", "uuid": "46a75a9d-930a-4b41-abd1-7d0e31769a17", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66RTM19890108", "uuid": "1d312983-8311-46dd-93b4-b24536c8117e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "72DDT20000002", "uuid": "3dbb1b5b-d63c-4bf8-b9ea-232284f56fb6", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "clapets_anti_retour", "mise_hors_eau_equipements"]}
+{"id_gaspar": "PPRN-IF_2025_0011", "uuid": "0e7fddf4-f876-4316-8803-50582adc3479", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0100", "uuid": "a65be6bc-ed24-4e9e-a305-c726bbe53217", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0132", "uuid": "3b0141db-071a-4e51-81cf-94f948cd06b7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0035", "uuid": "26856749-d655-49f7-927d-bcd491da7d0a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "04DDT20150013", "uuid": "dde15b28-e3e6-407f-826c-921db937d50e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "c1125d81-2316-4c19-bfe1-212ff45241b4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "e7bf9a75-6433-4898-9ffc-38bea6dabb1d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20070002", "uuid": "910ce9fa-5607-41d8-9b1c-a3c828f5478d", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "30DDTM20130005", "uuid": "662a17a0-c9db-4ebf-a4ea-e90dd1b370af", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130014", "uuid": "b75b7f2c-47d0-4f01-bbd2-8ad451eba6d8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130023", "uuid": "a1d51759-7862-4bdc-aed1-3ee7a07091d9", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130034", "uuid": "ea4b76e8-9154-46e6-adc0-1fc00d03e998", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130043", "uuid": "c75c4b4b-a229-4dce-829b-342f3cacc2c1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130051", "uuid": "ee32fe93-cfbd-4726-9d42-a9f6734949d1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130059", "uuid": "7fbd263b-47b9-49ad-ad24-807e8ba5cc7e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130067", "uuid": "ecbe94a8-09fd-4ce7-9766-a88a1cfac07f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130076", "uuid": "d427c93f-3269-4a7e-b878-fa8b97b2113d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130085", "uuid": "cad5ad94-56c6-4e06-8819-53d6d2720ea5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130094", "uuid": "d7593b78-f63d-41dd-8c4b-f73386cbdf46", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130103", "uuid": "1c08f491-21dd-4634-b646-27b99cba6446", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130120", "uuid": "3a346749-fc27-4214-8d98-1d63d623b764", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140001", "uuid": "5027776e-c91c-401c-86ea-499deaa4739a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140009", "uuid": "bc94f918-eb80-475a-b8dd-24f52b61e9c2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140017", "uuid": "c94d8d05-222f-406f-b70d-18d8c78309bd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140025", "uuid": "94c91285-0d40-4c6e-980f-263a851ec69b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150012", "uuid": "f378fdb5-087f-4a04-8c41-3106c9989d58", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150020", "uuid": "2b8fee33-7be8-45cb-a619-9a64c0adc8bf", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180003", "uuid": "05085000-83a0-4c7a-ae08-740064ad515a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180011", "uuid": "6be5e0b5-199f-4563-a94b-49fac0e80f0a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180029", "uuid": "ea5b5a05-aac3-4e0d-9fe4-d162630736f8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "31DDT20060017", "uuid": "536f938c-fd51-49be-bcfa-4e11135b8ffc", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110029", "uuid": "64ebf7c5-2da9-4e88-a846-4a57547b2e2f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110033", "uuid": "5269b086-2f0f-4430-9e12-c352926890eb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110039", "uuid": "417bc153-eebe-46ff-ac07-1d715a0a8924", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110044", "uuid": "99af97ab-2ab6-485b-8c83-b805438c1d29", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110048", "uuid": "930990e6-2a3d-423f-a18f-9203a5899ec3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110052", "uuid": "4c38c8c9-c4e8-4e85-b768-5a9f8740dd2c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110057", "uuid": "ba0dd0d8-6bbf-40aa-b4af-196be716f5bb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110063", "uuid": "32c76d31-9c57-44e1-a394-af34ca7099e7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140535", "uuid": "c3de319b-5334-4884-a62e-754ac6e08dbd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140539", "uuid": "0e5c597b-df84-4e2c-ad27-bb4de55dbedd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140544", "uuid": "45b4a7fc-1d4c-41be-9702-2ba84f3df736", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140551", "uuid": "01ad8184-8561-4f03-9f3f-e59ffa0c8e13", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140557", "uuid": "3b1a1849-5f62-4826-b627-4074e4710459", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140561", "uuid": "cb6408f0-fb32-44a4-b808-4a8d569116fc", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20160016", "uuid": "0d914a9d-9302-40b4-969d-6673621055af", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19990002", "uuid": "9b0f53db-59fc-44d9-a5a7-1c8ee0dd6766", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040005", "uuid": "323a6df0-8b46-4925-ba61-5b786b54b604", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040010", "uuid": "2ae6e51d-0f0e-46b8-a510-60d2372848d0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040018", "uuid": "75e64a8d-5896-450c-8fe0-c7230f5173c0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050003", "uuid": "13a907fc-5b5d-49b2-86e0-8638aa0758b4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "8a9f8111-ce02-4bd1-a750-dc5a0fab88b1", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "4a94df99-0f67-45bc-8b10-1f976fc5f95b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060009", "uuid": "42f14523-264a-44fb-bf81-bb84ffd98acd", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20100002", "uuid": "eaa54074-ea27-49e2-8b49-13f020563d6a", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110002", "uuid": "1f6b54df-5fa3-48cb-80b2-6e7bb69500be", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110014", "uuid": "90da7627-55f6-4836-917f-30074d1f4b90", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110024", "uuid": "65818365-e38b-4437-97d8-acdf531e16f0", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110033", "uuid": "c12452fa-85fa-42da-a240-b8e516049586", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20120131", "uuid": "b6d63fb9-b254-4a53-9537-ea05fa34570e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120140", "uuid": "b0bef12e-44ff-4e5b-97d1-7d58a9bc9dc8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120152", "uuid": "840b189f-f0ef-4bc2-81cf-11ffb79ecb13", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20140002", "uuid": "3135e961-51a5-430c-9b57-9e9cb2c98882", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150008", "uuid": "74c5367c-8080-4ade-9f17-3243ca77ff49", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20200002", "uuid": "8e87ee99-e15a-46f7-934b-4bfdb4cc3e69", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20090005", "uuid": "aa7d10ae-6d34-4fcf-b29f-abbebe97af40", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19780008", "uuid": "644e2682-c94a-47d6-b738-3cd88d7636dd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "43DDT19980002", "uuid": "0a53e879-a18c-43ed-bbfb-626f47c65440", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19900015", "uuid": "f8fae04f-9751-41ab-a155-d391899b8835", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100014", "uuid": "d9063b65-de2b-40a8-b629-419000aced8e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100032", "uuid": "2ba7432c-471d-498d-8164-fdb696615f65", "etat": "ok", "obligatoires": ["arrimage_cuves", "batardeaux", "mise_hors_eau_electricite", "mise_hors_eau_equipements", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "47DDT20110006", "uuid": "d34b1fd1-332f-45b1-8075-cad96b93abbe", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20110025", "uuid": "b60debdd-8d06-4e80-86a6-17cf0b69c5a2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140024", "uuid": "38cf3786-63a2-4d31-aa80-de981eeabf33", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140039", "uuid": "03d40ab7-c558-44f7-a23e-f83f9abc5f99", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "65DDT20000009", "uuid": "497a78c4-6f08-4dca-8be0-6004d65364de", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66RTM19890116", "uuid": "e12b8a92-3233-48f5-8aab-461327633b95", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "72DDT20000004", "uuid": "abdadacf-02aa-433d-a6d8-1abde603a3d1", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "clapets_anti_retour", "zone_refuge"]}
+{"id_gaspar": "PPRN-IF_2025_0012", "uuid": "ad638129-1dec-4069-a0d8-7a760d363781", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0101", "uuid": "d8ce81f9-17d1-48a3-bca3-ad43b72f2ddb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0151", "uuid": "4ed202f7-7a91-4927-b56c-e48dc5cb2be6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2025_0039", "uuid": "2308f54b-504d-4c7b-abbd-a5811d9dc2cb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "06DDTM20050004", "uuid": "d87e06eb-013e-4f8e-8cfc-a56c92f8ff49", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "030cdc3f-8c75-4973-a374-a3076e8935f4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130009", "uuid": "2cc63fbe-87ff-4159-a762-1db2578eb6dd", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "mise_hors_eau_equipements", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "30DDTM20070003", "uuid": "17fea3e5-b544-41a2-9a22-15ea478ebaab", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "30DDTM20130006", "uuid": "3c0a00bd-aabc-4d87-b0ea-6d30257cf376", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130015", "uuid": "2242a0b7-13e5-4dc8-a7ed-b3ca67336acc", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130024", "uuid": "61a96858-327f-4c95-a818-03b3478f75d9", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130035", "uuid": "e10e5d5a-1505-4f0a-8a56-8f2eb822d508", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130044", "uuid": "d3c56fa5-0fa6-44ca-8527-59eaa32392c0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130052", "uuid": "d458586d-34e5-46a6-b015-57fe7d98038b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130060", "uuid": "dfc961c6-8f01-471f-b6c4-f513cbf3704e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130069", "uuid": "d842a358-4858-4312-bd0a-0d6dee129234", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130077", "uuid": "32d7d04f-6269-4385-81be-7a4d1ee5dc27", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130086", "uuid": "05733214-4df0-4668-b26c-81ea96908ffb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130095", "uuid": "884cbf1b-a6fe-447e-b01a-c2fd520481ed", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130111", "uuid": "18e8534b-eb74-4750-a8c9-213edafbf883", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130122", "uuid": "557419e9-fb45-4995-bd24-e6961ded777f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140002", "uuid": "a576d854-4817-43e4-9add-f3e5f080c905", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140010", "uuid": "1bf53c0e-b275-4529-ad6c-f2ebac8c4599", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140018", "uuid": "b921e1bc-fa42-43e0-84fe-77fd223a91b0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140026", "uuid": "1115f296-47f8-4027-9117-a123c6a4d2ec", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150013", "uuid": "19681927-c473-4ec2-a99e-c7d170072ba4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150021", "uuid": "af276413-8a55-4448-81b2-bf989ea69538", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180004", "uuid": "5eb17947-e00d-41c7-a875-c659427f8890", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180012", "uuid": "7e1f6821-9575-4619-8f33-f89c143e636f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180030", "uuid": "8ade8ad4-385f-4f01-8798-0c927de29c94", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "31DDT20060028", "uuid": "e474c0c8-db20-4240-9d4a-f9721258cb43", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "mise_hors_eau_equipements", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "32DDT20110029", "uuid": "ffccd8d6-dfbb-448f-ac9a-3c82cc6a2603", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110033", "uuid": "4e7108e8-f706-4bd0-98e1-09c306f103d4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110039", "uuid": "76b9faaf-c73e-4c76-a526-515a704ce549", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110044", "uuid": "931fac3f-f879-4322-898b-009d2137b6be", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110048", "uuid": "59b4a078-0d8b-4655-a62f-d1103a11ef5f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110052", "uuid": "4cccf8d1-5bac-49de-8fc4-c4e9853e9248", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110057", "uuid": "fab479af-828b-4670-b11a-1a1565ccb8f6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110063", "uuid": "030bc1b3-9efe-4b44-84cd-42e24ffa2628", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140535", "uuid": "d8cf79fa-2ee5-49d8-8275-ce2231b606e4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140539", "uuid": "35b1cd71-6ae6-440e-84e9-9e50fb7b49d3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140544", "uuid": "e430feed-cd3b-4ccc-99ef-8410fa9741c2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140552", "uuid": "f3601c54-3482-4715-9c4a-d53c8ebdac26", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140558", "uuid": "fddd98d8-0db5-4ecb-941d-789b81676b68", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140562", "uuid": "a0bfe0f9-220e-4c4f-aa45-e418868d2c43", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19880002", "uuid": "679f537e-ba5a-4222-93e2-a701d0ee1c15", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19990003", "uuid": "2635ea85-f771-4559-b669-de6c7390c059", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040006", "uuid": "e8fae1bb-2be9-4542-81ee-947b47d6e60f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040011", "uuid": "c434642b-3519-433a-a626-8e06d270b3f5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040019", "uuid": "82a24970-9ca4-40ca-a4b3-3fb4dd153884", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "883750e1-b9bc-4231-9516-8d75156e6159", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "2e8bf0a4-4381-4bc1-9eca-31ff9c9d0257", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050011", "uuid": "a71c4d55-133f-4ceb-9158-b72f70e803fb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060010", "uuid": "c7eb3f56-b493-4906-879b-460185b20c0e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20100003", "uuid": "892b9724-978c-4adf-93b1-d94301494c6c", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110002", "uuid": "bd6c2991-cc9c-4748-960e-2ecafc19ee79", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110015", "uuid": "d4774138-ff66-408d-90ab-cfc65c71bed5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20110025", "uuid": "47514a4e-3c86-4e46-9bfb-fd87f223654b", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110034", "uuid": "5200cf5d-08e4-4097-88ee-7041a93df337", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20120133", "uuid": "13fcee98-d0ad-4da6-b518-459fad30b9ea", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120141", "uuid": "b69cacb3-cd54-4446-b11f-6154b2018c4e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20120153", "uuid": "f5045e9a-7168-4306-abab-bd0425bb9cf3", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20150001", "uuid": "e370a30c-02e4-4c7c-aa77-5fadac9a4df9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150009", "uuid": "1b16759f-a559-421e-b87b-0d737a0e7603", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20030002", "uuid": "d3040369-50b1-431f-aa3b-40e33bfdda39", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20180003", "uuid": "4e8f4d00-e9fe-4168-b37d-b3f37687117c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19880001", "uuid": "e432c9de-368b-4b98-a10a-32b2736be112", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "43DDT20010034", "uuid": "12c795f3-05b1-43a9-b3cc-4aebcbb36b02", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19930003", "uuid": "20c95a09-4252-4729-b065-05233d61d88e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100015", "uuid": "91d33295-2b94-4e40-bcb0-21baa8cc09a7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100034", "uuid": "2508fe35-7eb3-4729-81db-e0fa96e7c008", "etat": "ok", "obligatoires": ["arrimage_cuves", "batardeaux", "mise_hors_eau_electricite", "mise_hors_eau_equipements", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "47DDT20110007", "uuid": "3f4cb216-b556-40c4-8efe-7ebfcebeadd7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140005", "uuid": "77241b70-ea48-48b0-be22-d143e3a1a71c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140025", "uuid": "ab3a6495-1cab-4dd9-9036-f3b1dddc0e26", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140040", "uuid": "ea888f12-da84-46d9-bb5d-244c3742bfb2", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "65DDT20050027", "uuid": "2dd61555-61c9-4230-9c04-db9ccb398843", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66RTM19980014", "uuid": "dd0fcbfe-2b23-429d-bed0-1730150622c3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "72DDT20000005", "uuid": "67be4d9d-736e-4ed4-9e22-3a088900db66", "etat": "ok", "obligatoires": ["arrimage_cuves", "mise_hors_eau_equipements"]}
+{"id_gaspar": "PPRN-IF_2025_0013", "uuid": "6ced0713-d375-40b5-85c4-4b54e4e3077b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0102", "uuid": "cfeebdc3-d5a5-4e59-b54d-48849e53f406", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0028", "uuid": "d09d5866-7172-489d-8f59-f97614f5ba16", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-Multi_2023_0016", "uuid": "b328a342-a34b-4a18-98c9-b274c2a7dfe6", "etat": "ok", "obligatoires": ["mise_hors_eau_equipements"]}
+{"id_gaspar": "06DDTM20060053", "uuid": "5a57b8e2-196c-4cbe-a7c2-4a4b80e62e91", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "11DDTM20130001", "uuid": "0cdda24b-47fc-4f96-91cc-f1201168d749", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "12DDT19640026", "uuid": "d90c2e3e-b9a8-42bc-ac7c-831dfd12b080", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20070004", "uuid": "96f8d81f-2385-4c77-bec4-718d9e6d95f4", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "30DDTM20130008", "uuid": "4bacc98b-da7b-4435-9c4c-eee53a0505c1", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130016", "uuid": "9e6daa40-6934-43b6-bc1c-81a2aa78ada8", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130025", "uuid": "3e955458-1ba4-4fe4-8dd9-93be17ddb2fe", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "diagnostic_vulnerabilite", "mise_hors_eau_electricite", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20130036", "uuid": "1d693c7a-c390-4b19-9dae-7be01dac9a70", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130045", "uuid": "f6c9f44d-b7c1-4f7c-b338-5e93c559e3a9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130053", "uuid": "912819b4-ba9b-4c6a-81d2-e3bea8acfb0c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130061", "uuid": "a5120bd1-4a6a-4193-b4f9-1117fbcffb2c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130070", "uuid": "da9ab3d3-b6ee-4dee-802a-e024e6a70e21", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130078", "uuid": "f29282ad-4f79-4157-8aa2-edcd92a76ddc", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130087", "uuid": "0359f9d7-9af0-4c49-9b7c-8e0dea2fc30b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130097", "uuid": "6fb226e2-168d-4587-a33b-341d2c07e812", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130112", "uuid": "916474eb-7e2c-44e1-8d4b-13669154a127", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20130124", "uuid": "08ada5bd-6cb1-4873-97c2-3866d27904dc", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "clapets_anti_retour", "materiaux_hydrofuges", "mise_hors_eau_electricite", "objets_flottants", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "30DDTM20140003", "uuid": "100945a6-4784-4384-9bae-1846f03aa3c0", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140011", "uuid": "8dccd77e-0c9d-4be4-b605-2b44e0f905da", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140019", "uuid": "fc248ffd-6353-42b4-a12b-e820d6866aab", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20140027", "uuid": "482e3f32-a20f-4d5b-8a80-9b2e8f3b174c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20150014", "uuid": "269ef477-cc22-47ec-832c-9b107f8690e5", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20160002", "uuid": "21bdf4ab-d44c-4010-aca8-17a555beb179", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180005", "uuid": "4015923b-9327-4d9f-b337-5291e06d874b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180013", "uuid": "0ec7d8c8-e745-4c72-9db3-2b40345f4f1f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "30DDTM20180031", "uuid": "82b7028e-6fda-45c2-9220-00acccbbe2da", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "31DDT20150013", "uuid": "16777a26-4cac-4efd-ac4a-87c6070adfba", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "clapets_anti_retour", "mise_hors_eau_equipements", "ouvrants_occultation", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "32DDT20110030", "uuid": "0650d8ca-f50c-4887-8bea-ee8d0cab375d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110035", "uuid": "b4fd5d79-a4cb-4860-a85d-470f817d9f98", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110040", "uuid": "ec28ec82-c0b2-41de-817d-f7376a373454", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110045", "uuid": "4ef7a799-e5e7-48d6-a703-d260489f201e", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110049", "uuid": "3652e13a-2d05-43be-b446-f64d2b70c7f6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110054", "uuid": "daf48f6b-e23d-4cde-89f6-ced09bbf5b31", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110060", "uuid": "7b129f06-395a-437f-8992-5a20a9b05f4f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20110064", "uuid": "267b9197-71a8-429c-9b93-07387306a416", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140536", "uuid": "e850ce75-1482-442a-b5d3-5f5ec132749a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140540", "uuid": "c4a4f253-5dc1-4636-ba97-a52704e8624d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140545", "uuid": "9237eee3-0fe7-49eb-8f7d-ad92b83f282a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140553", "uuid": "6f122c8b-4107-4105-8de3-7baab72efb26", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140558", "uuid": "25d14094-8f78-48c0-9bcf-5ec8ee4e85c3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "32DDT20140562", "uuid": "ef306175-b1e7-4aee-98e3-60c4b1f8fd0c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM19930002", "uuid": "fec1ad9d-d028-4eef-9801-dde2d949d917", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20000002", "uuid": "27e36656-9022-4c60-962e-3c60566541a9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040006", "uuid": "7a2f1c57-13de-45d5-b6ac-78195f3eaa64", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040012", "uuid": "8b129332-368d-4bec-9ee1-2e376d81570a", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20040020", "uuid": "1ef1b5f5-acf4-4476-a4f0-c3a7c3b50669", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050008", "uuid": "21f95f98-6474-4cc1-9378-35c870e98f29", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20050011", "uuid": "d64e4df0-4b76-4308-b2ab-a7e8dff3ff84", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20050011", "uuid": "61eeb808-aafe-42dd-b9af-d4c026f52870", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20060011", "uuid": "e58d24c7-f207-4cd2-b675-057d05aa1522", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20100004", "uuid": "9da44e4b-59ea-4890-b2db-32c852cd9d25", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110004", "uuid": "920b385b-59d7-44b2-a3d6-fe190a98d049", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110017", "uuid": "864ec856-7ab4-43b8-b7cd-f88d769376ae", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20110026", "uuid": "91e3278a-6654-475c-b9ac-b07e4cf5936e", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20110035", "uuid": "ad91e2b6-4581-4bd9-a104-afc9c0df93b5", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines"]}
+{"id_gaspar": "34DDTM20120134", "uuid": "92c6f352-8274-483d-a9f8-55e55b8e1f5c", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120143", "uuid": "8b086873-cdf1-42b4-937a-2a77239a82d9", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20120154", "uuid": "d6f29be9-0e0a-46c6-959c-2f47e689ca32", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "batardeaux", "objets_flottants", "ouvrants_occultation", "zone_refuge"]}
+{"id_gaspar": "34DDTM20150002", "uuid": "54c0b8bf-e693-4a31-97d2-767c79abe8a7", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "34DDTM20150010", "uuid": "ec60e444-ea67-400a-96e8-9fdb47f93ec8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38DDT20040009", "uuid": "9556084e-d844-4cac-b1ec-ccbe38dfdb8b", "etat": "ok", "obligatoires": ["arrimage_cuves", "balisage_piscines", "diagnostic_vulnerabilite", "zone_refuge"]}
+{"id_gaspar": "38DDT20180003", "uuid": "0e12ea97-1e10-44a6-9200-7f53dbcc3572", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "38RTM19980004", "uuid": "6af2fa30-3621-4958-81ac-25a313e437dd", "etat": "ok", "obligatoires": ["produits_polluants"]}
+{"id_gaspar": "43PREF20130027", "uuid": "0d4cf1c3-86dd-4ec6-b977-f646ddd829fd", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT19930005", "uuid": "6f24ab99-8f82-443c-ac8c-2163edb5621b", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100016", "uuid": "c0eff15d-ca50-40df-a516-abbb18ae0e30", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20100044", "uuid": "7e8f1dc2-8ad6-4cb0-a8f5-2cf021273b72", "etat": "ok", "obligatoires": ["arrimage_cuves", "batardeaux", "mise_hors_eau_electricite", "mise_hors_eau_equipements", "produits_polluants", "zone_refuge"]}
+{"id_gaspar": "47DDT20110008", "uuid": "8d2fd79c-54b3-4d04-a3b5-2e0b1ff5aff3", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140006", "uuid": "b775f6a2-1de3-46a7-ad47-ead039c5c6e4", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "47DDT20140026", "uuid": "0935d644-ff70-4017-8271-7b4315dccb3d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "54DDT20060006", "uuid": "70fad7ef-c11d-4f57-af06-6fc45466bfdd", "etat": "ok", "obligatoires": ["arrimage_cuves", "produits_polluants"]}
+{"id_gaspar": "65DDT20170010", "uuid": "add62e51-7e6b-4be7-977f-003330e67a4d", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "66RTM20000037", "uuid": "f948e09e-7994-41d3-911e-adbe8a2d4bd6", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "72DDT20000072", "uuid": "d83b35d2-4df2-4fdc-a153-bcc8ff325560", "etat": "ok", "obligatoires": ["arrimage_cuves"]}
+{"id_gaspar": "PPRN-IF_2025_0014", "uuid": "64551338-99d0-4d92-85b9-5ad7389a87e8", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2023_0126", "uuid": "35569f4c-c2a5-44ba-b73d-e3567d7e0acb", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-I_2024_0029", "uuid": "7e73a415-54c7-487e-bf4c-a82d8af65e7f", "etat": "ok", "obligatoires": []}
+{"id_gaspar": "PPRN-Multi_2023_0032", "uuid": "80ee9c0d-5a84-4d01-97fe-00912593f280", "etat": "ok", "obligatoires": []}

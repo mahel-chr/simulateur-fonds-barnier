@@ -1,0 +1,131 @@
+fiche:
+  id_gaspar: 31DDT20150013
+  code_zone: I
+  prescriptions:
+  - mesure: balisage_piscines
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 17
+      phrase: Les piscines existantes devront être dotées dans un délai de deux ans
+        d’un système de balisage visible au-dessus de la cote de référence. |- Le
+        plancher bas de la construction se situera au minimum au-dessus de la crue
+        de référence, sauf pour les abris légers, les garages et les annexes des bâtiments
+        d'habitation n’accueillant pas de population permanente.
+  - mesure: produits_polluants
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 17
+      phrase: Le stockage des produits polluants ou sensibles à l’eau devra être réalisé
+        dans un récipient étanche et lesté ou fixé pour qu’il ne soit pas emporté
+        par la crue. A défaut, le stockage sera effectué au minimum au-dessus de la
+        crue de référence.
+  - mesure: arrimage_cuves
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 18
+      phrase: La mise en place de dispositifs visant à empêcher la dispersion d'objets
+        ou de produits dangereux, polluants ou flottants, tes que cuve à gaz ou mazout.
+  - mesure: zone_refuge
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 21
+      phrase: Les travaux d'aménagement intérieur (soumis à autorisation) devront
+        comporter un niveau refuge au- dessus des PHEC { 23.2 Les travaux de démolition
+        de construction sous réserve que la démolition n’augmente pas la vulnérabilité
+        UT d’autres sites ou bâtiments. | Direction Départementale de l'Équipement
+        de C-ET.E. du Sud Ouest / Laboratoire des Ponts et Chaussées Haute Garonne
+        Unité Réseaux et Techniques Urbaines | 13
+  - mesure: mise_hors_eau_equipements
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 22
+      phrase: Pi p PP e pour les activités agricoles, l'extension ne pourra excéder
+        20% de la SHOB, l'opération étant limitée à une seule fois ; 2.3.4 e la superficie
+        totale de la construction (y compris l'extension et des éventuelles surfaces
+        remblayées) ne devra pas excéder un tiers de la superficie totale de la parcelle
+        ; e l'extension ne devra pas constituer un obstacle au libre écoulement des
+        eaux (située dans l’ombre
+  - mesure: ouvrants_occultation
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 22
+      phrase: Pi p PP e pour les activités agricoles, l'extension ne pourra excéder
+        20% de la SHOB, l'opération étant limitée à une seule fois ; 2.3.4 e la superficie
+        totale de la construction (y compris l'extension et des éventuelles surfaces
+        remblayées) ne devra pas excéder un tiers de la superficie totale de la parcelle
+        ; e l'extension ne devra pas constituer un obstacle au libre écoulement des
+        eaux (située dans l’ombre
+  - mesure: zone_refuge
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 34
+      phrase: 'L recommandé l''aménagement d’une zone refuge d’au moins 20 m°? située
+        au-dessus des PHEC. [ 47 Il est recommandé que soit assuré un entretien suffisant
+        des fossés et réseaux d’évacuation des eaux| | : pluviales. | Dans le cas
+        des plantations de haies ou d''arbres, il est recommandé de s’assurer un conseil
+        technique F (chambre d''agriculture, MISE, etc.) quant au choix des essences
+        et des implantations à adopter.'
+  - mesure: clapets_anti_retour
+    modalite: obligatoire
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+      page: 41
+      phrase: Les réseaux d’eau pluviale et d’assainissement seront étanches et équipés
+        de clapets anti-retour.
+  aucune_obligation: false
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 31DDT20150013 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/31DDT20150013/document/16777a26-4cac-4efd-ac4a-87c6070adfba
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - 3 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 17)
+  - 2.3 Constructions existantes (p. 21)
+  - 3 MESURES DE PREVENTION, DE PROTECTION ET DE SAUVEGARDE (p. 25)
+  - 2.3 Constructions existantes (p. 29)
+  - 4.6 Dans le cadre des travaux de surélévation des constructions existantes à usage
+    d'habitation, il est (p. 34)
+  - 2.3 Constructions existantes (p. 38)
+  controles:
+  - 'zone_refuge/obligatoire : citation introuvable mot pour mot à la page 21'
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:32:57+00:00'

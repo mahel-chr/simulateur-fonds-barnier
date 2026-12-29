@@ -1,0 +1,31 @@
+fiche:
+  id_gaspar: 34DDTM20150011
+  code_zone: '*'
+  prescriptions: []
+  aucune_obligation: true
+  citation_aucune: null
+  statut: a_relire
+  zones_exclues: []
+source:
+  fichier: Règlement du PPR 34DDTM20150011 (14/10/2024)
+  url: https://www.georisques.gouv.fr/donnee-risques/PPR/Fiche-ppr/pprn/34DDTM20150011/document/79284a19-c16c-4f0d-a161-cdd688efc8e4
+  origine: Géorisques, fiche PPR
+  lecture: automatisée après OCR (règles et référentiel), à relire
+rapport_lecture:
+  sections_lues:
+  - '5 ZONES ROUGES ET BLEUE Ru, Rn, Rp, Bu : MESURES DE PRÉVENTION, DE PROTECTION
+    ET DE SAUVEGARDE (p. 39)'
+  - '5 ZONES ROUGES ET BLEUE Ru, Rn, Rp, Bu : MESURES DE PRÉVENTION, DE PROTECTION
+    ET DE SAUVEGARDE (p. 40)'
+  - '5 ZONES ROUGES ET BLEUE Ru, Rn, Rp, Bu : MESURES DE PRÉVENTION, DE PROTECTION
+    ET DE SAUVEGARDE (p. 41)'
+  - '5 ZONES ROUGES ET BLEUE Ru, Rn, Rp, Bu : MESURES DE PRÉVENTION, DE PROTECTION
+    ET DE SAUVEGARDE (p. 42)'
+  - 1 MESURES OBLIGATOIRES (p. 45)
+  controles: []
+  ecarts: []
+  tri:
+    nature: scan
+    ocr: Tesseract, 200 dpi
+validation: null
+date_lecture: '2026-12-29T15:35:23+00:00'
