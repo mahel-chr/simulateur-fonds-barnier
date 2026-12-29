@@ -93,7 +93,7 @@ def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
                 par_plan.setdefault(t["id_gaspar"], t)
         T = sorted(par_plan.values(), key=lambda t: zlib.crc32(t["uuid"].encode()))
         vus = Counter()
-        T = [t for t in T if (vus.update([t["id_gaspar"][:2]]) or vus[t["id_gaspar"][:2]] <= 3)][:int(os.environ["VALIDATION"])]
+        T = [t for t in T if (vus.update([t["id_gaspar"][:2]]) or vus[t["id_gaspar"][:2]] <= 6)][:int(os.environ["VALIDATION"])]
         T = [t for t in T if zlib.crc32(t["id_gaspar"].encode()) % parts == part]
     else:
         T = [t for t in T if not t["zonage_officiel"] and t["uuid"] not in faits and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
