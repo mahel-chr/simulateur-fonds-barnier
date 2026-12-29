@@ -1,5 +1,5 @@
 """OCR d'une part des règlements scannés listés dans ocr/taches.jsonl (une part par tâche du workflow ocr.yml)."""
-import json, sys, tempfile
+import json, random, sys, tempfile, time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -12,10 +12,15 @@ from barnier.tri import texte_par_page
 
 def lire(t):
     try:
-        r = requests.get(t["url"], timeout=300)
-        r.raise_for_status()
-        if not r.content.startswith(b"%PDF"):
-            return {**t, "etat": "erreur", "erreur": "pas un PDF"}
+        for essai in range(6):                 # très sollicité, Géorisques répond parfois 404 ou par une page HTML
+            time.sleep(random.uniform(2, 6))
+            r = requests.get(t["url"], timeout=300)
+            if r.ok and r.content.startswith(b"%PDF"):
+                break
+            time.sleep(20 * (essai + 1))
+        else:
+            return {"id_gaspar": t["id_gaspar"], "uuid": t["uuid"], "etat": "erreur",
+                    "erreur": "lien mort" if r.status_code == 404 else "pas un PDF"}
         with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
             f.write(r.content); f.flush()
             pages = texte_par_page(f.name, ocr=True, dpi=200)
@@ -33,7 +38,7 @@ def lire(t):
 def main(taches, part, parts, journal):
     T = [json.loads(l) for k, l in enumerate(open(taches)) if k % parts == part]
     print(len(T), "règlements dans cette part", flush=True)
-    with open(journal, "a") as out, ProcessPoolExecutor(4) as ex:
+    with open(journal, "a") as out, ProcessPoolExecutor(3) as ex:
         for k, r in enumerate(ex.map(lire, T)):
             out.write(json.dumps(r, ensure_ascii=False) + "\n"); out.flush()
             print("ocr", k + 1, "/", len(T), r["etat"], flush=True)

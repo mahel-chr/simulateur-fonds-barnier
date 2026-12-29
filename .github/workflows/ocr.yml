@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,7 +32,7 @@ jobs:
         run: |
           export TESSDATA_PREFIX=$(dirname $(find /usr/share/tesseract-ocr -name fra.traineddata | head -1))
           mkdir -p sortie/fiches
-          python scripts/ocr_lot.py ocr/taches.jsonl ${{ matrix.part }} 20 sortie/journal.jsonl
+          python scripts/ocr_lot.py ocr/taches.jsonl ${{ matrix.part }} 8 sortie/journal.jsonl
       - uses: actions/upload-artifact@v4
         with:
           name: ocr-${{ matrix.part }}
