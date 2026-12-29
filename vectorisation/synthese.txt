@@ -1,0 +1,3 @@
+LECTURES NETTES (marge 5 m) : 1342 justes sur 1343
+LECTURES NETTES (marge 10 m) : 1051 justes sur 1051
+SYNTHÈSE {'batiments': 91929, 'en_zone': 6027, 'en_zone_bien_lus': 2935, 'lus': 3076, 'lus_justes': 2935, 'lus_hors_zone': 61, 'lus_zone_sans_couleur': 21} rappel 0.487 précision 0.954

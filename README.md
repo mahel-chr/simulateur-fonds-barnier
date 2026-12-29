@@ -85,6 +85,16 @@ Insuffisant pour répondre : la lecture automatique des zones n'est pas utilisé
 - Images : versions (releases) `planches-NN` du dépôt ; index par plan dans `site/donnees/planches`. Journal page par page : `planches/journal.jsonl`.
 - Limites : les cartes dessinées sur un fond topographique (SCAN 25) ou sans fond cadastral ne se calent pas. Un essai sur les routes, bâtiments et cours d'eau de la BD TOPO n'a pas donné de calage fiable (traits retrouvés à 2 m : 9 %, autant qu'au hasard) ; les plans couvrant plus de 40 km ne sont pas traités.
 
+## Zones numérisées depuis les planches
+
+`barnier/sig/vectorisation.py`, `scripts/vectoriser_planches.py`, mesure : `scripts/mesurer_vectorisation.py` (workflow `vectorisation.yml`).
+
+- Méthode : sur chaque planche calée, les aplats de couleur sont rangés par famille (rouge, orange, jaune, vert, cyan, bleu, violet), nettoyés (fermeture, ouverture, cases de légende et traits retirés), puis vectorisés en Lambert-93. Un aplat n'est gardé que si la carte montre, sous la couleur, les limites de parcelles du PCI (au moins 30 % retrouvées à 2 pixels) : cela écarte cartouches, légendes, cartes de situation et mer. Il est ensuite limité à l'enveloppe des zonages réglementaires de la servitude PM1 du plan (Géoportail de l'urbanisme) ; sans enveloppe publiée, rien n'est numérisé.
+- Rattachement : une famille de couleur ne devient une zone que si un seul nom de zone déclaré dans GASPAR porte cette couleur (« zone rouge », « zone bleue »…). Sinon, rien n'est publié.
+- Mesure contre les zonages officiels (19 plans de 16 départements dont le zonage CNIG est publié, 27 planches, 91 929 bâtiments BD TOPO, plus Laval en développement) : sur les bâtiments lus dans une zone, 95,4 % sont dans la même zone officielle ; 49 % des bâtiments en zone sont lus. Les erreurs sont aux limites : un bâtiment entièrement dans un aplat et à plus de 10 m de sa limite est juste dans 1 051 cas sur 1 051 (à 5 m : 1 342 sur 1 343). Détail : `vectorisation/mesures.jsonl`.
+- Usage : le moteur renvoie ces lectures dans `carte.zones_numerisees`, marquées « numérisées », avec la part de l'emprise et la distance à la limite ; une lecture n'est dite nette qu'au-delà de 10 m. Elles ne changent jamais la réponse : la zone reste à confirmer sur la planche et dans le règlement.
+- Résultat : voir `site/donnees/numerisees/index.json` (plans couverts).
+
 ## Échelle nationale (28 décembre 2026)
 
 - `barnier.national` : recensement GASPAR complet, soit 6 594 PPRN, dont 5 750 approuvés et 798 prescrits (`livrables/couverture_nationale.csv`).
@@ -96,8 +106,8 @@ Insuffisant pour répondre : la lecture automatique des zones n'est pas utilisé
 
 ## Lecture des règlements
 
-- Pièces : `scripts/verifier_pieces.py` vérifie chaque lien (24 949 répondent, 270 non) et publie les pièces de chaque plan dans `site/donnees/pieces` ; le site affiche la copie Géorisques quand le lien de règlement publié par la DDT est mort. `scripts/recenser_documents.py` relève, pour chacun des 6 594 plans, les pièces publiées sur sa fiche Géorisques. 4 469 plans ont un règlement en ligne, 4 058 un plan de zonage, 589 aucune pièce.
-- Lecture automatisée (`barnier/lecture.py`, règles uniquement) : 856 règlements publiés par les DDT et 2 785 règlements Géorisques lus, et 2 325 règlements scannés passés en OCR (`scripts/ocr_scans.py`, puis `scripts/ocr_lot.py` lancé en 20 parts par le workflow `ocr.yml`), soit 4 472 plans avec fiches. 100 scans n'ont pas pu être téléchargés (87 liens morts sur Géorisques).
+- Pièces : `scripts/verifier_pieces.py` vérifie chaque lien (24 949 répondent, 270 non) et publie les pièces de chaque plan dans `site/donnees/pieces` ; le site affiche la copie Géorisques quand le lien de règlement publié par la DDT est mort. `scripts/recenser_documents.py` relève, pour chacun des 6 594 plans, les pièces publiées sur sa fiche Géorisques. 4 469 plans ont un règlement en ligne, 4 058 un plan de zonage, 589 aucune pièce. `scripts/pieces_gpu.py` complète 416 des plans sans pièce sur Géorisques par l'acte de leur servitude PM1 ou PM3 publié au Géoportail de l'urbanisme (lien vérifié). Les 626 règlements en ligne qui n'avaient pas encore de fiche ont été lus (`ocr.yml`) : 5 006 plans ont désormais une fiche, toutes à relire.
+- Lecture automatisée (`barnier/lecture.py`, règles uniquement) : 856 règlements publiés par les DDT et 2 785 règlements Géorisques lus, et 2 325 règlements scannés passés en OCR (`scripts/ocr_scans.py`, puis `scripts/ocr_lot.py` lancé en 20 parts par le workflow `ocr.yml`), soit 4 472 plans avec fiches, puis 5 006 après la lecture des 626 règlements restants (29 décembre). 100 scans n'ont pas pu être téléchargés (87 liens morts sur Géorisques).
 - Toutes ces fiches sont « à relire ». Tant qu'une fiche n'est pas validée par une personne (`site/relecture.html`), elle ne permet ni de conclure « éligible probable » ni « non éligible » : la réponse reste « à vérifier », avec l'extrait cité et le lien vers la page du règlement.
 
 ## Accès réseau requis

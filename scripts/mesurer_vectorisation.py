@@ -16,7 +16,7 @@ from shapely.geometry import box
 from pyproj import Transformer
 
 from barnier.sig import planches as pl
-from barnier.sig.vectorisation import famille_de_zone, vectoriser_planche
+from barnier.sig.vectorisation import correspondance, enveloppe_plan, famille_de_zone, vectoriser_planche
 from barnier.sources import api
 
 WGS_VERS_L93 = Transformer.from_crs(4326, 2154, always_xy=True)
@@ -42,22 +42,32 @@ def mesurer(planche, gpkg, session):
     (s, o), (n, e) = planche["bornes"]
     x0, y0 = WGS_VERS_L93.transform(o, s); x1, y1 = WGS_VERS_L93.transform(e, n)
     cadre = box(x0, y0, x1, y1)
+    zg = (api.detail_plan(gid).get("zonageReglementaire") or {}).get("listTypeReg", []) or []
+    corr = correspondance(zg)
+    if not corr:                                      # comme sur le site : sans couleur rattachable, pas de lecture
+        return None
     num = vectoriser_planche(rgba, planche["bornes"], simplification_m=1.5, trou_min_m2=500, cadastre_l93=pl.cadastre(cadre, session))
+    num = num[num.famille.isin(list(corr))]
+    env = enveloppe_plan(gid, session)
+    if env is None:
+        return None
+    num["geometry"] = num.geometry.intersection(env)
+    num = num[~num.is_empty & (num.area >= 400)]
     if planche.get("officiel"):                       # zonage officiel fourni à part (couche CNIG de la Géoplateforme)
         off = gpd.read_file(planche["officiel"]).to_crs(2154)
         off = off[off.intersects(box(x0, y0, x1, y1))]
         if "nom" not in off:
             off["nom"] = None
     elif planche.get("fgb"):                          # couches départementales du site
-        off = pd.concat([pyogrio.read_dataframe(f, bbox=(x0, y0, x1, y1), where=f"id_gaspar = '{gid}'") for f in planche["fgb"]])
-        off = gpd.GeoDataFrame(off, geometry="geometry", crs=2154) if not off.empty else off
+        off = pd.concat([pyogrio.read_dataframe(f, bbox=(o, s, e, n), where=f"id_gaspar = '{gid}'") for f in planche["fgb"]])
+        off = gpd.GeoDataFrame(off, geometry="geometry", crs=4326).to_crs(2154) if not off.empty else off
         if not off.empty and "origine" in off:
             off = off[off.origine.fillna("") != "numerisee"]
     else:
         off = pyogrio.read_dataframe(gpkg, layer="zones", bbox=(x0, y0, x1, y1), where=f"id_gaspar = '{gid}'")
     if off.empty:
         return None
-    off = famille_officielle(off, (api.detail_plan(gid).get("zonageReglementaire") or {}).get("listTypeReg", []))
+    off = famille_officielle(off, zg)
     sans_couleur = off[off.famille.isna()]
     off = off[off.famille.notna()]
     bati = pl.batiments(cadre, session)
@@ -134,5 +144,9 @@ if __name__ == "__main__":
     for r in res:
         for k in ("batiments", "en_zone", "en_zone_bien_lus", "lus", "lus_justes", "lus_hors_zone", "lus_zone_sans_couleur"):
             t[k] += r[k]
+    for m in ("5", "10"):
+        a = sum(r["surs"][int(m)]["en_zone_lus"] if int(m) in r["surs"] else r["surs"][m]["en_zone_lus"] for r in res)
+        b = sum(r["surs"][int(m)]["justes"] if int(m) in r["surs"] else r["surs"][m]["justes"] for r in res)
+        print(f"LECTURES NETTES (marge {m} m) : {b} justes sur {a}", flush=True)
     print("SYNTHÈSE", dict(t), "rappel", round(t["en_zone_bien_lus"] / max(1, t["en_zone"]), 3),
           "précision", round(t["lus_justes"] / max(1, t["lus"]), 3))

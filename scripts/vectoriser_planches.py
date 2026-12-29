@@ -17,7 +17,7 @@ from pyproj import Transformer
 from shapely.geometry import box
 
 from barnier.sig import planches
-from barnier.sig.vectorisation import correspondance, vectoriser_planche
+from barnier.sig.vectorisation import correspondance, enveloppe_plan, vectoriser_planche
 from barnier.sources import api
 
 PLANCHES = Path("site/donnees/planches")
@@ -51,6 +51,12 @@ def traiter(gid):
     feats = []
     if not corr:                                      # aucune couleur rattachable à une zone : rien d'utile à publier
         return gid, 0, 0
+    try:
+        env = enveloppe_plan(gid, SESSION)
+    except Exception:
+        env = None
+    if env is None:                                   # sans enveloppe publiée, impossible d'écarter les cartons : rien
+        return gid, 0, 0
     for f in feuilles:
         img = image(f["image"])
         if img is None or img.ndim != 3 or img.shape[2] != 4:
@@ -64,6 +70,8 @@ def traiter(gid):
             continue                                  # sans cadastre, pas de contrôle des aplats : planche laissée de côté
         g = vectoriser_planche(img, f["bornes"], simplification_m=1.5, trou_min_m2=500, cadastre_l93=cad)
         g = g[g.famille.isin(list(corr))]
+        g["geometry"] = g.geometry.intersection(env)
+        g = g[~g.is_empty & (g.area >= 400)]
         if g.empty:
             continue
         g = g.to_crs(4326)

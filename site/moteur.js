@@ -191,6 +191,9 @@ function polygones(geom) {
   return [];
 }
 
+// Marge à la limite d'un aplat numérisé au-delà de laquelle la lecture de la planche est dite nette.
+export const MARGE_NUMERISEE_M = 10;
+
 export function zonesDuBatiment(emprise, zones) {
   const T = globalThis.turf;
   const fe = T.feature(emprise), aire = T.area(fe), bb = T.bbox(fe);
@@ -494,9 +497,24 @@ export async function eligibilite(adresse, saisie = {}, { base = "donnees", etap
       if (lat >= s && lat <= n && lon >= o && lon <= e) plansPdf.push({ ...pl, plan: plan.libelle, id_gaspar: plan.id_gaspar });
     }
   }
+  // Zones numérisées depuis ces planches (aplats de couleur rattachés aux zones déclarées dans GASPAR). Lecture d'aide
+  // seulement : elle ne change jamais la réponse. Elle n'est dite « nette » que si l'emprise est entièrement dans
+  // l'aplat et à plus de MARGE_NUMERISEE_M de sa limite (seuil fixé par la mesure contre les zonages officiels).
+  const lectures = [];
+  const indexNum = plansPdf.length ? await charger(base, "numerisees/index.json") : null;
+  for (const id of new Set(plansPdf.map(p => p.id_gaspar))) {
+    if (!indexNum?.includes(id)) continue;
+    const fc = await charger(base, `numerisees/${id}.json`);
+    const images = new Set(plansPdf.filter(p => p.id_gaspar === id).map(p => p.image));
+    const zs = (fc?.features || []).filter(f => images.has(f.properties.image)).map(f => ({ ...f.properties, geom: f.geometry }));
+    for (const z of zonesDuBatiment(emprise, zs)) {
+      lectures.push({ ...z, plan: plans.find(p => p.id_gaspar === id)?.libelle, id_gaspar: id,
+        nette: z.part_surface >= 0.9999 && (z.distance_limite_m ?? 0) >= MARGE_NUMERISEE_M });
+    }
+  }
   return { ...rep, adresse: geo, saisie,
     batiment: { source: bien.source_emprise, rnb: bien.id_rnb, cleabs: bat?.cleabs || null, usage_bdtopo: bat?.usage || null,
       date_creation: bat?.date_creation || null, geom: emprise },
     plans_commune: plans, servitudes: supListe, papis,
-    carte: { centre: [lon, lat], zones: carte, plans_pdf: plansPdf } };
+    carte: { centre: [lon, lat], zones: carte, plans_pdf: plansPdf, zones_numerisees: lectures } };
 }

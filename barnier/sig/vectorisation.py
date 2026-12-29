@@ -138,7 +138,8 @@ def _sur_le_cadastre(m, pci, carte, accord_min=0.3, pixels_min=200):
     n, lab = cv2.connectedComponents(m, connectivity=8)
     tot = np.bincount(lab[pci], minlength=n)
     ok = np.bincount(lab[pci & carte], minlength=n)
-    garder = (tot < pixels_min) | (ok >= accord_min * np.maximum(tot, 1))
+    # sans parcelles sous l'aplat (mer, marge, encadré hors cadastre), rien ne permet de le vérifier : écarté
+    garder = (tot >= pixels_min) & (ok >= accord_min * np.maximum(tot, 1))
     garder[0] = False
     return garder[lab].astype(np.uint8)
 
@@ -157,3 +158,25 @@ def correspondance(zones_gaspar: list[dict]) -> dict[str, dict]:
         if f:
             par_famille.setdefault(f, []).append(z)
     return {f: zs[0] for f, zs in par_famille.items() if len(zs) == 1}
+
+
+def enveloppe_plan(id_gaspar: str, session=None, marge_m: float = 15):
+    """Enveloppe des zonages réglementaires du plan (assiette de la servitude PM1/PM3, Géoportail de l'urbanisme),
+    à défaut son périmètre réglementé (générateur). Une zone lue hors de cette enveloppe (carton de détail, carte de
+    situation) n'est pas une zone du plan. None si la servitude n'est pas publiée."""
+    import requests
+    from shapely.ops import unary_union
+    s = session or requests.Session()
+    url = "https://data.geopf.fr/wfs/ows"
+    base = {"SERVICE": "WFS", "REQUEST": "GetFeature", "VERSION": "2.0.0", "OUTPUTFORMAT": "application/json", "SRSNAME": "EPSG:2154"}
+    gen = s.get(url, params={**base, "TYPENAMES": "wfs_sup:generateur_sup_s", "CQL_FILTER": f"id_gaspar='{id_gaspar}'"}, timeout=120).json()
+    feats = gen.get("features", [])
+    if not feats:
+        return None
+    idgens = sorted({f["properties"]["idgen"] for f in feats if f["properties"].get("idgen")})
+    ass = []
+    if idgens:
+        filtre = " or ".join(f"idgen='{i}'" for i in idgens)
+        ass = s.get(url, params={**base, "TYPENAMES": "wfs_sup:assiette_sup_s", "CQL_FILTER": filtre}, timeout=120).json().get("features", [])
+    geoms = [shape(f["geometry"]) for f in (ass or feats) if f.get("geometry")]
+    return unary_union(geoms).buffer(marge_m) if geoms else None
