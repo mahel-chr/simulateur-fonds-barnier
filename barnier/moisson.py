@@ -13,6 +13,7 @@ par la servitude PM1 du GPU au point (voir `pipeline`).
 from __future__ import annotations
 
 import hashlib
+import io
 import json
 import re
 import sqlite3
@@ -104,12 +105,29 @@ def normaliser(g: gpd.GeoDataFrame, source: str, couche: str, jeu: str) -> gpd.G
     return df.to_crs("EPSG:2154")
 
 
+def _page_wfs(url: str, essais: int = 3) -> gpd.GeoDataFrame:
+    """Une page WFS ; réessaie, et relit en Latin-1 un GML déclaré UTF-8 qui ne l'est pas."""
+    erreur = None
+    for _ in range(essais):
+        try:
+            r = get(url, cache=False, timeout=300)
+            if not r.content.strip():
+                raise ValueError("réponse vide")
+            try:
+                return gpd.read_file(io.BytesIO(r.content))
+            except Exception:
+                return gpd.read_file(io.BytesIO(r.content.decode("latin-1").encode("utf-8")))
+        except Exception as e:
+            erreur = e
+    raise erreur
+
+
 def lire_couche(base: str, couche: str, jeu: str, pas: int = 5000) -> gpd.GeoDataFrame:
     morceaux, debut = [], 0
     while True:
         url = _avec(base, SERVICE="WFS", VERSION="2.0.0", REQUEST="GetFeature", TYPENAMES=couche,
                     SRSNAME="EPSG:4326", COUNT=pas, STARTINDEX=debut)
-        g = gpd.read_file(url)
+        g = _page_wfs(url) if pas <= 1000 else gpd.read_file(url)
         if g.empty:
             break
         morceaux.append(g)
