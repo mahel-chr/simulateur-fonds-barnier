@@ -12,6 +12,30 @@ DEPOT = os.environ.get("GITHUB_REPOSITORY", "mahel-chr/simulateur-fonds-barnier"
 PAR_VERSION = 900          # une version GitHub accepte 1 000 fichiers au plus
 
 
+def images_publiees() -> tuple[dict, dict]:
+    """Images déjà présentes dans les versions planches-NN : leur version, et le nombre d'images par version."""
+    tag_de, rempli = {}, defaultdict(int)
+    r = subprocess.run(["gh", "api", f"repos/{DEPOT}/releases?per_page=100", "--jq", ".[]|[.id,.tag_name]|@tsv"],
+                       capture_output=True, text=True)
+    for ligne in r.stdout.split("\n"):
+        if not ligne.strip():
+            continue
+        rid, tag = ligne.split("\t")
+        if not tag.startswith("planches-"):
+            continue
+        page = 1
+        while True:
+            a = subprocess.run(["gh", "api", f"repos/{DEPOT}/releases/{rid}/assets?per_page=100&page={page}", "--jq", ".[].name"],
+                               capture_output=True, text=True).stdout.split()
+            for nom in a:
+                tag_de[nom] = tag
+                rempli[tag] += 1
+            if len(a) < 100:
+                break
+            page += 1
+    return tag_de, dict(rempli)
+
+
 def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="planches/journal.jsonl"):
     taches = {json.loads(l)["uuid"]: json.loads(l) for l in open("planches/taches.jsonl")}
     lignes, images = [], {}
@@ -27,13 +51,24 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
             out.write(json.dumps({k: v for k, v in x.items() if k != "A"}, ensure_ascii=False) + "\n")
     tous = [json.loads(l) for l in open(journal_depot)]
     cales = sorted({x["image"]: x for x in tous if x.get("etat") == "calé"}.values(), key=lambda x: x["image"])
-    tag_de = {x["image"]: f"planches-{k // PAR_VERSION + 1:02d}" for k, x in enumerate(cales)}
+    tag_de, rempli = images_publiees()
+    for x in cales:                                  # images nouvelles : dans la première version qui a de la place
+        if x["image"] in tag_de:
+            continue
+        k = 1
+        while rempli.get(f"planches-{k:02d}", 0) >= PAR_VERSION:
+            k += 1
+        tag = f"planches-{k:02d}"
+        tag_de[x["image"]] = tag
+        rempli[tag] = rempli.get(tag, 0) + 1
     # seuils resserrés après contrôle visuel (voir CONTROLE) : appliqués aussi aux planches des passes précédentes
     retenues = [x for x in cales if (x.get("ecart_median_m") or 99) <= CONTROLE["ecart_median_max_m"]
                 and (x.get("m_par_pixel") or 0) >= CONTROLE["m_par_pixel_min"]]
+    deja, _ = images_publiees()
     a_envoyer = defaultdict(list)
     for nom, chemin in images.items():
-        a_envoyer[tag_de[nom]].append(str(chemin))
+        if nom not in deja:
+            a_envoyer[tag_de[nom]].append(str(chemin))
     for tag, fichiers in sorted(a_envoyer.items()):
         if subprocess.run(["gh", "release", "view", tag, "-R", DEPOT], capture_output=True).returncode:
             subprocess.run(["gh", "release", "create", tag, "-R", DEPOT, "--title", f"Planches de zonage calées ({tag})",
