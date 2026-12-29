@@ -188,16 +188,23 @@ const nomZone = c => String(c).replace(/\bhac\b/i, "hachurée");
 const COULEUR_LUE = { bleu: "bleue", vert: "verte", violet: "violette" };
 const propre = t => { t = String(t ?? "").trim(); return !t || t === "None" || t.includes("\ufffd") ? "" : t; };
 const sansZone = t => t.replace(/^zone\s*:?\s*/i, "");
-function libelleLu(z) {
-  const f = propre(z.famille), couleur = COULEUR_LUE[f] || f, code = nomZone(sansZone(propre(z.code_zone)));
-  if (!couleur) return code || "sans nom";
-  const racine = f.slice(0, 4).toLowerCase();
-  if (!code || [f, couleur].includes(code.toLowerCase())) return couleur;
-  return code.toLowerCase().startsWith(racine) ? code.toLowerCase() : `${couleur} (${code})`;
+const codeLu = z => nomZone(sansZone(propre(z.code_zone)));
+function couleurLue(z) {
+  const f = propre(z.famille);
+  return f ? (COULEUR_LUE[f] || f) + (z.hachuree ? " hachurée" : "") : "";
+}
+// Le code n'est affirmé que s'il vient de la légende du plan : une même couleur peut couvrir plusieurs zones.
+function lectureLue(z) {
+  const code = codeLu(z), couleur = couleurLue(z), legende = z.rattachement === "légende" && code;
+  const nette = legende ? z.nette : z.nette_couleur ?? z.nette;
+  const connu = !legende && nette && code && code.toLowerCase() !== couleur;
+  return { titre: legende ? `zone ${code}, lue dans la légende` : couleur ? `zone de couleur ${couleur}` : "zone sans couleur reconnue",
+    note: (connu ? `Le plan déclare « ${code} » pour cette couleur, il peut en compter d'autres. ` : "") + (nette ? "À confirmer sur la planche et dans le règlement." : "Limite de zone proche, lire la planche."),
+    intitule: legende ? intituleLu(z) : "" };
 }
 function intituleLu(z) {
   const t = propre(z.nom_zone), mots = sansZone(t).toLowerCase(), f = propre(z.famille);
-  return !t || t === z.code_zone || [f, COULEUR_LUE[f], libelleLu(z).toLowerCase()].includes(mots) ? "" : t;
+  return !t || t === z.code_zone || [f, COULEUR_LUE[f], codeLu(z).toLowerCase(), couleurLue(z)].includes(mots) ? "" : t;
 }
 const compte = (n, s, p = s + "s") => `${n} ${n > 1 ? p : s}`;
 
@@ -265,11 +272,11 @@ function remplir() {
   const officiels = new Set(deduit ? [] : r.zones.filter(z => z.origine === "officielle").map(z => z.id_gaspar));
   for (const z of r.carte.zones_numerisees || []) {
     if (officiels.has(z.id_gaspar)) continue;
-    const k = `${z.id_gaspar}/${z.code_zone}/${z.nom_zone}`, v = lues.get(k);
+    const k = `${z.id_gaspar}/${lectureLue(z).titre}`, v = lues.get(k);
     if (!v || (z.part_surface || 0) > (v.part_surface || 0)) lues.set(k, z);
   }
-  $("x-numerisees").innerHTML = lues.size ? `<div class="lecture-pdf">${[...lues.values()].map(z => `<div><h3>Lecture du plan PDF numérisé : zone ${esc(libelleLu(z))}</h3>
-    <p class="petit">${z.nette === false ? "Limite de zone proche, lire la planche." : "À confirmer sur la planche et dans le règlement."}${intituleLu(z) ? ` Légende du plan : « ${esc(intituleLu(z))} ».` : ""} ${esc(z.plan)}${z.page ? `, page ${esc(z.page)}` : ""}${z.erreur_m != null ? `, calée à ${nb(Math.round(z.erreur_m * 10) / 10)} m près` : ""}.</p></div>`).join("")}
+  $("x-numerisees").innerHTML = lues.size ? `<div class="lecture-pdf">${[...lues.values()].map(z => ({ z, l: lectureLue(z) })).map(({ z, l }) => `<div><h3>Lecture du plan PDF : ${esc(l.titre)}</h3>
+    <p class="petit">${esc(l.note)}${l.intitule ? ` Légende du plan : « ${esc(l.intitule)} ».` : ""} ${esc(z.plan)}${z.page ? `, page ${esc(z.page)}` : ""}${z.erreur_m != null ? `, calée à ${nb(Math.round(z.erreur_m * 10) / 10)} m près` : ""}.</p></div>`).join("")}
     ${r.carte.plans_pdf?.length ? `<button type="button" class="texte" id="voir-planche">Voir la planche sur la carte</button>` : ""}</div>` : "";
   $("voir-planche")?.addEventListener("click", () => { afficherPdf(true); $("cadre-carte").scrollIntoView({ block: "nearest" }); });
 
