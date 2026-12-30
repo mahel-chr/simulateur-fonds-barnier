@@ -2,6 +2,10 @@
 
 Sortie : sortie/images/<id_gaspar>_<uuid8>_<page>.webp pour chaque page dont le calage passe le contrôle,
 et sortie/journal.jsonl avec une ligne par page (contrôle, bornes, erreur).
+
+Avec METHODE=enveloppe : seconde méthode, pour les plans de planches/enveloppe_plans.txt (PDF en ligne mais non calés
+sur le cadastre) ; chaque page refusée (ou jamais traitée) est calée sur l'enveloppe réglementaire du plan
+(barnier/sig/calage_enveloppe.py).
 """
 from collections import Counter
 import json
@@ -13,7 +17,8 @@ from pathlib import Path
 import requests
 from shapely.geometry import box
 
-from barnier.sig import planches
+from barnier.sig import planches, calage_enveloppe
+from barnier.sig.vectorisation import enveloppe_plan
 
 EMPRISE_MAX_M = 40_000
 PAGES_MAX = 30
@@ -73,6 +78,78 @@ def caler_document(t, sortie, fin):
     return lignes_journal
 
 
+@lru_cache(maxsize=8)
+def enveloppe(id_gaspar):
+    for essai in range(4):
+        try:
+            return enveloppe_plan(id_gaspar, S, marge_m=0)
+        except Exception:
+            time.sleep(15 * (essai + 1))
+    return None
+
+
+def caler_document_enveloppe(t, sortie, fin):
+    base = {"id_gaspar": t["id_gaspar"], "uuid": t["uuid"], "methode": "enveloppe"}
+    env = enveloppe(t["id_gaspar"])
+    if env is None or env.is_empty:
+        return [{**base, "etat": "sans enveloppe"}]
+    try:
+        for essai in range(6):
+            time.sleep(random.uniform(2, 6))
+            r = S.get(t["url"], timeout=300)
+            if r.ok and r.content.startswith(b"%PDF"):
+                break
+            time.sleep(20 * (essai + 1))
+        else:
+            return [{**base, "etat": "lien mort" if r.status_code == 404 else "pas un PDF"}]
+    except Exception as e:
+        return [{**base, "etat": "erreur", "erreur": str(e)[:200]}]
+    lignes_journal, voulues = [], set(t.get("pages") or [])
+    for k, img, meta in planches.pages(r.content, PAGES_MAX):
+        if voulues and k not in voulues:
+            continue
+        if time.time() > fin:
+            lignes_journal.append({**base, "page": k, "etat": "non traité (temps)"})
+            break
+        if meta.get("texte", 0) > 2500:
+            continue
+        t0 = time.time()
+        try:
+            c = calage_enveloppe.caler(img, meta, env, planches.plages_m_par_pixel)
+        except Exception as e:
+            lignes_journal.append({**base, "page": k, "etat": "erreur", "erreur": str(e)[:200]})
+            continue
+        if c is None:
+            lignes_journal.append({**base, "page": k, "etat": "page sans carte"})
+            continue
+        ligne = {**base, "page": k, "etat": "refusé", "duree_s": round(time.time() - t0), **c["controle"]}
+        if c["accepte"]:
+            webp, bornes = planches.redresser(img, c["A"], c["utile"])
+            nom = f"{t['id_gaspar']}_{t['uuid'][:8]}_{k}_e.webp"
+            (sortie / "images" / nom).write_bytes(webp)
+            ligne.update({"etat": "calé", "image": nom, "bornes": bornes, "ko": len(webp) // 1024,
+                          "A": [c["A"].a, c["A"].b, c["A"].c, c["A"].d, c["A"].e, c["A"].f]})
+        lignes_journal.append(ligne)
+    return lignes_journal
+
+
+def taches_enveloppe(T):
+    """Documents des plans visés ; pour chaque document, les pages refusées par le calage cadastral (toutes si aucune)."""
+    plans = set(Path("planches/enveloppe_plans.txt").read_text().split())
+    refusees, traites = {}, set()
+    for l in open("planches/journal.jsonl"):
+        x = json.loads(l)
+        if x.get("methode") == "enveloppe":
+            traites.add(x["uuid"])
+        elif x.get("etat") == "refusé":
+            refusees.setdefault(x["uuid"], set()).add(x["page"])
+    out = []
+    for t in T:
+        if t["id_gaspar"] in plans and t["uuid"] not in traites:
+            out.append({**t, "pages": sorted(refusees.get(t["uuid"], ()))})
+    return out
+
+
 def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
     sortie = Path(sortie)
     (sortie / "images").mkdir(parents=True, exist_ok=True)
@@ -85,7 +162,11 @@ def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
             x = json.loads(l)
             if x.get("etat") not in ("pas un PDF", "erreur", "non traité (temps)"):
                 faits.add(x["uuid"])
-    if os.environ.get("VALIDATION"):
+    travail = caler_document
+    if os.environ.get("METHODE") == "enveloppe":
+        T = [t for t in taches_enveloppe(T) if zlib.crc32(t["id_gaspar"].encode()) % parts == part]
+        travail = caler_document_enveloppe
+    elif os.environ.get("VALIDATION"):
         # échantillon de contrôle : plans dont le zonage officiel est publié, un document par plan, réparti par département
         par_plan = {}
         for t in T:
@@ -99,7 +180,7 @@ def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
         T = [t for t in T if not t["zonage_officiel"] and t["uuid"] not in faits and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
     print(len(T), "plans de zonage dans cette part", flush=True)
     with open(sortie / "journal.jsonl", "a") as out, ProcessPoolExecutor(processus) as ex:
-        for k, lignes in enumerate(ex.map(caler_document, T, [sortie] * len(T), [fin] * len(T))):
+        for k, lignes in enumerate(ex.map(travail, T, [sortie] * len(T), [fin] * len(T))):
             for l in lignes:
                 out.write(json.dumps(l, ensure_ascii=False) + "\n")
             out.flush()

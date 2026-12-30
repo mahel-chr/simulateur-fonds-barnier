@@ -6,7 +6,7 @@ import glob, json, os, subprocess, sys
 from collections import defaultdict
 from pathlib import Path
 
-from barnier.sig.seuils_planches import CONTROLE
+from barnier.sig.seuils_planches import CONTROLE, CONTROLE_ENVELOPPE
 
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "mahel-chr/simulateur-fonds-barnier")
 PAR_VERSION = 900          # une version GitHub accepte 1 000 fichiers au plus
@@ -62,8 +62,12 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
         tag_de[x["image"]] = tag
         rempli[tag] = rempli.get(tag, 0) + 1
     # seuils resserrés après contrôle visuel (voir CONTROLE) : appliqués aussi aux planches des passes précédentes
-    retenues = [x for x in cales if (x.get("ecart_median_m") or 99) <= CONTROLE["ecart_median_max_m"]
-                and (x.get("m_par_pixel") or 0) >= CONTROLE["m_par_pixel_min"]]
+    def retenue(x):
+        if x.get("methode") == "enveloppe":                  # calage sur l'enveloppe réglementaire (voir CONTROLE_ENVELOPPE)
+            return (x.get("ecart_bord_m") or 99) <= CONTROLE_ENVELOPPE["ecart_bord_max_m"]
+        return ((x.get("ecart_median_m") or 99) <= CONTROLE["ecart_median_max_m"]
+                and (x.get("m_par_pixel") or 0) >= CONTROLE["m_par_pixel_min"])
+    retenues = [x for x in cales if retenue(x)]
     deja, _ = images_publiees()
     a_envoyer = defaultdict(list)
     for nom, chemin in images.items():
@@ -72,7 +76,7 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
     for tag, fichiers in sorted(a_envoyer.items()):
         if subprocess.run(["gh", "release", "view", tag, "-R", DEPOT], capture_output=True).returncode:
             subprocess.run(["gh", "release", "create", tag, "-R", DEPOT, "--title", f"Planches de zonage calées ({tag})",
-                            "--notes", "Images des plans de zonage PDF calées sur le cadastre, affichées par le simulateur."], check=True)
+                            "--notes", "Images des plans de zonage PDF calées (cadastre ou enveloppe réglementaire), affichées par le simulateur."], check=True)
         for k in range(0, len(fichiers), 50):
             subprocess.run(["gh", "release", "upload", tag, "-R", DEPOT, "--clobber", *fichiers[k:k + 50]], check=True)
     par_plan = defaultdict(list)
@@ -81,8 +85,12 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
         par_plan[x["id_gaspar"]].append({
             "titre": f"{t.get('libelle') or 'Plan de zonage'}{' du ' + t['date'] if t.get('date') else ''}, page {x['page'] + 1}",
             "image": f"https://github.com/{DEPOT}/releases/download/{tag_de[x['image']]}/{x['image']}",
-            "bornes": x["bornes"], "erreur_m": x.get("ecart_median_m"), "url": t.get("url"), "page": x["page"] + 1,
-            "controle": {k: x.get(k) for k in ("part_2m", "part_hasard", "rappel_cadastre", "rappel_hasard", "m_par_pixel")}})
+            "bornes": x["bornes"], "url": t.get("url"), "page": x["page"] + 1,
+            **({"erreur_m": round(x["ecart_bord_m"] + CONTROLE_ENVELOPPE["majoration_m"], 1), "calage": "enveloppe",
+                "controle": {k: x.get(k) for k in ("ecart_bord_m", "part_5m", "part_5m_hasard", "dans_enveloppe", "m_par_pixel")}}
+               if x.get("methode") == "enveloppe" else
+               {"erreur_m": x.get("ecart_median_m"), "calage": "cadastre",
+                "controle": {k: x.get(k) for k in ("part_2m", "part_hasard", "rappel_cadastre", "rappel_hasard", "m_par_pixel")}})})
     d = Path(sortie_site)
     d.mkdir(parents=True, exist_ok=True)
     for f in d.glob("*.json"):                       # plans dont aucune planche n'est plus retenue
