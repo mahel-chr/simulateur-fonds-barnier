@@ -145,13 +145,15 @@ export async function zonesMoissonnees(base, dep, bbox) {
   const dispo = await charger(base, "zonages/index.json");
   if (!dispo?.includes(dep)) return out;
   const url = `${base}/zonages/${dep}.fgb`;
+  // source et jeu de données dans une table à part (champ src) ; anciens fichiers : champs source et jeu sur chaque zone
+  const sources = await charger(base, `zonages/${dep}.sources.json`) || [];
   try {
     const it = fgb.deserialize(url, { minX: bbox[0], minY: bbox[1], maxX: bbox[2], maxY: bbox[3] });
     for await (const f of it) {
       const p = f.properties;
       const t = v => (v === null || v === undefined || v === "" || v === "nan" || v === "None") ? null : String(v).trim() || null;
       out.push({ code_zone: t(p.codezone) || t(p.nom) || "zone sans code", typereg: t(p.typereg), nom: t(p.nom), id_gaspar: t(p.id_gaspar),
-        urlfic: t(p.urlfic), jeu: t(p.jeu), source: t(p.source), origine: t(p.origine) || "officielle",
+        urlfic: t(p.urlfic), jeu: t(p.jeu ?? sources[p.src]?.jeu), source: t(p.source ?? sources[p.src]?.source), origine: t(p.origine) || "officielle",
         erreur_m: Number(p.erreur_m) || 0, geom: f.geometry });
     }
   } catch (e) {
