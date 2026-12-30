@@ -35,6 +35,12 @@ mesures:
   diagnostic_vulnerabilite: ["diagnostic de vulnérabilité"]
   objets_flottants: ["flottaison"]
   ouvrants_occultation: ["obturation", "ouvrants"]
+  events_citernes: ["orifices et évents", "évents au-dessus"]
+  pompe_evacuation: ["installer une pompe pour les caves"]
+  tampons_regards: ["tampons des regards"]
+  clotures_transparentes: ["clôtures pleines transversales"]
+  plan_familial_mise_en_surete: ["plan familial de mise en sûreté"]
+  etancheite_reseaux: ["étanchéité des réseaux"]
 chapitres_lus:   # seuls ces chapitres sont lus
   - "biens et activités existants"
   - "biens et des activités existants"

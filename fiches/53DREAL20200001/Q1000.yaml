@@ -6,26 +6,23 @@ fiche:
   citation_aucune:
     fichier: 05_Règlement_IndC.pdf
     page: 37
-    phrase: Ces mesures sont à mettre en œuvre dans toutes les zones inondables, à
-      l’exception de celles correspondant à un évènement exceptionnel (crue millénale
-      – Q1000).
-  statut: a_relire
+    phrase: Ces mesures sont à mettre en œuvre dans toutes les zones inondables, à l’exception de celles
+      correspondant à un évènement exceptionnel (crue millénale – Q1000).
+  statut: concordante
   zones_exclues:
   - Q1000
 source:
   fichier: 05_Règlement_IndC.pdf
   url: https://www.mayenne.gouv.fr/contenu/telechargement/51087/373145/file/05_R%C3%A8glement_IndC.pdf
-  lecture: automatisée (règles et référentiel), à relire
+  lecture: automatisée (règles et référentiel), seconde lecture concordante, non validée
 rapport_lecture:
   sections_lues:
-  - 4.3 VIS-A-VIS DES CONSTRUCTIONS EXISTANTES A LA DATE D’APPROBATION DU PPRI (p.
-    13)
-  - 1 MESURES DE REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES EXISTANTS
-    (p. 37)
+  - 4.3 VIS-A-VIS DES CONSTRUCTIONS EXISTANTES A LA DATE D’APPROBATION DU PPRI (p. 13)
+  - 1 MESURES DE REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES EXISTANTS (p. 37)
   - 1.1 MESURES OBLIGATOIRES (p. 37)
   - 1.1.1 POUR LES COLLECTIVITES TERRITORIALES (p. 37)
-  - 1.1.2 LES ETABLISSEMENTS SENSIBLES ET STRATEGIQUES, LES ADMINISTRATIONS, LES ACTIVITES
-    ECONOMIQUES, CULTURELLES ET SPORTIVES (p. 38)
+  - 1.1.2 LES ETABLISSEMENTS SENSIBLES ET STRATEGIQUES, LES ADMINISTRATIONS, LES ACTIVITES ECONOMIQUES,
+    CULTURELLES ET SPORTIVES (p. 38)
   - 1.1.3 POUR LES PARTICULIERS (p. 38)
   - 1.2 MESURES RECOMMANDEES (p. 38)
   - 1.2.1 A TOUS PROPRIETAIRES (p. 38)
@@ -46,5 +43,11 @@ rapport_lecture:
     nature: texte
     part_lisible: 1.0
     pages_image: []
+  seconde_lecture:
+    date: '2026-12-30'
+    methode: seconde lecture, phrase par phrase, contre le règlement approuvé (chapitre « Mesures de réduction
+      de la vulnérabilité des biens et des activités existants », p. 37 à 39, et dispositions générales
+      p. 9, 13, 26, 34, numérotation du fichier PDF)
+    resultat: concordante après correction
 validation: null
 date_lecture: '2026-12-09T13:16:41+00:00'

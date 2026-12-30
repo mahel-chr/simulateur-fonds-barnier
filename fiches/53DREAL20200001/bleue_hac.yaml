@@ -5,16 +5,15 @@ fiche:
   - mesure: clapets_anti_retour
     modalite: obligatoire
     cible: collectivites
-    delai_ans: 5.0
-    plafond_part_vv: 0.1
+    delai_ans: null
+    plafond_part_vv: null
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 37
-      phrase: Dans les cas de réfection, d’extension ou de création de réseau, mettre
-        en place des clapets anti- retour sur les réseaux d’assainissement afin d’empêcher
-        la remontée des eaux de crues via les réseaux. Les clapets anti-retours se
-        positionnent à l’exutoire du réseau pour le pluvial et aux sorties des déversoirs
-        d’orage pour les eaux usées.
+      phrase: Dans les cas de réfection, d’extension ou de création de réseau, mettre en place des clapets
+        anti- retour sur les réseaux d’assainissement afin d’empêcher la remontée des eaux de crues via
+        les réseaux. Les clapets anti-retours se positionnent à l’exutoire du réseau pour le pluvial et
+        aux sorties des déversoirs d’orage pour les eaux usées.
   - mesure: mise_hors_eau_electricite
     modalite: obligatoire
     cible: activites
@@ -23,10 +22,9 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 38
-      phrase: De se doter d’un dispositif de mise hors circuit pour l’ensemble des
-        réseaux (gaz, téléphone, électricité) situés en dessous de la cote de référence
-        (sauf alimentation étanche de pompe submersible) ou d’être rétablis au-dessus
-        de la cote de référence ;
+      phrase: De se doter d’un dispositif de mise hors circuit pour l’ensemble des réseaux (gaz, téléphone,
+        électricité) situés en dessous de la cote de référence (sauf alimentation étanche de pompe submersible)
+        ou d’être rétablis au-dessus de la cote de référence ;
   - mesure: arrimage_cuves
     modalite: obligatoire
     cible: activites
@@ -35,9 +33,18 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 38
-      phrase: De fixer ou lester les citernes (cuves de gaz ou de fioul, …) afin qu’elles
-        ne soient pas déplacées ou renversées, au risque de générer une pollution
-        ;
+      phrase: De fixer ou lester les citernes (cuves de gaz ou de fioul, …) afin qu’elles ne soient pas
+        déplacées ou renversées, au risque de générer une pollution ;
+  - mesure: events_citernes
+    modalite: obligatoire
+    cible: activites
+    delai_ans: 5.0
+    plafond_part_vv: 0.1
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 38
+      phrase: De placer ou de prolonger par un moyen adéquat, les orifices et évents au-dessus de la cote
+        de référence pour les citernes enterrées ;
   - mesure: objets_flottants
     modalite: obligatoire
     cible: activites
@@ -55,11 +62,10 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 38
-      phrase: De matérialiser l’emprise des piscines et des bassins par un balisage
-        facilitant leur repérage afin d’éviter le risque de chute dans ces derniers
-        de toute personne, et notamment des services de secours. En effet, en cas
-        d’inondation, les bassins et les piscines ne sont plus visibles en raison
-        de la turbidité de l’eau.
+      phrase: De matérialiser l’emprise des piscines et des bassins par un balisage facilitant leur repérage
+        afin d’éviter le risque de chute dans ces derniers de toute personne, et notamment des services
+        de secours. En effet, en cas d’inondation, les bassins et les piscines ne sont plus visibles en
+        raison de la turbidité de l’eau.
   - mesure: produits_polluants
     modalite: obligatoire
     cible: particuliers
@@ -68,8 +74,8 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 38
-      phrase: De placer les produits polluants au-dessus de la cote de référence ou
-        dans des récipients étanches et fixés ou lestés afin de ne pas être renversés.
+      phrase: De placer les produits polluants au-dessus de la cote de référence ou dans des récipients
+        étanches et fixés ou lestés afin de ne pas être renversés.
   - mesure: diagnostic_vulnerabilite
     modalite: recommande
     cible: tous
@@ -78,12 +84,8 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 38
-      phrase: De réaliser un diagnostic de vulnérabilité des bâtiments afin d’évaluer
-        les espaces inondables en fonction de l'altimétrie réelle des planchers, les
-        matériels ou stockages susceptibles d'être touchés par l'eau et de définir
-        les adaptations techniques et mesures à réaliser pour réduire la vulnérabilité
-        et améliorer la résilience de l’établissement en cas d’inondation. Le diagnostic
-        doit être effectué par des
+      phrase: De réaliser un diagnostic de vulnérabilité des bâtiments afin d’évaluer les espaces inondables
+        en fonction de l'altimétrie réelle des planchers
   - mesure: mise_hors_eau_equipements
     modalite: recommande
     cible: tous
@@ -92,10 +94,9 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 39
-      phrase: De placer hors d’eau (surélever au-dessus de la cote de référence, déplacer
-        ou disposer une barrière permanente) tous les éléments de chauffage de climatisation
-        ou de ventilation sensibles (chaudières, pompe à chaleurs, radiateurs électriques,
-        ...) ;
+      phrase: De placer hors d’eau (surélever au-dessus de la cote de référence, déplacer ou disposer
+        une barrière permanente) tous les éléments de chauffage de climatisation ou de ventilation sensibles
+        (chaudières, pompe à chaleurs, radiateurs électriques, ...) ;
   - mesure: mise_hors_eau_electricite
     modalite: recommande
     cible: tous
@@ -104,11 +105,30 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 39
-      phrase: De réaliser des circuits électriques distincts entre les parties du
-        bien inondable et les parties hors d’eau, réaliser un circuit descendant pour
-        les parties inondables et prévoir un système de coupure automatique pour la
-        partie des réseaux alimentant les espaces situés en dessous de la cote de
-        référence ;
+      phrase: De réaliser des circuits électriques distincts entre les parties du bien inondable et les
+        parties hors d’eau, réaliser un circuit descendant pour les parties inondables et prévoir un système
+        de coupure automatique pour la partie des réseaux alimentant les espaces situés en dessous de
+        la cote de référence ;
+  - mesure: pompe_evacuation
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: D’installer une pompe pour les caves, sous-sols, vides sanitaires situés sous le terrain
+        naturel pour évacuer l’eau ;
+  - mesure: tampons_regards
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: De fixer les tampons des regards des réseaux d’assainissement (eaux usées, eaux pluviales)
+        ;
   - mesure: batardeaux
     modalite: recommande
     cible: tous
@@ -117,20 +137,9 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 39
-      phrase: D’équiper les ouvrants de batardeaux* à poser en cas de crue notamment
-        lors des crues fréquentes, et prévoir l’obturation temporaire des gaines de
-        réseaux, bouches d’aération, de ventilation, …
-  - mesure: ouvrants_occultation
-    modalite: recommande
-    cible: tous
-    delai_ans: null
-    plafond_part_vv: null
-    citation:
-      fichier: 05_Règlement_IndC.pdf
-      page: 39
-      phrase: D’équiper les ouvrants de batardeaux* à poser en cas de crue notamment
-        lors des crues fréquentes, et prévoir l’obturation temporaire des gaines de
-        réseaux, bouches d’aération, de ventilation, …
+      phrase: D’équiper les ouvrants de batardeaux* à poser en cas de crue notamment lors des crues fréquentes,
+        et prévoir l’obturation temporaire des gaines de réseaux, bouches d’aération, de ventilation,
+        …
   - mesure: materiaux_hydrofuges
     modalite: recommande
     cible: tous
@@ -139,10 +148,9 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 39
-      phrase: De remplacer les matériaux sensibles à l'eau situés en dessous de la
-        cote de référence par des matériaux hydrofuges ou peu sensibles à l'eau (traiter,
-        si possible, les matériaux putrescibles ou sensibles à la corrosion avec des
-        produits hydrofuges ou anti-corrosifs) ;
+      phrase: De remplacer les matériaux sensibles à l'eau situés en dessous de la cote de référence par
+        des matériaux hydrofuges ou peu sensibles à l'eau (traiter, si possible, les matériaux putrescibles
+        ou sensibles à la corrosion avec des produits hydrofuges ou anti-corrosifs) ;
   - mesure: objets_flottants
     modalite: recommande
     cible: tous
@@ -151,27 +159,54 @@ fiche:
     citation:
       fichier: 05_Règlement_IndC.pdf
       page: 39
-      phrase: 'De prendre les mesures nécessaires pour éviter la flottaison d’objets
-        :'
+      phrase: 'De prendre les mesures nécessaires pour éviter la flottaison d’objets :'
+  - mesure: clotures_transparentes
+    modalite: recommande
+    cible: tous
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: De supprimer les clôtures denses et clôtures pleines transversales au lit majeur du cours
+        d'eau faisant obstacle à l'écoulement des eaux.
+  - mesure: plan_familial_mise_en_surete
+    modalite: recommande
+    cible: particuliers
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: il est recommandé de réaliser un plan familial de mise en sûreté afin d’être organisé en
+        cas d’inondation
+  - mesure: etancheite_reseaux
+    modalite: recommande
+    cible: collectivites
+    delai_ans: null
+    plafond_part_vv: null
+    citation:
+      fichier: 05_Règlement_IndC.pdf
+      page: 39
+      phrase: Assurer l'étanchéité des réseaux (assainissement, électricité, télécommunications, ...)
+        lors des travaux de création ou d'entretien et de renforcement.
   aucune_obligation: false
   citation_aucune: null
-  statut: a_relire
+  statut: concordante
   zones_exclues:
   - Q1000
 source:
   fichier: 05_Règlement_IndC.pdf
   url: https://www.mayenne.gouv.fr/contenu/telechargement/51087/373145/file/05_R%C3%A8glement_IndC.pdf
-  lecture: automatisée (règles et référentiel), à relire
+  lecture: automatisée (règles et référentiel), seconde lecture concordante, non validée
 rapport_lecture:
   sections_lues:
-  - 4.3 VIS-A-VIS DES CONSTRUCTIONS EXISTANTES A LA DATE D’APPROBATION DU PPRI (p.
-    13)
-  - 1 MESURES DE REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES EXISTANTS
-    (p. 37)
+  - 4.3 VIS-A-VIS DES CONSTRUCTIONS EXISTANTES A LA DATE D’APPROBATION DU PPRI (p. 13)
+  - 1 MESURES DE REDUCTION DE LA VULNERABILITE DES BIENS ET DES ACTIVITES EXISTANTS (p. 37)
   - 1.1 MESURES OBLIGATOIRES (p. 37)
   - 1.1.1 POUR LES COLLECTIVITES TERRITORIALES (p. 37)
-  - 1.1.2 LES ETABLISSEMENTS SENSIBLES ET STRATEGIQUES, LES ADMINISTRATIONS, LES ACTIVITES
-    ECONOMIQUES, CULTURELLES ET SPORTIVES (p. 38)
+  - 1.1.2 LES ETABLISSEMENTS SENSIBLES ET STRATEGIQUES, LES ADMINISTRATIONS, LES ACTIVITES ECONOMIQUES,
+    CULTURELLES ET SPORTIVES (p. 38)
   - 1.1.3 POUR LES PARTICULIERS (p. 38)
   - 1.2 MESURES RECOMMANDEES (p. 38)
   - 1.2.1 A TOUS PROPRIETAIRES (p. 38)
@@ -187,10 +222,28 @@ rapport_lecture:
   - 2.2 MESURES DE PROTECTION ET DE SAUVEGARDE (p. 0)
   - 2.2.1 PLAN COMMUNAL DE SAUVEGARDE (p. 43)
   controles: []
-  ecarts: []
+  ecarts:
+  - 'Mesure obligatoire manquante pour les activités (§ 1.1.2, p. 38) : orifices et évents des citernes
+    enterrées au-dessus de la cote de référence ; ajoutée.'
+  - 'Clapets anti-retour (§ 1.1.1, p. 37) : mesure à la charge de la collectivité, due seulement lors
+    de travaux sur les réseaux ; délai de 5 ans et plafond de 10 % de la valeur vénale retirés, car ils
+    ne visent que les biens des propriétaires et exploitants.'
+  - 'Mesures recommandées manquantes (§ 1.2, p. 39) : pompe pour caves et sous-sols, fixation des tampons
+    de regards, suppression des clôtures pleines, plan familial de mise en sûreté, étanchéité des réseaux
+    ; ajoutées (sans effet sur l''ETPPRN).'
+  - 'Doublon retiré : la phrase sur les batardeaux était rattachée à deux mesures.'
   tri:
     nature: texte
     part_lisible: 1.0
     pages_image: []
+  seconde_lecture:
+    date: '2026-12-30'
+    methode: seconde lecture, phrase par phrase, contre le règlement approuvé (chapitre « Mesures de réduction
+      de la vulnérabilité des biens et des activités existants », p. 37 à 39, et dispositions générales
+      p. 9, 13, 26, 34, numérotation du fichier PDF)
+    resultat: concordante après correction
+    point_a_confirmer: 'Zone inondée seulement par remontée des réseaux (§ 2.3, p. 9 ; § 1.5.3, p. 34)
+      : elle n''est plus réglementée si la collectivité équipe le réseau (clapets). À confirmer auprès
+      de la DDT avant de conclure.'
 validation: null
 date_lecture: '2026-12-09T13:16:41+00:00'
