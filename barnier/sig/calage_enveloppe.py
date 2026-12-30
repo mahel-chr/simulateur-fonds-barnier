@@ -39,7 +39,7 @@ def _raster(env, G, gw, gh):
     return rf.rasterize([(env, 1)], out_shape=(gh, gw), transform=G, dtype="uint8")
 
 
-def _grille(A, W, H, R, plafond=40e6):
+def _grille(A, W, H, R, plafond=12e6):
     xs = [A.a * c + A.b * l + A.c for c, l in ((0, 0), (W, 0), (W, H), (0, H))]
     ys = [A.d * c + A.e * l + A.f for c, l in ((0, 0), (W, 0), (W, H), (0, H))]
     x0, y0, x1, y1 = min(xs), min(ys), max(xs), max(ys)

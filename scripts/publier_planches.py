@@ -64,7 +64,8 @@ def main(dossier_parts, sortie_site="site/donnees/planches", journal_depot="plan
     # seuils resserrés après contrôle visuel (voir CONTROLE) : appliqués aussi aux planches des passes précédentes
     def retenue(x):
         if x.get("methode") == "enveloppe":                  # calage sur l'enveloppe réglementaire (voir CONTROLE_ENVELOPPE)
-            return (x.get("ecart_bord_m") or 99) <= CONTROLE_ENVELOPPE["ecart_bord_max_m"]
+            e = x.get("ecart_bord_m")
+            return e is not None and e <= CONTROLE_ENVELOPPE["ecart_bord_max_m"]
         return ((x.get("ecart_median_m") or 99) <= CONTROLE["ecart_median_max_m"]
                 and (x.get("m_par_pixel") or 0) >= CONTROLE["m_par_pixel_min"])
     retenues = [x for x in cales if retenue(x)]
