@@ -150,6 +150,15 @@ def taches_enveloppe(T):
     return out
 
 
+def caler_document_enveloppe_sur(t, sortie, fin):
+    """Une erreur de rendu (mémoire de MuPDF, objet non sérialisable) reste dans le journal du document."""
+    try:
+        return caler_document_enveloppe(t, sortie, fin)
+    except BaseException as e:
+        return [{"id_gaspar": t["id_gaspar"], "uuid": t["uuid"], "methode": "enveloppe", "etat": "erreur",
+                 "erreur": f"{type(e).__name__}: {e}"[:200]}]
+
+
 def limiter_memoire():
     """Plafond de mémoire par processus (5 Go) : une page trop lourde lève MemoryError, journalisée, au lieu de faire
     tomber la machine entière (et de perdre le journal de toute la part)."""
@@ -171,7 +180,7 @@ def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
     travail = caler_document
     if os.environ.get("METHODE") == "enveloppe":
         T = [t for t in taches_enveloppe(T) if zlib.crc32(t["id_gaspar"].encode()) % parts == part]
-        travail = caler_document_enveloppe
+        travail = caler_document_enveloppe_sur
     elif os.environ.get("VALIDATION"):
         # échantillon de contrôle : plans dont le zonage officiel est publié, un document par plan, réparti par département
         par_plan = {}
