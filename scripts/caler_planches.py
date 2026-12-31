@@ -9,7 +9,7 @@ sur le cadastre) ; chaque page refusée (ou jamais traitée) est calée sur l'en
 """
 from collections import Counter
 import json
-import os, random, sys, time, zlib
+import os, random, resource, sys, time, zlib
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
@@ -150,6 +150,12 @@ def taches_enveloppe(T):
     return out
 
 
+def limiter_memoire():
+    """Plafond de mémoire par processus (5 Go) : une page trop lourde lève MemoryError, journalisée, au lieu de faire
+    tomber la machine entière (et de perdre le journal de toute la part)."""
+    resource.setrlimit(resource.RLIMIT_AS, (5 * 1024 ** 3, 5 * 1024 ** 3))
+
+
 def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
     sortie = Path(sortie)
     (sortie / "images").mkdir(parents=True, exist_ok=True)
@@ -179,7 +185,7 @@ def main(taches, part, parts, sortie, duree_max_s=5.3 * 3600, processus=2):
     else:
         T = [t for t in T if not t["zonage_officiel"] and t["uuid"] not in faits and zlib.crc32(t["id_gaspar"].encode()) % parts == part]
     print(len(T), "plans de zonage dans cette part", flush=True)
-    with open(sortie / "journal.jsonl", "a") as out, ProcessPoolExecutor(processus) as ex:
+    with open(sortie / "journal.jsonl", "a") as out, ProcessPoolExecutor(processus, initializer=limiter_memoire if os.environ.get("METHODE") == "enveloppe" else None) as ex:
         for k, lignes in enumerate(ex.map(travail, T, [sortie] * len(T), [fin] * len(T))):
             for l in lignes:
                 out.write(json.dumps(l, ensure_ascii=False) + "\n")
