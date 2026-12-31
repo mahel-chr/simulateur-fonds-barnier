@@ -1,0 +1,64 @@
+name: Numérisation des zones des planches calées
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: numeriser-planches
+  cancel-in-progress: true
+
+jobs:
+  numeriser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-fra > /dev/null
+      - run: pip install -q requests pyyaml pymupdf opencv-python-headless geopandas pyogrio rasterio affine pyproj shapely pytesseract
+      - name: Numérisation
+        env:
+          PYTHONPATH: .
+          OMP_THREAD_LIMIT: "1"
+          PART: ${{ matrix.part }}
+          PARTS: "6"
+        run: timeout 19800 python scripts/vectoriser_planches.py || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: numerisees-${{ matrix.part }}
+          path: site/donnees/numerisees/*.json
+          if-no-files-found: ignore
+
+  rassembler:
+    needs: numeriser
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Commit
+        run: |
+          find parts -name '*.json' ! -name index.json -exec cp -n {} site/donnees/numerisees/ \;
+          python3 -c "import json,pathlib; d=pathlib.Path('site/donnees/numerisees'); (d/'index.json').write_text(json.dumps(sorted(f.stem for f in d.glob('*.json') if f.stem!='index'),separators=(',',':')))"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add site/donnees/numerisees
+          git diff --cached --quiet || git commit -qm "Zones numérisées des planches calées"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 10; done
+      - run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

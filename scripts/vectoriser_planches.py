@@ -7,8 +7,10 @@ elles aident à lire la planche, elles ne remplacent pas un zonage officiel.
 import json
 import random
 import re
+import os
 import time
 import sys
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -137,12 +139,13 @@ if __name__ == "__main__":
     PDFS.mkdir(parents=True, exist_ok=True)
     SORTIE.mkdir(parents=True, exist_ok=True)
     ids = json.load(open(PLANCHES / "index.json"))
-    if len(sys.argv) > 1:
-        ids = ids[: int(sys.argv[1])]
-    faits = []
+    if "--tout" not in sys.argv:                      # par défaut, seulement les plans pas encore numérisés
+        ids = [i for i in ids if not (SORTIE / f"{i}.json").exists()]
+    part, parts = int(os.environ.get("PART", 0)), int(os.environ.get("PARTS", 1))
+    ids = [i for i in ids if zlib.crc32(i.encode()) % parts == part]
+    print(len(ids), "plans à numériser", flush=True)
     with ThreadPoolExecutor(4) as ex:
         for k, (gid, n, nz) in enumerate(ex.map(traiter, ids)):
-            if n:
-                faits.append(gid)
             print(k + 1, gid, n, "zones,", nz, "lues par la légende", flush=True)
-    (SORTIE / "index.json").write_text(json.dumps(sorted(faits), separators=(",", ":")))
+    faits = sorted(f.stem for f in SORTIE.glob("*.json") if f.stem != "index")
+    (SORTIE / "index.json").write_text(json.dumps(faits, separators=(",", ":")))
